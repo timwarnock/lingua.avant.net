@@ -90,11 +90,7 @@ see [plan-prayer-mjs.md](plan-prayer-mjs.md) for details.
 
 ## TODO
 
-+ audit psalms, to official vatican sources, use psalm 51 to make sure proper translation is used.
-
 + add optional passage numbering (for psalms and any canonical excerpts of prayers, note that nunbering should match official vatican sources)
-
-+ add psalms 1, 2, 3, 22, 150
 
 + flashcards.mjs, add top chinese characters (currently broken at /zh)
 
