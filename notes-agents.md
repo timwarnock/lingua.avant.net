@@ -463,7 +463,7 @@ Catholic languages now include Filioque (EN, LA, FR, DE, IT, ES, PL, PT, ZH, JA,
 - Greek Glory Be: Byzantine (no "sicut erat in principio")
 - Greek Nicene: no Filioque
 - Fatima / Jesus Prayer / Rosary collect: regional variants; best official/common form chosen
-- Psalms: track local Catholic Bible (KJV/DRA EN, Vulgate LA, Sigao ZH, AELF FR, CEI IT, 新共同訳 JA, BT PL, CGKPV VI, etc.)
+- Psalms: track local Catholic Bible (KJV EN, Vulgate LA, Sigao ZH, AELF FR, CEI IT, 新共同訳 JA, BT PL, CGKPV VI, etc.)
 
 
 ---
@@ -474,3 +474,42 @@ Two fixes for karaoke desync (Glory Be and other Greek prayers):
 
 1. **Timing silence handling** in `generate-rosary-audio.py`: during pauses after periods, keep highlight on the previous segment until the next words start (do not jump highlight into silence).
 2. **Optional segment `tts` override**: Edge `el-GR-NestorasNeural` holds **αεί** ~1.25–1.8s. Glory Be 2b keeps display `και αεί` but sends `και αείι` to TTS (natural length). Regenerated all non-mystery Greek prayer audio with the new timing logic.
+
+
+---
+
+## English KJV psalms (2026-12-06)
+
+English extras Psalms 1, 2, 3, 23, 51, and 150 use the King James Version. English sets the passage breaks. Other languages keep their own Catholic Bible text in those same passage slots.
+
+Voice: `en-GB-SoniaNeural` at `-5%`, `tts.input` phonetic. Display `text` and `phonetic` stay the KJV spelling. A segment `tts` string is set only where Sonia misreads the spelling.
+
+| Written | Sent to TTS |
+| --- | --- |
+| LORD | Lord |
+| throughly | thoroughly |
+| shew | show |
+| A Psalm | Ay Psalm |
+| psaltery | sawl-terry |
+| timbrel | tim-brel |
+| shapen | SHAY-pen |
+
+Selah stays written `Selah.` Sonia reads that spelling correctly.
+
+Passage map (one passage per KJV verse, plus the superscription where the KJV has one):
+
+**Psalm 1** -- 6 passages, verses 1-6. No superscription.
+
+**Psalm 2** -- 12 passages, verses 1-12. No superscription. Verse 4 says "the Lord" (Adonai), not "the LORD".
+
+**Psalm 3** -- 9 passages. P1 is the superscription ("A Psalm of David, when he fled from Absalom his son."). P2-P9 are verses 1-8. "Selah." is its own segment at the end of verses 2, 4, and 8.
+
+**Psalm 51** -- 21 passages, same slots as the earlier Miserere pages. P1-P2 are the superscription ("To the chief Musician, A Psalm of David, when Nathan the prophet came unto him, after he had gone in to Bathsheba."). P3-P21 are verses 1-19. Other languages keep their current Psalm 51 text in these slots. Verse 15 says "O Lord" (Adonai).
+
+**Psalm 150** -- 6 passages, verses 1-6. No superscription. "every thing" stays two words.
+
+Psalms 1, 2, 3, and 150 use the same number in the Vulgate and in the Hebrew numbering, so those pages have no numbering warning. Psalm 51 keeps the existing Vulgate 50 note on Latin, French, and Greek only.
+
+The same four psalms are now extras in every language, in the order Psalm 1, 2, 3, 23, 51, 150. Each page uses that language's existing psalm edition and voice. A passage stays even when the edition has no Selah (or, in Chinese and Japanese, keeps the pause word). Spoken `tts` overrides keep the official spelling in `text` and `phonetic`.
+
+French highlight timing matches Psalm 51: the next line lights up when the previous line finishes speaking, so the pause is already on the upcoming line. French guillemets (`« »`) are not spoken word-boundary events.

@@ -1,0 +1,508 @@
+{
+  "id": "psalm-2",
+  "lang": "latin",
+  "title": "Psalmus 2",
+  "title_tooltip": "Psalm 2",
+  "tts": {
+    "voice": "it-IT-DiegoNeural",
+    "rate": "-15%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Quare fremuerunt gentes,",
+          "phonetic": "Quare fremuerunt gentes,",
+          "timing": {
+            "full": [
+              0.0,
+              1.888
+            ],
+            "passage": [
+              0.0,
+              1.888
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "et populi meditati sunt inania?",
+          "phonetic": "et populi meditati sunt inania?",
+          "timing": {
+            "full": [
+              2.212,
+              4.638
+            ],
+            "passage": [
+              2.212,
+              4.638
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Astiterunt reges terrae,",
+          "phonetic": "Astiterunt reges terrae,",
+          "timing": {
+            "full": [
+              5.676,
+              7.588
+            ],
+            "passage": [
+              0.0,
+              2.021
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "et principes convenerunt in unum",
+          "phonetic": "et principes convenerunt in unum",
+          "timing": {
+            "full": [
+              7.897,
+              9.926
+            ],
+            "passage": [
+              2.329,
+              4.359
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "adversus Dominum,",
+          "phonetic": "adversus Dominum,",
+          "timing": {
+            "full": [
+              9.941,
+              11.176
+            ],
+            "passage": [
+              4.374,
+              5.609
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "et adversus Christum ejus.",
+          "phonetic": "et adversus Christum eius.",
+          "timing": {
+            "full": [
+              11.456,
+              13.441
+            ],
+            "passage": [
+              5.888,
+              7.873
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Dirumpamus vincula eorum,",
+          "phonetic": "Dirumpamus vincula eorum,",
+          "timing": {
+            "full": [
+              14.485,
+              16.338
+            ],
+            "passage": [
+              0.0,
+              1.962
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "et projiciamus a nobis jugum ipsorum.",
+          "phonetic": "et proiiciamus a nobis iugum ipsorum.",
+          "timing": {
+            "full": [
+              16.662,
+              19.706
+            ],
+            "passage": [
+              2.285,
+              5.329
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Qui habitat in caelis irridebit eos,",
+          "phonetic": "Qui habitat in celis irridebit eos,",
+          "timing": {
+            "full": [
+              20.75,
+              23.338
+            ],
+            "passage": [
+              0.0,
+              2.697
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "et Dominus subsannabit eos.",
+          "phonetic": "et Dominus subsannabit eos.",
+          "timing": {
+            "full": [
+              23.691,
+              26.015
+            ],
+            "passage": [
+              3.05,
+              5.374
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Tunc loquetur ad eos in ira sua,",
+          "phonetic": "Tunc loquetur ad eos in ira sua,",
+          "timing": {
+            "full": [
+              27.044,
+              29.338
+            ],
+            "passage": [
+              0.0,
+              2.403
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "et in furore suo conturbabit eos.",
+          "phonetic": "et in furore suo conturbabit eos.",
+          "timing": {
+            "full": [
+              29.691,
+              32.221
+            ],
+            "passage": [
+              2.756,
+              5.285
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Ego autem constitutus sum rex ab eo super Sion, montem sanctum ejus,",
+          "phonetic": "Ego autem constitutus sum rex ab eo super Sion, montem sanctum eius,",
+          "timing": {
+            "full": [
+              33.25,
+              38.912
+            ],
+            "passage": [
+              0.0,
+              5.844
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "praedicans praeceptum ejus.",
+          "phonetic": "praedicans praeceptum eius.",
+          "timing": {
+            "full": [
+              39.221,
+              41.353
+            ],
+            "passage": [
+              0.0,
+              2.315
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "Dominus dixit ad me: Filius meus es tu;",
+          "phonetic": "Dominus dixit ad me: Filius meus es tu;",
+          "timing": {
+            "full": [
+              42.397,
+              45.838
+            ],
+            "passage": [
+              3.368,
+              6.809
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "ego hodie genui te.",
+          "phonetic": "ego odie genui te.",
+          "timing": {
+            "full": [
+              46.147,
+              47.574
+            ],
+            "passage": [
+              7.118,
+              8.544
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Postula a me,",
+          "phonetic": "Postula a me,",
+          "timing": {
+            "full": [
+              48.618,
+              49.456
+            ],
+            "passage": [
+              0.0,
+              0.947
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "et dabo tibi gentes haereditatem tuam,",
+          "phonetic": "et dabo tibi gentes haereditatem tuam,",
+          "timing": {
+            "full": [
+              49.779,
+              52.706
+            ],
+            "passage": [
+              1.271,
+              4.197
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "et possessionem tuam terminos terrae.",
+          "phonetic": "et possessionem tuam terminos terrae.",
+          "timing": {
+            "full": [
+              53.015,
+              55.588
+            ],
+            "passage": [
+              4.506,
+              7.079
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Reges eos in virga ferrea,",
+          "phonetic": "Reges eos in virga ferrea,",
+          "timing": {
+            "full": [
+              56.632,
+              58.735
+            ],
+            "passage": [
+              0.0,
+              2.212
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "et tamquam vas figuli confringes eos.",
+          "phonetic": "et tamquam vas figuli confringes eos.",
+          "timing": {
+            "full": [
+              59.088,
+              61.985
+            ],
+            "passage": [
+              2.565,
+              5.462
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "Et nunc, reges, intelligite;",
+          "phonetic": "Et nunc, reges, intelligite;",
+          "timing": {
+            "full": [
+              63.015,
+              66.074
+            ],
+            "passage": [
+              0.0,
+              3.168
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "erudimini, qui judicatis terram.",
+          "phonetic": "erudimini, qui iudicatis terram.",
+          "timing": {
+            "full": [
+              66.353,
+              69.235
+            ],
+            "passage": [
+              3.447,
+              6.329
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "Servite Domino in timore,",
+          "phonetic": "Servite Domino in timore,",
+          "timing": {
+            "full": [
+              70.265,
+              72.015
+            ],
+            "passage": [
+              0.0,
+              1.859
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "et exsultate ei cum tremore.",
+          "phonetic": "et esultate ei cum tremore.",
+          "timing": {
+            "full": [
+              72.338,
+              74.5
+            ],
+            "passage": [
+              2.182,
+              4.344
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "Apprehendite disciplinam, nequando irascatur Dominus,",
+          "phonetic": "Apprehendite disciplinam, nequando irascatur Dominus,",
+          "timing": {
+            "full": [
+              75.544,
+              79.397
+            ],
+            "passage": [
+              0.0,
+              3.962
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "et pereatis de via justa.",
+          "phonetic": "et pereatis de via iusta.",
+          "timing": {
+            "full": [
+              79.75,
+              81.897
+            ],
+            "passage": [
+              4.315,
+              6.462
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "Cum exarserit in brevi ira ejus,",
+          "phonetic": "Cum exarserit in brevi ira eius,",
+          "timing": {
+            "full": [
+              82.926,
+              85.25
+            ],
+            "passage": [
+              7.5,
+              9.824
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "beati omnes qui confidunt in eo.",
+          "phonetic": "beati omnes qui confidunt in eo.",
+          "timing": {
+            "full": [
+              85.588,
+              87.971
+            ],
+            "passage": [
+              10.162,
+              12.544
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

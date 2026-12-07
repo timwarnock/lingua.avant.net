@@ -1,0 +1,238 @@
+{
+  "id": "psalm-150",
+  "lang": "vietnamese",
+  "title": "Thánh Vịnh 150",
+  "title_tooltip": "Psalm 150",
+  "tts": {
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Ha-lê-lui-a!",
+          "phonetic": "Ha-lê-lui-a!",
+          "timing": {
+            "full": [
+              0.0,
+              0.95
+            ],
+            "passage": [
+              0.0,
+              0.938
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Ca tụng Chúa đi, trong đền thánh Chúa,",
+          "phonetic": "Ca tụng Chúa đi, trong đền thánh Chúa,",
+          "timing": {
+            "full": [
+              1.788,
+              3.987
+            ],
+            "passage": [
+              1.775,
+              3.975
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "ca tụng Người chốn cao thẳm uy linh.",
+          "phonetic": "ca tụng Người chốn cao thẳm uy linh.",
+          "timing": {
+            "full": [
+              4.162,
+              6.088
+            ],
+            "passage": [
+              4.15,
+              6.075
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Ca tụng Chúa vì công trình hùng vĩ,",
+          "phonetic": "Ca tụng Chúa vì công trình hùng vĩ,",
+          "timing": {
+            "full": [
+              6.925,
+              8.875
+            ],
+            "passage": [
+              0.0,
+              2.05
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "ca tụng Người lẫm liệt uy phong.",
+          "phonetic": "ca tụng Người lẫm liệt uy phong.",
+          "timing": {
+            "full": [
+              9.075,
+              10.75
+            ],
+            "passage": [
+              2.25,
+              3.925
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Ca tụng Chúa đi, rập theo tiếng tù và,",
+          "phonetic": "Ca tụng Chúa đi, rập theo tiếng tù và,",
+          "timing": {
+            "full": [
+              11.588,
+              14.012
+            ],
+            "passage": [
+              0.0,
+              2.538
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "ca tụng Người, hoạ tiếng cầm tiếng sắt.",
+          "phonetic": "ca tụng Người, hoạ tiếng cầm tiếng sắt.",
+          "timing": {
+            "full": [
+              14.2,
+              16.4
+            ],
+            "passage": [
+              2.725,
+              4.925
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Ca tụng Chúa, bằng vũ điệu trống đưa,",
+          "phonetic": "Ca tụng Chúa, bằng vũ điệu trống đưa,",
+          "timing": {
+            "full": [
+              17.238,
+              19.512
+            ],
+            "passage": [
+              0.0,
+              2.375
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "ca tụng Người, theo cung đàn nhịp sáo.",
+          "phonetic": "ca tụng Người, theo cung đàn nhịp sáo.",
+          "timing": {
+            "full": [
+              19.688,
+              21.8
+            ],
+            "passage": [
+              2.55,
+              4.662
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Ca tụng Chúa đi, với chũm choẹ vang rền,",
+          "phonetic": "Ca tụng Chúa đi, với chũm choẹ vang rền,",
+          "timing": {
+            "full": [
+              22.637,
+              25.025
+            ],
+            "passage": [
+              0.0,
+              2.487
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "ca tụng Người cùng thanh la inh ỏi.",
+          "phonetic": "ca tụng Người cùng thanh la inh ỏi.",
+          "timing": {
+            "full": [
+              25.212,
+              27.087
+            ],
+            "passage": [
+              2.675,
+              4.55
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Hỡi toàn thể chúng sinh, ca tụng CHÚA đi nào!",
+          "phonetic": "Hỡi toàn thể chúng sinh, ca tụng CHÚA đi nào!",
+          "timing": {
+            "full": [
+              27.925,
+              30.538
+            ],
+            "passage": [
+              0.0,
+              2.712
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "Ha-lê-lui-a!",
+          "phonetic": "Ha-lê-lui-a!",
+          "timing": {
+            "full": [
+              31.375,
+              32.225
+            ],
+            "passage": [
+              3.55,
+              4.412
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

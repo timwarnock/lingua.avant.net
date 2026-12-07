@@ -1,0 +1,238 @@
+{
+  "id": "psalm-150",
+  "lang": "greek",
+  "title": "Ψαλμός 150",
+  "title_tooltip": "Psalmos 150 = Psalm 150",
+  "tts": {
+    "voice": "el-GR-NestorasNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Αλληλούια.",
+          "phonetic": "A-li-lú-ya.",
+          "timing": {
+            "full": [
+              0.0,
+              1.061
+            ],
+            "passage": [
+              0.0,
+              1.061
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Αινείτε τον Θεόν εν τοις αγίοις αυτού,",
+          "phonetic": "E-ní-te ton The-ón en tis a-yí-is af-tú,",
+          "timing": {
+            "full": [
+              1.945,
+              3.839
+            ],
+            "passage": [
+              1.945,
+              3.839
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "αινείτε αυτόν εν στερεώματι της δύναμεως αυτού.",
+          "phonetic": "e-ní-te af-tón en ste-re-ó-ma-ti tis thí-na-me-os af-tú.",
+          "timing": {
+            "full": [
+              4.024,
+              6.366
+            ],
+            "passage": [
+              4.024,
+              6.379
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Αινείτε αυτόν επί ταις δυναστείαις αυτού,",
+          "phonetic": "E-ní-te af-tón e-pí tes thi-na-stí-es af-tú,",
+          "timing": {
+            "full": [
+              7.247,
+              9.234
+            ],
+            "passage": [
+              0.0,
+              2.087
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "αινείτε αυτόν κατά το πλήθος της μεγαλωσύνης αυτού.",
+          "phonetic": "e-ní-te af-tón ka-tá to plí-thos tis me-ga-lo-sí-nis af-tú.",
+          "timing": {
+            "full": [
+              9.418,
+              11.866
+            ],
+            "passage": [
+              2.271,
+              4.718
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Αινείτε αυτόν εν ήχω σάλπιγγος,",
+          "phonetic": "E-ní-te af-tón en í-cho sál-pin-gos,",
+          "timing": {
+            "full": [
+              12.747,
+              14.445
+            ],
+            "passage": [
+              0.0,
+              1.797
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "αινείτε αυτόν εν ψαλτηρίω και κιθάρα.",
+          "phonetic": "e-ní-te af-tón en psal-ti-rí-o ke ki-thá-ra.",
+          "timing": {
+            "full": [
+              14.616,
+              16.59
+            ],
+            "passage": [
+              1.968,
+              3.929
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Αινείτε αυτόν εν τυμπάνω και χορώ,",
+          "phonetic": "E-ní-te af-tón en ti-mbá-no ke cho-ró,",
+          "timing": {
+            "full": [
+              17.471,
+              19.221
+            ],
+            "passage": [
+              0.0,
+              1.85
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "αινείτε αυτόν εν χορδαίς και οργάνω.",
+          "phonetic": "e-ní-te af-tón en chor-thés ke or-gá-no.",
+          "timing": {
+            "full": [
+              19.405,
+              21.234
+            ],
+            "passage": [
+              2.034,
+              3.863
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Αινείτε αυτόν εν κυμβάλοις ευήχοις,",
+          "phonetic": "E-ní-te af-tón en kim-vá-lis ev-í-chis,",
+          "timing": {
+            "full": [
+              22.116,
+              23.892
+            ],
+            "passage": [
+              0.0,
+              1.876
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "αινείτε αυτόν εν κυμβάλοις αλαλαγμού.",
+          "phonetic": "e-ní-te af-tón en kim-vá-lis a-la-lag-mú.",
+          "timing": {
+            "full": [
+              24.063,
+              25.971
+            ],
+            "passage": [
+              2.047,
+              3.955
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Πάσα πνοή αινεσάτω τον Κύριον.",
+          "phonetic": "Pá-sa pno-í e-ne-sá-to ton Kí-ri-on.",
+          "timing": {
+            "full": [
+              26.853,
+              28.695
+            ],
+            "passage": [
+              0.0,
+              1.942
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "Αλληλούια.",
+          "phonetic": "A-li-lú-ya.",
+          "timing": {
+            "full": [
+              29.576,
+              30.524
+            ],
+            "passage": [
+              2.826,
+              3.774
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

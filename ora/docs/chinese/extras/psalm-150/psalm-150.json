@@ -1,0 +1,238 @@
+{
+  "id": "psalm-150",
+  "lang": "chinese",
+  "title": "聖詠第一百五十篇",
+  "title_tooltip": "Shèng Yǒng Dì Yī Bǎi Wǔ Shí Piān = Psalm 150",
+  "tts": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "亞肋路亞！",
+          "phonetic": "Yà lèi lù yà!",
+          "timing": {
+            "full": [
+              0.0,
+              1.089
+            ],
+            "passage": [
+              0.0,
+              1.089
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "請眾在上主的聖所讚美他，",
+          "phonetic": "Qǐng zhòng zài Shàng zhǔ de shèng suǒ zàn měi tā,",
+          "timing": {
+            "full": [
+              1.684,
+              4.224
+            ],
+            "passage": [
+              1.684,
+              4.224
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "請眾在莊麗的蒼天讚美他！",
+          "phonetic": "qǐng zhòng zài zhuāng lì de cāng tiān zàn měi tā!",
+          "timing": {
+            "full": [
+              4.539,
+              6.737
+            ],
+            "passage": [
+              4.539,
+              6.737
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "請眾為了上主的豐功偉業而讚美他，",
+          "phonetic": "Qǐng zhòng wèi le Shàng zhǔ de fēng gōng wěi yè ér zàn měi tā,",
+          "timing": {
+            "full": [
+              7.329,
+              10.303
+            ],
+            "passage": [
+              0.0,
+              3.076
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "請眾為了上主的無限偉大而讚美他！",
+          "phonetic": "qǐng zhòng wèi le Shàng zhǔ de wú xiàn wěi dà ér zàn měi tā!",
+          "timing": {
+            "full": [
+              10.645,
+              13.697
+            ],
+            "passage": [
+              3.418,
+              6.471
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "請眾吹起號角讚美他，",
+          "phonetic": "Qǐng zhòng chuī qǐ hào jiǎo zàn měi tā,",
+          "timing": {
+            "full": [
+              14.289,
+              16.171
+            ],
+            "passage": [
+              0.0,
+              1.984
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "請眾彈琴奏瑟讚美他！",
+          "phonetic": "qǐng zhòng tán qín zòu sè zàn měi tā!",
+          "timing": {
+            "full": [
+              16.461,
+              18.487
+            ],
+            "passage": [
+              2.274,
+              4.3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "請眾敲鼓舞蹈讚美他，",
+          "phonetic": "Qǐng zhòng qiāo gǔ wǔ dǎo zàn měi tā,",
+          "timing": {
+            "full": [
+              19.079,
+              20.921
+            ],
+            "passage": [
+              0.0,
+              1.945
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "請眾拉絃吹笛讚美他！",
+          "phonetic": "qǐng zhòng lā xián chuī dí zàn měi tā!",
+          "timing": {
+            "full": [
+              21.237,
+              23.382
+            ],
+            "passage": [
+              2.261,
+              4.405
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "請眾以聲洪的鐃鈸讚美他，",
+          "phonetic": "Qǐng zhòng yǐ shēng hóng de náo bó zàn měi tā,",
+          "timing": {
+            "full": [
+              23.974,
+              26.355
+            ],
+            "passage": [
+              0.0,
+              2.484
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "請眾以響亮的鐃鈸讚美他！",
+          "phonetic": "qǐng zhòng yǐ xiǎng liàng de náo bó zàn měi tā!",
+          "timing": {
+            "full": [
+              26.684,
+              29.039
+            ],
+            "passage": [
+              2.813,
+              5.168
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "一切有氣息的，請讚美上主！",
+          "phonetic": "Yī qiè yǒu qì xī de, qǐng zàn měi Shàng zhǔ!",
+          "timing": {
+            "full": [
+              29.632,
+              32.237
+            ],
+            "passage": [
+              0.0,
+              2.708
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "亞肋路亞。",
+          "phonetic": "Yà lèi lù yà.",
+          "timing": {
+            "full": [
+              32.842,
+              33.829
+            ],
+            "passage": [
+              3.316,
+              4.303
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

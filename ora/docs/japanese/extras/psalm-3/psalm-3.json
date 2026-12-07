@@ -1,0 +1,406 @@
+{
+  "id": "psalm-3",
+  "lang": "japanese",
+  "title": "詩編第3編",
+  "title_tooltip": "Shihen dai 3-hen = Psalm 3",
+  "tts": {
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "賛歌。ダビデの詩。",
+          "phonetic": "Sanka. Dabide no uta.",
+          "timing": {
+            "full": [
+              0.0,
+              2.289
+            ],
+            "passage": [
+              0.0,
+              2.289
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "ダビデがその子アブサロムを逃れたとき。",
+          "phonetic": "Dabide ga sono ko Abusaromu o nogareta toki.",
+          "timing": {
+            "full": [
+              3.118,
+              5.487
+            ],
+            "passage": [
+              3.118,
+              5.487
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "主よ、わたしを苦しめる者は　どこまで増えるのでしょうか。",
+          "phonetic": "Shu yo, watashi o kurushimeru mono wa doko made fueru no deshō ka.",
+          "timing": {
+            "full": [
+              6.355,
+              10.224
+            ],
+            "passage": [
+              0.0,
+              3.971
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "多くの者がわたしに立ち向かい",
+          "phonetic": "Ōku no mono ga watashi ni tachimukai",
+          "timing": {
+            "full": [
+              11.066,
+              12.974
+            ],
+            "passage": [
+              4.816,
+              6.776
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "多くの者がわたしに言います",
+          "phonetic": "ōku no mono ga watashi ni iimasu",
+          "timing": {
+            "full": [
+              12.974,
+              14.776
+            ],
+            "passage": [
+              0.0,
+              1.971
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "「彼に神の救いなどあるものか」と。",
+          "phonetic": "\"Kare ni Kami no sukui nado aru mono ka\" to.",
+          "timing": {
+            "full": [
+              15.118,
+              17.368
+            ],
+            "passage": [
+              2.3,
+              4.589
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "〔セラ〕",
+          "phonetic": "Sera",
+          "tts": "セラ。",
+          "timing": {
+            "full": [
+              18.171,
+              18.605
+            ],
+            "passage": [
+              5.395,
+              5.829
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "主よ、それでも　あなたはわたしの盾、",
+          "phonetic": "Shu yo, sore de mo anata wa watashi no tate,",
+          "timing": {
+            "full": [
+              19.434,
+              22.092
+            ],
+            "passage": [
+              0.0,
+              2.761
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "わたしの栄え　わたしの頭を高くあげてくださる方。",
+          "phonetic": "watashi no sakae watashi no atama o takaku agete kudasaru kata.",
+          "timing": {
+            "full": [
+              22.526,
+              25.803
+            ],
+            "passage": [
+              3.195,
+              6.471
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "主に向かって声をあげれば",
+          "phonetic": "Shu ni mukatte koe o agereba",
+          "timing": {
+            "full": [
+              26.618,
+              28.237
+            ],
+            "passage": [
+              0.0,
+              1.721
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "聖なる山から答えてくださいます。",
+          "phonetic": "sei naru yama kara kotaete kudasaimasu.",
+          "timing": {
+            "full": [
+              28.395,
+              30.579
+            ],
+            "passage": [
+              1.879,
+              4.063
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5c",
+          "text": "〔セラ〕",
+          "phonetic": "Sera",
+          "tts": "セラ。",
+          "timing": {
+            "full": [
+              31.382,
+              31.816
+            ],
+            "passage": [
+              4.868,
+              5.303
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "身を横たえて眠り",
+          "phonetic": "Mi o yokotaete nemuri",
+          "timing": {
+            "full": [
+              32.645,
+              33.803
+            ],
+            "passage": [
+              0.0,
+              1.261
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "わたしはまた、目覚めます。",
+          "phonetic": "watashi wa mata, mezamemasu.",
+          "timing": {
+            "full": [
+              33.803,
+              35.908
+            ],
+            "passage": [
+              1.261,
+              3.366
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "主が支えていてくださいます。",
+          "phonetic": "Shu ga sasaete ite kudasaimasu.",
+          "timing": {
+            "full": [
+              36.724,
+              38.566
+            ],
+            "passage": [
+              4.184,
+              6.026
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "いかに多くの民に包囲されても",
+          "phonetic": "Ika ni ōku no tami ni hōi sarete mo",
+          "timing": {
+            "full": [
+              39.408,
+              41.382
+            ],
+            "passage": [
+              0.0,
+              2.076
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "決して恐れません。",
+          "phonetic": "kesshite osoremasen.",
+          "timing": {
+            "full": [
+              41.395,
+              42.605
+            ],
+            "passage": [
+              2.089,
+              3.3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "主よ、立ち上がってください。　わたしの神よ、お救いください。",
+          "phonetic": "Shu yo, tachiagatte kudasai. Watashi no Kami yo, o-sukui kudasai.",
+          "timing": {
+            "full": [
+              43.461,
+              48.592
+            ],
+            "passage": [
+              0.0,
+              5.237
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "すべての敵の顎を打ち",
+          "phonetic": "Subete no teki no ago o uchi",
+          "timing": {
+            "full": [
+              49.447,
+              50.895
+            ],
+            "passage": [
+              6.092,
+              7.539
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "神に逆らう者の歯を砕いてください。",
+          "phonetic": "Kami ni sakarau mono no ha o kudaite kudasai.",
+          "timing": {
+            "full": [
+              50.895,
+              53.237
+            ],
+            "passage": [
+              7.539,
+              9.882
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "救いは主のもとにあります。",
+          "phonetic": "Sukui wa Shu no moto ni arimasu.",
+          "timing": {
+            "full": [
+              54.092,
+              55.895
+            ],
+            "passage": [
+              0.0,
+              1.905
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "あなたの祝福が　あなたの民の上にありますように。",
+          "phonetic": "Anata no shukufuku ga anata no tami no ue ni arimasu yō ni.",
+          "timing": {
+            "full": [
+              56.75,
+              59.763
+            ],
+            "passage": [
+              2.763,
+              5.776
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9c",
+          "text": "〔セラ〕",
+          "phonetic": "Sera",
+          "tts": "セラ。",
+          "timing": {
+            "full": [
+              60.592,
+              61.026
+            ],
+            "passage": [
+              6.605,
+              7.039
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

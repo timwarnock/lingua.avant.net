@@ -1,0 +1,243 @@
+{
+  "id": "psalm-150",
+  "lang": "english",
+  "title": "Psalm 150",
+  "title_tooltip": "Psalmus 150",
+  "tts": {
+    "voice": "en-GB-SoniaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Praise ye the LORD.",
+          "phonetic": "Praise ye the LORD.",
+          "tts": "Praise ye the Lord.",
+          "timing": {
+            "full": [
+              0.0,
+              1.405
+            ],
+            "passage": [
+              0.0,
+              1.405
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Praise God in his sanctuary:",
+          "phonetic": "Praise God in his sanctuary:",
+          "timing": {
+            "full": [
+              1.788,
+              3.603
+            ],
+            "passage": [
+              1.788,
+              3.59
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "praise him in the firmament of his power.",
+          "phonetic": "praise him in the firmament of his power.",
+          "timing": {
+            "full": [
+              3.945,
+              6.195
+            ],
+            "passage": [
+              3.932,
+              6.182
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Praise him for his mighty acts:",
+          "phonetic": "Praise him for his mighty acts:",
+          "timing": {
+            "full": [
+              6.577,
+              8.537
+            ],
+            "passage": [
+              0.0,
+              2.087
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "praise him according to his excellent greatness.",
+          "phonetic": "praise him according to his excellent greatness.",
+          "timing": {
+            "full": [
+              8.866,
+              11.524
+            ],
+            "passage": [
+              2.43,
+              5.088
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Praise him with the sound of the trumpet:",
+          "phonetic": "Praise him with the sound of the trumpet:",
+          "timing": {
+            "full": [
+              11.906,
+              14.037
+            ],
+            "passage": [
+              0.0,
+              2.232
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "praise him with the psaltery and harp.",
+          "phonetic": "praise him with the psaltery and harp.",
+          "tts": "praise him with the sawl-terry and harp.",
+          "timing": {
+            "full": [
+              14.406,
+              16.709
+            ],
+            "passage": [
+              2.601,
+              4.903
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Praise him with the timbrel and dance:",
+          "phonetic": "Praise him with the timbrel and dance:",
+          "tts": "Praise him with the tim-brel and dance:",
+          "timing": {
+            "full": [
+              17.105,
+              19.237
+            ],
+            "passage": [
+              0.0,
+              2.247
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "praise him with stringed instruments and organs.",
+          "phonetic": "praise him with stringed instruments and organs.",
+          "timing": {
+            "full": [
+              19.579,
+              22.118
+            ],
+            "passage": [
+              2.589,
+              5.116
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Praise him upon the loud cymbals:",
+          "phonetic": "Praise him upon the loud cymbals:",
+          "timing": {
+            "full": [
+              22.513,
+              24.487
+            ],
+            "passage": [
+              0.0,
+              2.076
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "praise him upon the high sounding cymbals.",
+          "phonetic": "praise him upon the high sounding cymbals.",
+          "timing": {
+            "full": [
+              24.829,
+              27.224
+            ],
+            "passage": [
+              2.418,
+              4.813
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Let every thing that hath breath praise the LORD.",
+          "phonetic": "Let every thing that hath breath praise the LORD.",
+          "tts": "Let every thing that hath breath praise the Lord.",
+          "timing": {
+            "full": [
+              27.605,
+              30.329
+            ],
+            "passage": [
+              0.0,
+              2.813
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "Praise ye the LORD.",
+          "phonetic": "Praise ye the LORD.",
+          "tts": "Praise ye the Lord.",
+          "timing": {
+            "full": [
+              30.724,
+              31.974
+            ],
+            "passage": [
+              3.237,
+              4.474
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

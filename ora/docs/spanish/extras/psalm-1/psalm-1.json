@@ -1,0 +1,268 @@
+{
+  "id": "psalm-1",
+  "lang": "spanish",
+  "title": "Salmo 1",
+  "title_tooltip": "Psalm 1",
+  "tts": {
+    "voice": "es-ES-AlvaroNeural",
+    "rate": "-6%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Dichoso el hombre que no sigue el consejo de los impíos,",
+          "phonetic": "Dichoso el hombre que no sigue el consejo de los impíos,",
+          "timing": {
+            "full": [
+              0.0,
+              2.946
+            ],
+            "passage": [
+              0.0,
+              2.946
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "ni entra por la senda de los pecadores,",
+          "phonetic": "ni entra por la senda de los pecadores,",
+          "timing": {
+            "full": [
+              3.225,
+              5.087
+            ],
+            "passage": [
+              3.225,
+              5.087
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "ni se sienta en la reunión de los cínicos;",
+          "phonetic": "ni se sienta en la reunión de los cínicos;",
+          "timing": {
+            "full": [
+              5.382,
+              7.523
+            ],
+            "passage": [
+              5.382,
+              7.696
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "sino que su gozo es la ley del Señor,",
+          "phonetic": "sino que su gozo es la ley del Señor,",
+          "timing": {
+            "full": [
+              7.736,
+              9.611
+            ],
+            "passage": [
+              0.0,
+              2.095
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "y medita su ley día y noche.",
+          "phonetic": "y medita su ley día y noche.",
+          "timing": {
+            "full": [
+              9.944,
+              11.593
+            ],
+            "passage": [
+              2.44,
+              4.089
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Será como un árbol plantado al borde de la acequia:",
+          "phonetic": "Será como un árbol plantado al borde de la acequia:",
+          "timing": {
+            "full": [
+              12.51,
+              15.063
+            ],
+            "passage": [
+              0.0,
+              2.653
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "da fruto en su sazón",
+          "phonetic": "da fruto en su sazón",
+          "timing": {
+            "full": [
+              15.382,
+              16.473
+            ],
+            "passage": [
+              2.972,
+              4.063
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "y no se marchitan sus hojas;",
+          "phonetic": "y no se marchitan sus hojas;",
+          "timing": {
+            "full": [
+              16.486,
+              17.989
+            ],
+            "passage": [
+              4.076,
+              5.579
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "y cuanto emprende tiene buen fin.",
+          "phonetic": "y cuanto emprende tiene buen fin.",
+          "timing": {
+            "full": [
+              18.336,
+              20.238
+            ],
+            "passage": [
+              5.929,
+              7.831
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "No así los impíos, no así;",
+          "phonetic": "No así los impíos, no así;",
+          "timing": {
+            "full": [
+              21.154,
+              23.082
+            ],
+            "passage": [
+              0.0,
+              2.028
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "serán paja que arrebata el viento.",
+          "phonetic": "serán paja que arrebata el viento.",
+          "timing": {
+            "full": [
+              23.388,
+              25.223
+            ],
+            "passage": [
+              2.334,
+              4.169
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "En el juicio los impíos no se levantarán,",
+          "phonetic": "En el juicio los impíos no se levantarán,",
+          "timing": {
+            "full": [
+              26.142,
+              28.416
+            ],
+            "passage": [
+              0.0,
+              2.376
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "ni los pecadores en la asamblea de los justos.",
+          "phonetic": "ni los pecadores en la asamblea de los justos.",
+          "timing": {
+            "full": [
+              28.722,
+              31.115
+            ],
+            "passage": [
+              2.681,
+              5.075
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Porque el Señor protege el camino de los justos,",
+          "phonetic": "Porque el Señor protege el camino de los justos,",
+          "timing": {
+            "full": [
+              32.031,
+              34.518
+            ],
+            "passage": [
+              0.0,
+              2.587
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "pero el camino de los impíos acaba mal.",
+          "phonetic": "pero el camino de los impíos acaba mal.",
+          "timing": {
+            "full": [
+              34.731,
+              36.952
+            ],
+            "passage": [
+              2.799,
+              5.02
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

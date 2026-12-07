@@ -1,0 +1,358 @@
+{
+  "id": "psalm-3",
+  "lang": "latin",
+  "title": "Psalmus 3",
+  "title_tooltip": "Psalm 3",
+  "tts": {
+    "voice": "it-IT-DiegoNeural",
+    "rate": "-15%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Psalmus David,",
+          "phonetic": "Psalmus David,",
+          "timing": {
+            "full": [
+              0.0,
+              1.241
+            ],
+            "passage": [
+              0.0,
+              1.241
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "cum fugeret a facie Absalom filii sui.",
+          "phonetic": "cum fugeret a facie Absalom filii sui.",
+          "timing": {
+            "full": [
+              1.506,
+              4.403
+            ],
+            "passage": [
+              1.506,
+              4.403
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Domine, quid multiplicati sunt qui tribulant me?",
+          "phonetic": "Domine, quid multiplicati sunt qui tribulant me?",
+          "timing": {
+            "full": [
+              5.456,
+              9.353
+            ],
+            "passage": [
+              0.0,
+              4.006
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "Multi insurgunt adversum me;",
+          "phonetic": "Multi insurgunt adversum me;",
+          "timing": {
+            "full": [
+              10.397,
+              12.309
+            ],
+            "passage": [
+              5.059,
+              7.25
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "multi dicunt animae meae:",
+          "phonetic": "multi dicunt animae meae:",
+          "timing": {
+            "full": [
+              12.618,
+              14.294
+            ],
+            "passage": [
+              0.0,
+              1.859
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "Non est salus ipsi in Deo ejus.",
+          "phonetic": "Non est salus ipsi in Déo eius.",
+          "timing": {
+            "full": [
+              14.588,
+              17.103
+            ],
+            "passage": [
+              2.153,
+              4.668
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Tu autem Domine, susceptor meus es,",
+          "phonetic": "Tu autem Domine, susceptor meus es,",
+          "timing": {
+            "full": [
+              18.147,
+              21.029
+            ],
+            "passage": [
+              0.0,
+              2.991
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "gloria mea, et exaltans caput meum.",
+          "phonetic": "gloria mea, et exaltans caput meum.",
+          "timing": {
+            "full": [
+              21.338,
+              24.588
+            ],
+            "passage": [
+              3.3,
+              6.55
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Voce mea ad Dominum clamavi;",
+          "phonetic": "Voce mea ad Dominum clamavi;",
+          "timing": {
+            "full": [
+              25.632,
+              27.676
+            ],
+            "passage": [
+              0.0,
+              2.153
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "et exaudivit me de monte sancto suo.",
+          "phonetic": "et exaudivit me de monte sànkto suo.",
+          "timing": {
+            "full": [
+              27.941,
+              30.809
+            ],
+            "passage": [
+              2.418,
+              5.285
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Ego dormivi, et soporatus sum;",
+          "phonetic": "Ego dormivi, et soporatus sum;",
+          "timing": {
+            "full": [
+              31.838,
+              34.618
+            ],
+            "passage": [
+              0.0,
+              2.888
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "et exsurrexi,",
+          "phonetic": "et exsurrexi,",
+          "timing": {
+            "full": [
+              34.912,
+              36.029
+            ],
+            "passage": [
+              3.182,
+              4.3
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "quia Dominus suscepit me.",
+          "phonetic": "quia Dominus suscepit me.",
+          "timing": {
+            "full": [
+              36.162,
+              38.029
+            ],
+            "passage": [
+              4.432,
+              6.3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Non timebo millia populi",
+          "phonetic": "Non timebo millia populi",
+          "timing": {
+            "full": [
+              39.059,
+              40.706
+            ],
+            "passage": [
+              0.0,
+              1.756
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "circumdantis me.",
+          "phonetic": "circumdantis me.",
+          "timing": {
+            "full": [
+              40.721,
+              42.015
+            ],
+            "passage": [
+              1.771,
+              3.065
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Exsurge, Domine; salvum me fac, Deus meus.",
+          "phonetic": "Exsurge, Domine; salvum me fac, Déus meus.",
+          "timing": {
+            "full": [
+              43.044,
+              47.956
+            ],
+            "passage": [
+              0.0,
+              5.021
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "Quoniam tu percussisti omnes adversantes mihi sine causa;",
+          "phonetic": "Quoniam tu percussisti omnes adversantes michi sine causa;",
+          "timing": {
+            "full": [
+              49.0,
+              53.118
+            ],
+            "passage": [
+              6.074,
+              10.191
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "dentes peccatorum contrivisti.",
+          "phonetic": "dentes peccatorum contrivisti.",
+          "timing": {
+            "full": [
+              53.412,
+              55.706
+            ],
+            "passage": [
+              10.485,
+              12.779
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Domini est salus;",
+          "phonetic": "Domini est salus;",
+          "timing": {
+            "full": [
+              56.75,
+              58.309
+            ],
+            "passage": [
+              0.0,
+              1.668
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "et super populum tuum benedictio tua.",
+          "phonetic": "et super populum tuum benedictio tua.",
+          "timing": {
+            "full": [
+              58.618,
+              61.426
+            ],
+            "passage": [
+              1.976,
+              4.785
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

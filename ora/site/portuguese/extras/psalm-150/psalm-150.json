@@ -1,0 +1,238 @@
+{
+  "id": "psalm-150",
+  "lang": "portuguese",
+  "title": "Salmo 150",
+  "title_tooltip": "Psalm 150",
+  "tts": {
+    "voice": "pt-BR-FranciscaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Aleluia!",
+          "phonetic": "Aleluia!",
+          "timing": {
+            "full": [
+              0.0,
+              0.853
+            ],
+            "passage": [
+              0.0,
+              0.853
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Louvai a Deus no seu santuário;",
+          "phonetic": "Louvai a Deus no seu santuário;",
+          "timing": {
+            "full": [
+              1.132,
+              2.96
+            ],
+            "passage": [
+              1.132,
+              2.96
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "louvai-o no firmamento do seu poder.",
+          "phonetic": "louvai-o no firmamento do seu poder.",
+          "timing": {
+            "full": [
+              3.237,
+              5.25
+            ],
+            "passage": [
+              3.237,
+              5.25
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Louvai-o pelos seus prodígios;",
+          "phonetic": "Louvai-o pelos seus prodígios;",
+          "timing": {
+            "full": [
+              5.526,
+              7.21
+            ],
+            "passage": [
+              0.0,
+              1.787
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "louvai-o na medida da sua imensa grandeza!",
+          "phonetic": "louvai-o na medida da sua imensa grandeza!",
+          "timing": {
+            "full": [
+              7.316,
+              9.842
+            ],
+            "passage": [
+              1.892,
+              4.418
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Louvai-o ao som da trombeta;",
+          "phonetic": "Louvai-o ao som da trombeta;",
+          "timing": {
+            "full": [
+              10.118,
+              11.684
+            ],
+            "passage": [
+              0.0,
+              1.668
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "louvai-o com a harpa e a lira!",
+          "phonetic": "louvai-o com a harpa e a lira!",
+          "timing": {
+            "full": [
+              11.882,
+              13.553
+            ],
+            "passage": [
+              1.866,
+              3.537
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Louvai-o com tambores e danças;",
+          "phonetic": "Louvai-o com tambores e danças;",
+          "timing": {
+            "full": [
+              13.829,
+              15.671
+            ],
+            "passage": [
+              0.0,
+              1.945
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "louvai-o com instrumentos de corda e flautas!",
+          "phonetic": "louvai-o com instrumentos de corda e flautas!",
+          "timing": {
+            "full": [
+              15.776,
+              18.355
+            ],
+            "passage": [
+              2.05,
+              4.629
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Louvai-o com címbalos sonoros;",
+          "phonetic": "Louvai-o com címbalos sonoros;",
+          "timing": {
+            "full": [
+              18.632,
+              20.513
+            ],
+            "passage": [
+              0.0,
+              1.984
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "louvai-o com címbalos de aclamação!",
+          "phonetic": "louvai-o com címbalos de aclamação!",
+          "timing": {
+            "full": [
+              20.592,
+              22.737
+            ],
+            "passage": [
+              2.063,
+              4.208
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Tudo o que respira louve o Senhor!",
+          "phonetic": "Tudo o que respira louve o Senhor!",
+          "timing": {
+            "full": [
+              23.013,
+              24.737
+            ],
+            "passage": [
+              0.0,
+              1.826
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "Aleluia!",
+          "phonetic": "Aleluia!",
+          "timing": {
+            "full": [
+              25.013,
+              25.763
+            ],
+            "passage": [
+              2.105,
+              2.855
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

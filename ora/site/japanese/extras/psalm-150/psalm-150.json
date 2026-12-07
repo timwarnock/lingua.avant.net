@@ -1,0 +1,238 @@
+{
+  "id": "psalm-150",
+  "lang": "japanese",
+  "title": "詩編第150編",
+  "title_tooltip": "Shihen dai 150-hen = Psalm 150",
+  "tts": {
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "ハレルヤ。",
+          "phonetic": "Hareruya.",
+          "timing": {
+            "full": [
+              0.0,
+              0.774
+            ],
+            "passage": [
+              0.0,
+              0.774
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "聖所で　神を賛美せよ。",
+          "phonetic": "Seisho de Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              1.592,
+              3.289
+            ],
+            "passage": [
+              1.592,
+              3.289
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "大空の砦で　神を賛美せよ。",
+          "phonetic": "Ōzora no toride de Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              4.118,
+              6.421
+            ],
+            "passage": [
+              4.118,
+              6.421
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "力強い御業のゆえに　神を賛美せよ。",
+          "phonetic": "Chikarazuyoi miwaza no yue ni Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              7.224,
+              10.0
+            ],
+            "passage": [
+              0.0,
+              2.879
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "大きな御力のゆえに　神を賛美せよ。",
+          "phonetic": "Ōkina michikara no yue ni Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              10.803,
+              13.434
+            ],
+            "passage": [
+              3.684,
+              6.316
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "角笛を吹いて　神を賛美せよ。",
+          "phonetic": "Tsunobue o fuite Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              14.237,
+              16.474
+            ],
+            "passage": [
+              0.0,
+              2.339
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "琴と竪琴を奏でて　神を賛美せよ。",
+          "phonetic": "Koto to tategoto o kanadete Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              17.276,
+              19.987
+            ],
+            "passage": [
+              3.145,
+              5.855
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "太鼓に合わせて踊りながら　神を賛美せよ。",
+          "phonetic": "Taiko ni awasete odorinagara Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              20.789,
+              23.5
+            ],
+            "passage": [
+              0.0,
+              2.813
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "弦をかき鳴らし笛を吹いて　神を賛美せよ。",
+          "phonetic": "Gen o kakinarashi fue o fuite Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              24.316,
+              27.25
+            ],
+            "passage": [
+              3.632,
+              6.566
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "シンバルを鳴らし　神を賛美せよ。",
+          "phonetic": "Shinbaru o narashi Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              28.079,
+              30.184
+            ],
+            "passage": [
+              0.0,
+              2.208
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "シンバルを響かせて　神を賛美せよ。",
+          "phonetic": "Shinbaru o hibikasete Kami o sanbi seyo.",
+          "timing": {
+            "full": [
+              30.987,
+              33.487
+            ],
+            "passage": [
+              3.013,
+              5.513
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "息あるものはこぞって　主を賛美せよ。",
+          "phonetic": "Iki aru mono wa kozotte Shu o sanbi seyo.",
+          "timing": {
+            "full": [
+              34.289,
+              36.737
+            ],
+            "passage": [
+              0.0,
+              2.55
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "ハレルヤ。",
+          "phonetic": "Hareruya.",
+          "timing": {
+            "full": [
+              37.539,
+              38.21
+            ],
+            "passage": [
+              3.355,
+              4.026
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

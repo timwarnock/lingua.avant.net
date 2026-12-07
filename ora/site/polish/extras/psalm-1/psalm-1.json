@@ -1,0 +1,268 @@
+{
+  "id": "psalm-1",
+  "lang": "polish",
+  "title": "Psalm 1",
+  "title_tooltip": "Psalm 1",
+  "tts": {
+    "voice": "pl-PL-ZofiaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Szczęśliwy mąż, który nie idzie za radą występnych,",
+          "phonetic": "Szczęśliwy mąż, który nie idzie za radą występnych,",
+          "timing": {
+            "full": [
+              0.0,
+              2.773
+            ],
+            "passage": [
+              0.0,
+              2.773
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "nie wchodzi na drogę grzeszników",
+          "phonetic": "nie wchodzi na drogę grzeszników",
+          "timing": {
+            "full": [
+              2.984,
+              4.589
+            ],
+            "passage": [
+              2.905,
+              4.51
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "i nie siada w kole szyderców,",
+          "phonetic": "i nie siada w kole szyderców,",
+          "timing": {
+            "full": [
+              4.655,
+              6.155
+            ],
+            "passage": [
+              4.589,
+              6.141
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "lecz ma upodobanie w Prawie Pana,",
+          "phonetic": "lecz ma upodobanie w Prawie Pana,",
+          "timing": {
+            "full": [
+              6.444,
+              8.22
+            ],
+            "passage": [
+              0.0,
+              1.812
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "nad Jego Prawem rozmyśla dniem i nocą.",
+          "phonetic": "nad Jego Prawem rozmyśla dniem i nocą.",
+          "timing": {
+            "full": [
+              8.628,
+              10.799
+            ],
+            "passage": [
+              1.944,
+              4.141
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Jest on jak drzewo zasadzone nad płynącą wodą,",
+          "phonetic": "Jest on jak drzewo zasadzone nad płynącą wodą,",
+          "timing": {
+            "full": [
+              11.841,
+              14.368
+            ],
+            "passage": [
+              0.0,
+              2.628
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "które wydaje owoc w swoim czasie,",
+          "phonetic": "które wydaje owoc w swoim czasie,",
+          "timing": {
+            "full": [
+              14.46,
+              16.276
+            ],
+            "passage": [
+              2.72,
+              4.536
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "a liście jego nie więdną:",
+          "phonetic": "a liście jego nie więdną:",
+          "timing": {
+            "full": [
+              16.552,
+              17.815
+            ],
+            "passage": [
+              4.812,
+              6.076
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "co uczyni, pomyślnie wypada.",
+          "phonetic": "co uczyni, pomyślnie wypada.",
+          "timing": {
+            "full": [
+              18.197,
+              20.039
+            ],
+            "passage": [
+              6.457,
+              8.299
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Nie tak występni, nie tak:",
+          "phonetic": "Nie tak występni, nie tak:",
+          "timing": {
+            "full": [
+              21.039,
+              22.539
+            ],
+            "passage": [
+              0.0,
+              1.602
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "są oni jak plewa, którą wiatr rozmiata.",
+          "phonetic": "są oni jak plewa, którą wiatr rozmiata.",
+          "timing": {
+            "full": [
+              22.841,
+              25.262
+            ],
+            "passage": [
+              1.905,
+              4.326
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Toteż występni nie ostoją się na sądzie",
+          "phonetic": "Toteż występni nie ostoją się na sądzie",
+          "timing": {
+            "full": [
+              26.276,
+              28.329
+            ],
+            "passage": [
+              0.0,
+              2.129
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "ani grzesznicy - w zgromadzeniu sprawiedliwych,",
+          "phonetic": "ani grzesznicy - w zgromadzeniu sprawiedliwych,",
+          "timing": {
+            "full": [
+              28.368,
+              31.21
+            ],
+            "passage": [
+              2.168,
+              4.866
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "bo Pan uznaje drogę sprawiedliwych,",
+          "phonetic": "bo Pan uznaje drogę sprawiedliwych,",
+          "timing": {
+            "full": [
+              31.592,
+              33.526
+            ],
+            "passage": [
+              0.0,
+              2.049
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "a droga występnych zaginie.",
+          "phonetic": "a droga występnych zaginie.",
+          "timing": {
+            "full": [
+              33.882,
+              35.382
+            ],
+            "passage": [
+              2.207,
+              3.747
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

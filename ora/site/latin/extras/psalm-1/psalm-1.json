@@ -1,0 +1,268 @@
+{
+  "id": "psalm-1",
+  "lang": "latin",
+  "title": "Psalmus 1",
+  "title_tooltip": "Psalm 1",
+  "tts": {
+    "voice": "it-IT-DiegoNeural",
+    "rate": "-15%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Beatus vir qui non abiit in consilio impiorum,",
+          "phonetic": "Beatus vir qui non abiit in consilio impiorum,",
+          "timing": {
+            "full": [
+              0.0,
+              3.315
+            ],
+            "passage": [
+              0.0,
+              3.315
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "et in via peccatorum non stetit,",
+          "phonetic": "et in via peccatorum non stetit,",
+          "timing": {
+            "full": [
+              3.668,
+              5.712
+            ],
+            "passage": [
+              3.668,
+              5.712
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "et in cathedra pestilentiae non sedit;",
+          "phonetic": "et in cathedra pestilentiae non sedit;",
+          "timing": {
+            "full": [
+              6.074,
+              8.588
+            ],
+            "passage": [
+              6.074,
+              8.706
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "sed in lege Domini voluntas ejus,",
+          "phonetic": "sed in lege Domini voluntas eius,",
+          "timing": {
+            "full": [
+              8.897,
+              11.441
+            ],
+            "passage": [
+              0.0,
+              2.638
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "et in lege ejus meditabitur die ac nocte.",
+          "phonetic": "et in lege eius meditabitur die ac nocte.",
+          "timing": {
+            "full": [
+              11.809,
+              15.265
+            ],
+            "passage": [
+              2.976,
+              6.403
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Et erit tamquam lignum quod plantatum est secus decursus aquarum,",
+          "phonetic": "Et erit tamquam lignum quod plantatum est secus decursus aquarum,",
+          "timing": {
+            "full": [
+              16.294,
+              21.0
+            ],
+            "passage": [
+              0.0,
+              4.815
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "quod fructum suum dabit in tempore suo:",
+          "phonetic": "quod fructum suum dabit in tempore suo:",
+          "timing": {
+            "full": [
+              21.132,
+              23.868
+            ],
+            "passage": [
+              4.947,
+              7.682
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "et folium ejus non defluet;",
+          "phonetic": "et folium eius non defluet;",
+          "timing": {
+            "full": [
+              24.132,
+              26.25
+            ],
+            "passage": [
+              7.956,
+              10.074
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "et omnia quaecumque faciet prosperabuntur.",
+          "phonetic": "et omnia quaecumque faciet prosperabuntur.",
+          "timing": {
+            "full": [
+              26.574,
+              29.485
+            ],
+            "passage": [
+              10.397,
+              13.309
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Non sic impii, non sic;",
+          "phonetic": "Non sic impii, non sic;",
+          "timing": {
+            "full": [
+              30.515,
+              32.5
+            ],
+            "passage": [
+              0.0,
+              2.094
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "sed tamquam pulvis quem projicit ventus a facie terrae.",
+          "phonetic": "sed tamquam pulvis quem proiicit ventus a facie terrae.",
+          "timing": {
+            "full": [
+              32.794,
+              36.809
+            ],
+            "passage": [
+              2.388,
+              6.403
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Ideo non resurgent impii in judicio,",
+          "phonetic": "Ideo non resurgent impii in iudicio,",
+          "timing": {
+            "full": [
+              37.853,
+              40.397
+            ],
+            "passage": [
+              0.0,
+              2.653
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "neque peccatores in concilio justorum,",
+          "phonetic": "neque peccatores in concilio iustorum,",
+          "timing": {
+            "full": [
+              40.765,
+              43.588
+            ],
+            "passage": [
+              3.006,
+              5.918
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "quoniam novit Dominus viam justorum;",
+          "phonetic": "quoniam novit Dominus viam iustorum;",
+          "timing": {
+            "full": [
+              43.897,
+              46.5
+            ],
+            "passage": [
+              0.0,
+              2.712
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "et iter impiorum peribit.",
+          "phonetic": "et iter impiorum peribit.",
+          "timing": {
+            "full": [
+              46.779,
+              48.588
+            ],
+            "passage": [
+              2.991,
+              4.8
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

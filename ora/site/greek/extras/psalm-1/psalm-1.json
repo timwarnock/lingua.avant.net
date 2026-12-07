@@ -1,0 +1,268 @@
+{
+  "id": "psalm-1",
+  "lang": "greek",
+  "title": "Ψαλμός 1",
+  "title_tooltip": "Psalmos 1 = Psalm 1",
+  "tts": {
+    "voice": "el-GR-NestorasNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Μακάριος ανήρ, ός ουκ επορεύθη εν βουλή ασεβών,",
+          "phonetic": "Ma-ká-ri-os a-nír, ós uk e-po-réf-thi en vu-lí a-se-vón,",
+          "timing": {
+            "full": [
+              0.0,
+              3.074
+            ],
+            "passage": [
+              0.0,
+              3.074
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "και εν οδώ αμαρτωλών ουκ έστη,",
+          "phonetic": "ke en o-thó a-mar-to-lón uk é-sti,",
+          "timing": {
+            "full": [
+              3.232,
+              4.718
+            ],
+            "passage": [
+              3.232,
+              4.718
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "και επί καθέδρα λοιμών ουκ εκάθισεν.",
+          "phonetic": "ke e-pí ka-thé-thra li-món uk e-ká-thi-sen.",
+          "timing": {
+            "full": [
+              4.863,
+              6.692
+            ],
+            "passage": [
+              4.863,
+              6.692
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Αλλά ή εν τω νόμω Κυρίου το θέλημα αυτού,",
+          "phonetic": "A-lá í en to nó-mo Ki-rí-u to thé-li-ma af-tú,",
+          "timing": {
+            "full": [
+              7.576,
+              9.616
+            ],
+            "passage": [
+              0.0,
+              2.139
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "και εν τω νόμω αυτού μελετήσει ημέρας και νυκτός.",
+          "phonetic": "ke en to nó-mo af-tú me-le-tí-si i-mé-ras ke ni-któs.",
+          "timing": {
+            "full": [
+              9.774,
+              11.984
+            ],
+            "passage": [
+              2.297,
+              4.508
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Και έσται ως το ξύλον το πεφυτευμένον παρά τας διεξόδους των υδάτων,",
+          "phonetic": "Ke é-ste os to xí-lon to pe-fi-tev-mé-non pa-rá tas thi-e-xó-thus ton i-thá-ton,",
+          "timing": {
+            "full": [
+              12.866,
+              16.076
+            ],
+            "passage": [
+              0.0,
+              3.297
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "ό τον καρπόν αυτού δώσει εν καιρώ αυτού,",
+          "phonetic": "ó ton kar-pón af-tú thó-si en ke-ró af-tú,",
+          "timing": {
+            "full": [
+              16.234,
+              18.76
+            ],
+            "passage": [
+              3.455,
+              5.982
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "και το φύλλον αυτού ουκ απορρυήσεται,",
+          "phonetic": "ke to fí-lon af-tú uk a-po-ri-í-se-te,",
+          "timing": {
+            "full": [
+              18.932,
+              20.537
+            ],
+            "passage": [
+              6.153,
+              7.758
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "και πάντα, όσα αν ποιή, κατευοδωθήσεται.",
+          "phonetic": "ke pán-da, ó-sa an pi-í, ka-tev-o-tho-thí-se-te.",
+          "timing": {
+            "full": [
+              20.682,
+              23.655
+            ],
+            "passage": [
+              7.903,
+              10.876
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Ουχ ούτως οι ασεβείς, ουχ ούτως,",
+          "phonetic": "Uch ú-tos i a-se-vís, uch ú-tos,",
+          "timing": {
+            "full": [
+              24.537,
+              26.655
+            ],
+            "passage": [
+              0.0,
+              2.232
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "αλλά ή ωσεί χνούς, όν εκρίπτει ο άνεμος από προσώπου της γής.",
+          "phonetic": "a-lá í o-sí chnús, ón e-krí-pti o á-ne-mos a-pó pro-só-pu tis yís.",
+          "timing": {
+            "full": [
+              26.826,
+              30.09
+            ],
+            "passage": [
+              2.403,
+              5.666
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Διά τούτο ουκ αναστήσονται ασεβείς εν κρίσει,",
+          "phonetic": "Thi-á tú-to uk a-na-stí-son-de a-se-vís en krí-si,",
+          "timing": {
+            "full": [
+              30.971,
+              33.3
+            ],
+            "passage": [
+              0.0,
+              2.442
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "ουδέ αμαρτωλοί εν βουλή δικαίων.",
+          "phonetic": "u-thé a-mar-to-lí en vu-lí thi-ké-on.",
+          "timing": {
+            "full": [
+              33.458,
+              35.103
+            ],
+            "passage": [
+              2.6,
+              4.245
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Ότι γινώσκει Κύριος οδόν δικαίων,",
+          "phonetic": "Ó-ti yi-nó-ski Kí-ri-os o-thón thi-ké-on,",
+          "timing": {
+            "full": [
+              35.984,
+              37.958
+            ],
+            "passage": [
+              0.0,
+              2.061
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "και οδός ασεβών απολείται.",
+          "phonetic": "ke o-thós a-se-vón a-po-lí-te.",
+          "timing": {
+            "full": [
+              38.116,
+              39.55
+            ],
+            "passage": [
+              2.218,
+              3.653
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

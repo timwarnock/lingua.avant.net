@@ -1,0 +1,268 @@
+{
+  "id": "psalm-1",
+  "lang": "italian",
+  "title": "Salmo 1",
+  "title_tooltip": "Psalm 1",
+  "tts": {
+    "voice": "it-IT-ElsaNeural",
+    "rate": "-10%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Beato l'uomo che non entra nel consiglio dei malvagi,",
+          "phonetic": "Beato l'uomo che non entra nel consiglio dei malvagi,",
+          "timing": {
+            "full": [
+              0.0,
+              3.578
+            ],
+            "passage": [
+              0.0,
+              3.578
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "non resta nella via dei peccatori",
+          "phonetic": "non resta nella via dei peccatori",
+          "timing": {
+            "full": [
+              3.8,
+              5.8
+            ],
+            "passage": [
+              3.8,
+              5.814
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "e non siede in compagnia degli arroganti,",
+          "phonetic": "e non siede in compagnia degli arroganti,",
+          "timing": {
+            "full": [
+              5.814,
+              8.244
+            ],
+            "passage": [
+              5.828,
+              8.356
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "ma nella legge del Signore trova la sua gioia,",
+          "phonetic": "ma nella legge del Signore trova la sua gioia,",
+          "timing": {
+            "full": [
+              8.564,
+              11.286
+            ],
+            "passage": [
+              0.0,
+              3.119
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "la sua legge medita giorno e notte.",
+          "phonetic": "la sua legge medita giorno e notte.",
+          "timing": {
+            "full": [
+              11.597,
+              14.069
+            ],
+            "passage": [
+              3.369,
+              5.842
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "È come albero piantato lungo corsi d'acqua,",
+          "phonetic": "È come albero piantato lungo corsi d'acqua,",
+          "timing": {
+            "full": [
+              14.361,
+              17.139
+            ],
+            "passage": [
+              0.0,
+              2.883
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "che dà frutto a suo tempo:",
+          "phonetic": "che dà frutto a suo tempo:",
+          "timing": {
+            "full": [
+              17.417,
+              18.861
+            ],
+            "passage": [
+              3.161,
+              4.606
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "le sue foglie non appassiscono",
+          "phonetic": "le sue foglie non appassiscono",
+          "timing": {
+            "full": [
+              19.139,
+              20.972
+            ],
+            "passage": [
+              4.883,
+              6.717
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "e tutto quello che fa, riesce bene.",
+          "phonetic": "e tutto quello che fa, riesce bene.",
+          "timing": {
+            "full": [
+              20.986,
+              23.181
+            ],
+            "passage": [
+              6.731,
+              8.925
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Non così, non così i malvagi,",
+          "phonetic": "Non così, non così i malvagi,",
+          "timing": {
+            "full": [
+              23.472,
+              25.792
+            ],
+            "passage": [
+              0.0,
+              2.411
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "ma come pula che il vento disperde;",
+          "phonetic": "ma come pula che il vento disperde;",
+          "timing": {
+            "full": [
+              26.069,
+              28.25
+            ],
+            "passage": [
+              2.619,
+              4.842
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "perciò non si alzeranno i malvagi nel giudizio",
+          "phonetic": "perciò non si alzeranno i malvagi nel giudizio",
+          "timing": {
+            "full": [
+              28.528,
+              31.403
+            ],
+            "passage": [
+              0.0,
+              3.231
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "né i peccatori nell'assemblea dei giusti,",
+          "phonetic": "né i peccatori nell'assemblea dei giusti,",
+          "timing": {
+            "full": [
+              31.417,
+              33.819
+            ],
+            "passage": [
+              3.244,
+              5.758
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "poiché il Signore veglia sul cammino dei giusti,",
+          "phonetic": "poiché il Signore veglia sul cammino dei giusti,",
+          "timing": {
+            "full": [
+              34.097,
+              37.069
+            ],
+            "passage": [
+              0.0,
+              3.078
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "mentre la via dei malvagi va in rovina.",
+          "phonetic": "mentre la via dei malvagi va in rovina.",
+          "timing": {
+            "full": [
+              37.306,
+              39.764
+            ],
+            "passage": [
+              3.314,
+              5.772
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

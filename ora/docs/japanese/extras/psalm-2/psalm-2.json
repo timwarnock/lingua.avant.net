@@ -1,0 +1,508 @@
+{
+  "id": "psalm-2",
+  "lang": "japanese",
+  "title": "詩編第2編",
+  "title_tooltip": "Shihen dai 2-hen = Psalm 2",
+  "tts": {
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "なにゆえ、国々は騒ぎ立ち",
+          "phonetic": "Naniyue, kuniguni wa sawagitachi",
+          "timing": {
+            "full": [
+              0.0,
+              2.178
+            ],
+            "passage": [
+              0.0,
+              2.178
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "人々はむなしく声をあげるのか。",
+          "phonetic": "hitobito wa munashiku koe o ageru no ka.",
+          "timing": {
+            "full": [
+              2.178,
+              4.037
+            ],
+            "passage": [
+              2.178,
+              4.037
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "なにゆえ、地上の王は構え、",
+          "phonetic": "Naniyue, chijō no ō wa kamae,",
+          "timing": {
+            "full": [
+              4.037,
+              7.158
+            ],
+            "passage": [
+              0.0,
+              2.445
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "支配者は結束して",
+          "phonetic": "shihaisha wa kessoku shite",
+          "timing": {
+            "full": [
+              7.158,
+              9.145
+            ],
+            "passage": [
+              2.879,
+              4.221
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "主に逆らい、",
+          "phonetic": "Shu ni sakarai,",
+          "timing": {
+            "full": [
+              9.145,
+              9.925
+            ],
+            "passage": [
+              4.221,
+              5.142
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "主の油注がれた方に逆らうのか",
+          "phonetic": "Shu no abura sosogareta kata ni sakarau no ka",
+          "timing": {
+            "full": [
+              9.925,
+              12.618
+            ],
+            "passage": [
+              5.511,
+              7.839
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "「我らは、枷をはずし",
+          "phonetic": "\"Warera wa, kase o hazushi",
+          "timing": {
+            "full": [
+              12.618,
+              14.864
+            ],
+            "passage": [
+              0.0,
+              1.879
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "縄を切って投げ捨てよう」と。",
+          "phonetic": "nawa o kitte nagesuteyō\" to.",
+          "timing": {
+            "full": [
+              14.864,
+              16.322
+            ],
+            "passage": [
+              1.879,
+              3.511
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "天を王座とする方は笑い",
+          "phonetic": "Ten o ōza to suru kata wa warai",
+          "timing": {
+            "full": [
+              16.322,
+              18.908
+            ],
+            "passage": [
+              0.0,
+              1.932
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "主は彼らを嘲り",
+          "phonetic": "Shu wa karera o azakeri",
+          "timing": {
+            "full": [
+              18.934,
+              20.092
+            ],
+            "passage": [
+              1.932,
+              3.353
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "憤って、恐怖に落とし",
+          "phonetic": "ikidotte, kyōfu ni otoshi",
+          "timing": {
+            "full": [
+              20.092,
+              22.386
+            ],
+            "passage": [
+              0.0,
+              2.168
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "怒って、彼らに宣言される。",
+          "phonetic": "okotte, karera ni sengen sareru.",
+          "timing": {
+            "full": [
+              22.386,
+              24.671
+            ],
+            "passage": [
+              2.168,
+              4.589
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "「聖なる山シオンで　わたしは自ら、王を即位させた。」",
+          "phonetic": "\"Sei naru yama Shion de watashi wa mizukara, ō o sokui saseta.\"",
+          "timing": {
+            "full": [
+              24.671,
+              29.303
+            ],
+            "passage": [
+              0.0,
+              3.945
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "主の定められたところに従ってわたしは述べよう。",
+          "phonetic": "Shu no sadamerareta tokoro ni shitagatte watashi wa nobeyō.",
+          "timing": {
+            "full": [
+              29.303,
+              32.618
+            ],
+            "passage": [
+              0.0,
+              3.274
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "主はわたしに告げられた。　「お前はわたしの子",
+          "phonetic": "Shu wa watashi ni tsugerareta. \"Omae wa watashi no ko",
+          "timing": {
+            "full": [
+              32.618,
+              37.118
+            ],
+            "passage": [
+              4.079,
+              7.592
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "今日、わたしはお前を生んだ。",
+          "phonetic": "Kyō, watashi wa omae o unda.",
+          "timing": {
+            "full": [
+              37.118,
+              39.178
+            ],
+            "passage": [
+              7.592,
+              9.816
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "求めよ。",
+          "phonetic": "Motomeyo.",
+          "timing": {
+            "full": [
+              39.178,
+              40.599
+            ],
+            "passage": [
+              0.0,
+              0.826
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "わたしは国々をお前の嗣業とし",
+          "phonetic": "Watashi wa kuniguni o omae no shigyō to shi",
+          "timing": {
+            "full": [
+              40.599,
+              43.691
+            ],
+            "passage": [
+              1.645,
+              3.724
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "地の果てまで、お前の領土とする。",
+          "phonetic": "chi no hate made, omae no ryōdo to suru.",
+          "timing": {
+            "full": [
+              43.691,
+              46.184
+            ],
+            "passage": [
+              3.724,
+              6.217
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "お前は鉄の杖で彼らを打ち",
+          "phonetic": "Omae wa tetsu no tsue de karera o uchi",
+          "timing": {
+            "full": [
+              46.184,
+              49.079
+            ],
+            "passage": [
+              0.0,
+              2.024
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "陶工が器を砕くように砕く。」",
+          "phonetic": "tōkō ga utsuwa o kudaku yō ni kudaku.\"",
+          "timing": {
+            "full": [
+              49.079,
+              50.974
+            ],
+            "passage": [
+              2.024,
+              4.155
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "すべての王よ、今や目覚めよ。",
+          "phonetic": "Subete no ō yo, ima ya mezameyo.",
+          "timing": {
+            "full": [
+              50.974,
+              53.798
+            ],
+            "passage": [
+              0.0,
+              2.471
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "地を治める者よ、諭しを受けよ。",
+          "phonetic": "Chi o osameru mono yo, satoshi o ukeyo.",
+          "timing": {
+            "full": [
+              53.798,
+              57.171
+            ],
+            "passage": [
+              3.316,
+              5.842
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "畏れ敬って、主に仕え",
+          "phonetic": "Osore uyamatte, Shu ni tsukae",
+          "timing": {
+            "full": [
+              57.171,
+              60.197
+            ],
+            "passage": [
+              0.0,
+              2.287
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "おののきつつ、喜び躍れ。",
+          "phonetic": "ononokitsutsu, yorokobi odore.",
+          "timing": {
+            "full": [
+              60.197,
+              62.132
+            ],
+            "passage": [
+              2.287,
+              4.484
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "子に口づけせよ",
+          "phonetic": "Ko ni kuchizuke seyo",
+          "timing": {
+            "full": [
+              62.132,
+              64.319
+            ],
+            "passage": [
+              0.0,
+              1.103
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "主の憤りを招き、道を失うことのないように。",
+          "phonetic": "Shu no ikidōri o maneki, michi o ushinau koto no nai yō ni.",
+          "timing": {
+            "full": [
+              64.319,
+              68.026
+            ],
+            "passage": [
+              1.103,
+              4.866
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "主の怒りはまたたくまに燃え上がる。",
+          "phonetic": "Shu no ikari wa matatakuma ni moeagaru.",
+          "timing": {
+            "full": [
+              68.026,
+              71.092
+            ],
+            "passage": [
+              5.684,
+              7.974
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "いかに幸いなことか　主を避けどころとする人はすべて。",
+          "phonetic": "Ika ni saiwai na koto ka Shu o nigedokoro to suru hito wa subete.",
+          "timing": {
+            "full": [
+              71.092,
+              75.355
+            ],
+            "passage": [
+              8.803,
+              12.303
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "id": "psalm-2",
+  "lang": "italian",
+  "title": "Salmo 2",
+  "title_tooltip": "Psalm 2",
+  "tts": {
+    "voice": "it-IT-ElsaNeural",
+    "rate": "-10%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Perché le genti sono in tumulto",
+          "phonetic": "Perché le genti sono in tumulto",
+          "timing": {
+            "full": [
+              0.0,
+              2.092
+            ],
+            "passage": [
+              0.0,
+              2.092
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "e i popoli cospirano invano?",
+          "phonetic": "e i popoli cospirano invano?",
+          "timing": {
+            "full": [
+              2.106,
+              3.856
+            ],
+            "passage": [
+              2.106,
+              3.856
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Insorgono i re della terra",
+          "phonetic": "Insorgono i re della terra",
+          "timing": {
+            "full": [
+              4.153,
+              5.889
+            ],
+            "passage": [
+              0.0,
+              1.897
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "e i prìncipi congiurano insieme",
+          "phonetic": "e i prìncipi congiurano insieme",
+          "timing": {
+            "full": [
+              5.903,
+              7.833
+            ],
+            "passage": [
+              1.911,
+              3.828
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "contro il Signore",
+          "phonetic": "contro il Signore",
+          "timing": {
+            "full": [
+              7.847,
+              8.875
+            ],
+            "passage": [
+              3.842,
+              4.883
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "e il suo consacrato:",
+          "phonetic": "e il suo consacrato:",
+          "timing": {
+            "full": [
+              8.889,
+              10.056
+            ],
+            "passage": [
+              4.897,
+              6.119
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "\"Spezziamo le loro catene,",
+          "phonetic": "\"Spezziamo le loro catene,",
+          "timing": {
+            "full": [
+              10.292,
+              11.708
+            ],
+            "passage": [
+              0.0,
+              1.686
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "gettiamo via da noi il loro giogo!\".",
+          "phonetic": "gettiamo via da noi il loro giogo!\".",
+          "timing": {
+            "full": [
+              11.958,
+              14.028
+            ],
+            "passage": [
+              1.825,
+              3.95
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Ride colui che sta nei cieli,",
+          "phonetic": "Ride colui che sta nei cieli,",
+          "timing": {
+            "full": [
+              14.319,
+              16.208
+            ],
+            "passage": [
+              0.0,
+              1.994
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "il Signore si fa beffe di loro.",
+          "phonetic": "il Signore si fa beffe di loro.",
+          "timing": {
+            "full": [
+              16.417,
+              18.583
+            ],
+            "passage": [
+              2.203,
+              4.369
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Egli parla nella sua ira,",
+          "phonetic": "Egli parla nella sua ira,",
+          "timing": {
+            "full": [
+              18.875,
+              20.361
+            ],
+            "passage": [
+              0.0,
+              1.647
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "li spaventa con la sua collera:",
+          "phonetic": "li spaventa con la sua collera:",
+          "timing": {
+            "full": [
+              20.611,
+              22.458
+            ],
+            "passage": [
+              1.856,
+              3.675
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "\"Io stesso ho stabilito il mio sovrano sul Sion, mia santa montagna\".",
+          "phonetic": "\"Io stesso ho stabilito il mio sovrano sul Sion, mia santa montagna\".",
+          "timing": {
+            "full": [
+              22.778,
+              27.278
+            ],
+            "passage": [
+              0.0,
+              4.536
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Voglio annunciare il decreto del Signore.",
+          "phonetic": "Voglio annunciare il decreto del Signore.",
+          "timing": {
+            "full": [
+              27.569,
+              29.903
+            ],
+            "passage": [
+              0.0,
+              2.439
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "Egli mi ha detto: \"Tu sei mio figlio,",
+          "phonetic": "Egli mi ha detto: \"Tu sei mio figlio,",
+          "timing": {
+            "full": [
+              30.194,
+              32.556
+            ],
+            "passage": [
+              2.736,
+              5.097
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "io oggi ti ho generato.",
+          "phonetic": "io oggi ti ho generato.",
+          "timing": {
+            "full": [
+              32.833,
+              34.306
+            ],
+            "passage": [
+              5.375,
+              6.847
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Chiedimi",
+          "phonetic": "Chiedimi",
+          "timing": {
+            "full": [
+              34.597,
+              35.125
+            ],
+            "passage": [
+              0.0,
+              0.633
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "e ti darò in eredità le genti",
+          "phonetic": "e ti darò in eredità le genti",
+          "timing": {
+            "full": [
+              35.139,
+              36.986
+            ],
+            "passage": [
+              0.647,
+              2.494
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "e in tuo dominio le terre più lontane.",
+          "phonetic": "e in tuo dominio le terre più lontane.",
+          "timing": {
+            "full": [
+              37.0,
+              39.125
+            ],
+            "passage": [
+              2.508,
+              4.633
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Le spezzerai con scettro di ferro,",
+          "phonetic": "Le spezzerai con scettro di ferro,",
+          "timing": {
+            "full": [
+              39.417,
+              41.792
+            ],
+            "passage": [
+              0.0,
+              2.481
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "come vaso di argilla le frantumerai\".",
+          "phonetic": "come vaso di argilla le frantumerai\".",
+          "timing": {
+            "full": [
+              41.889,
+              44.361
+            ],
+            "passage": [
+              2.578,
+              5.05
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "E ora siate saggi, o sovrani;",
+          "phonetic": "E ora siate saggi, o sovrani;",
+          "timing": {
+            "full": [
+              44.653,
+              46.972
+            ],
+            "passage": [
+              0.0,
+              2.397
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "lasciatevi correggere, o giudici della terra;",
+          "phonetic": "lasciatevi correggere, o giudici della terra;",
+          "timing": {
+            "full": [
+              47.278,
+              50.236
+            ],
+            "passage": [
+              2.661,
+              5.703
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "servite il Signore con timore",
+          "phonetic": "servite il Signore con timore",
+          "timing": {
+            "full": [
+              50.5,
+              52.403
+            ],
+            "passage": [
+              0.0,
+              2.078
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "e rallegratevi con tremore.",
+          "phonetic": "e rallegratevi con tremore.",
+          "timing": {
+            "full": [
+              52.417,
+              54.111
+            ],
+            "passage": [
+              2.092,
+              3.814
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "Imparate la disciplina, perché non si adiri",
+          "phonetic": "Imparate la disciplina, perché non si adiri",
+          "timing": {
+            "full": [
+              54.403,
+              57.208
+            ],
+            "passage": [
+              0.0,
+              2.911
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "e voi perdiate la via:",
+          "phonetic": "e voi perdiate la via:",
+          "timing": {
+            "full": [
+              57.222,
+              58.583
+            ],
+            "passage": [
+              2.925,
+              4.286
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "in un attimo divampa la sua ira.",
+          "phonetic": "in un attimo divampa la sua ira.",
+          "timing": {
+            "full": [
+              58.833,
+              60.806
+            ],
+            "passage": [
+              4.536,
+              6.508
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "Beato chi in lui si rifugia.",
+          "phonetic": "Beato chi in lui si rifugia.",
+          "timing": {
+            "full": [
+              61.097,
+              62.931
+            ],
+            "passage": [
+              6.806,
+              8.639
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

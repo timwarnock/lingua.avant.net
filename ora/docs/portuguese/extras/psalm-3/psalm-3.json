@@ -1,0 +1,403 @@
+{
+  "id": "psalm-3",
+  "lang": "portuguese",
+  "title": "Salmo 3",
+  "title_tooltip": "Psalm 3",
+  "tts": {
+    "voice": "pt-BR-FranciscaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Salmo de David,",
+          "phonetic": "Salmo de David,",
+          "timing": {
+            "full": [
+              0.0,
+              1.234
+            ],
+            "passage": [
+              0.0,
+              1.234
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "quando fugiu do seu filho Absalão.",
+          "phonetic": "quando fugiu do seu filho Absalão.",
+          "timing": {
+            "full": [
+              1.261,
+              3.208
+            ],
+            "passage": [
+              1.261,
+              3.208
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Senhor, são tantos os meus inimigos,",
+          "phonetic": "Senhor, são tantos os meus inimigos,",
+          "timing": {
+            "full": [
+              3.487,
+              5.895
+            ],
+            "passage": [
+              0.0,
+              2.511
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "tão numerosos os que se levantam contra mim!",
+          "phonetic": "tão numerosos os que se levantam contra mim!",
+          "timing": {
+            "full": [
+              6.079,
+              8.526
+            ],
+            "passage": [
+              2.695,
+              5.142
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Muitos são os que dizem a meu respeito:",
+          "phonetic": "Muitos são os que dizem a meu respeito:",
+          "timing": {
+            "full": [
+              8.803,
+              10.908
+            ],
+            "passage": [
+              0.0,
+              2.208
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "«Nem Deus o poderá salvar!».",
+          "phonetic": "«Nem Deus o poderá salvar!».",
+          "timing": {
+            "full": [
+              11.171,
+              12.645
+            ],
+            "passage": [
+              2.471,
+              3.945
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "Pausa",
+          "phonetic": "Pausa",
+          "timing": {
+            "full": [
+              12.921,
+              13.289
+            ],
+            "passage": [
+              4.224,
+              4.75
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Mas Tu, Senhor, és o escudo que me protege;",
+          "phonetic": "Mas Tu, Senhor, és o escudo que me protege;",
+          "timing": {
+            "full": [
+              13.303,
+              15.921
+            ],
+            "passage": [
+              0.0,
+              2.826
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "és a minha honra e aquele que me faz levantar a cabeça.",
+          "phonetic": "és a minha honra e aquele que me faz levantar a cabeça.",
+          "timing": {
+            "full": [
+              16.211,
+              19.276
+            ],
+            "passage": [
+              3.116,
+              6.142
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Com a minha voz clamei ao Senhor",
+          "phonetic": "Com a minha voz clamei ao Senhor",
+          "timing": {
+            "full": [
+              19.553,
+              21.303
+            ],
+            "passage": [
+              0.0,
+              1.853
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "e Ele respondeu-me da sua montanha santa.",
+          "phonetic": "e Ele respondeu-me da sua montanha santa.",
+          "timing": {
+            "full": [
+              21.316,
+              23.658
+            ],
+            "passage": [
+              1.866,
+              4.208
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5c",
+          "text": "Pausa",
+          "phonetic": "Pausa",
+          "timing": {
+            "full": [
+              23.934,
+              24.316
+            ],
+            "passage": [
+              4.487,
+              5.013
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Posso deitar-me, dormir",
+          "phonetic": "Posso deitar-me, dormir",
+          "timing": {
+            "full": [
+              24.329,
+              25.75
+            ],
+            "passage": [
+              0.0,
+              1.524
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "e acordar,",
+          "phonetic": "e acordar,",
+          "timing": {
+            "full": [
+              25.763,
+              26.382
+            ],
+            "passage": [
+              1.537,
+              2.168
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "pois é o Senhor que me ampara.",
+          "phonetic": "pois é o Senhor que me ampara.",
+          "timing": {
+            "full": [
+              26.592,
+              28.118
+            ],
+            "passage": [
+              2.379,
+              3.932
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Não temo as multidões de gente,",
+          "phonetic": "Não temo as multidões de gente,",
+          "timing": {
+            "full": [
+              28.395,
+              30.263
+            ],
+            "passage": [
+              0.0,
+              1.971
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "que em volta tomam posição contra mim.",
+          "phonetic": "que em volta tomam posição contra mim.",
+          "timing": {
+            "full": [
+              30.329,
+              32.513
+            ],
+            "passage": [
+              2.037,
+              4.221
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Levanta-te, ó Senhor! Ó meu Deus, traz-me a salvação!",
+          "phonetic": "Levanta-te, ó Senhor! Ó meu Deus, traz-me a salvação!",
+          "timing": {
+            "full": [
+              32.789,
+              36.434
+            ],
+            "passage": [
+              0.0,
+              3.75
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "Pois Tu atingiste na face todos os meus inimigos,",
+          "phonetic": "Pois Tu atingiste na face todos os meus inimigos,",
+          "timing": {
+            "full": [
+              36.711,
+              39.737
+            ],
+            "passage": [
+              4.026,
+              7.053
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "quebraste os dentes aos malfeitores.",
+          "phonetic": "quebraste os dentes aos malfeitores.",
+          "timing": {
+            "full": [
+              39.974,
+              42.145
+            ],
+            "passage": [
+              7.289,
+              9.461
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "É do Senhor que vem a salvação.",
+          "phonetic": "É do Senhor que vem a salvação.",
+          "timing": {
+            "full": [
+              42.421,
+              44.368
+            ],
+            "passage": [
+              0.0,
+              2.05
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "Que a tua bênção desça sobre o teu povo.",
+          "phonetic": "Que a tua bênção desça sobre o teu povo.",
+          "timing": {
+            "full": [
+              44.645,
+              46.974
+            ],
+            "passage": [
+              2.329,
+              4.658
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9c",
+          "text": "Pausa",
+          "phonetic": "Pausa",
+          "timing": {
+            "full": [
+              47.25,
+              47.776
+            ],
+            "passage": [
+              4.934,
+              5.461
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

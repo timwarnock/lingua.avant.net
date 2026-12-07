@@ -1,0 +1,268 @@
+{
+  "id": "psalm-1",
+  "lang": "vietnamese",
+  "title": "Thánh Vịnh 1",
+  "title_tooltip": "Psalm 1",
+  "tts": {
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Phúc thay người chẳng nghe theo lời bọn ác nhân,",
+          "phonetic": "Phúc thay người chẳng nghe theo lời bọn ác nhân,",
+          "timing": {
+            "full": [
+              0.0,
+              2.2
+            ],
+            "passage": [
+              0.0,
+              2.25
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "chẳng bước vào đường quân tội lỗi,",
+          "phonetic": "chẳng bước vào đường quân tội lỗi,",
+          "timing": {
+            "full": [
+              2.35,
+              3.925
+            ],
+            "passage": [
+              2.413,
+              3.987
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "không nhập bọn với phường ngạo mạn kiêu căng,",
+          "phonetic": "không nhập bọn với phường ngạo mạn kiêu căng,",
+          "timing": {
+            "full": [
+              4.088,
+              6.062
+            ],
+            "passage": [
+              4.15,
+              6.15
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "nhưng vui thú với lề luật CHÚA,",
+          "phonetic": "nhưng vui thú với lề luật CHÚA,",
+          "timing": {
+            "full": [
+              6.25,
+              7.725
+            ],
+            "passage": [
+              0.0,
+              1.7
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "nhẩm đi nhẩm lại suốt đêm ngày.",
+          "phonetic": "nhẩm đi nhẩm lại suốt đêm ngày.",
+          "timing": {
+            "full": [
+              7.888,
+              9.5
+            ],
+            "passage": [
+              1.863,
+              3.513
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Người ấy tựa cây trồng bên dòng nước,",
+          "phonetic": "Người ấy tựa cây trồng bên dòng nước,",
+          "timing": {
+            "full": [
+              10.338,
+              12.1
+            ],
+            "passage": [
+              0.0,
+              1.887
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "cứ đúng mùa là hoa quả trổ sinh,",
+          "phonetic": "cứ đúng mùa là hoa quả trổ sinh,",
+          "timing": {
+            "full": [
+              12.275,
+              14.162
+            ],
+            "passage": [
+              2.062,
+              3.925
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "cành lá chẳng khi nào tàn tạ.",
+          "phonetic": "cành lá chẳng khi nào tàn tạ.",
+          "timing": {
+            "full": [
+              14.338,
+              15.95
+            ],
+            "passage": [
+              4.1,
+              5.713
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "Người như thế làm chi cũng sẽ thành.",
+          "phonetic": "Người như thế làm chi cũng sẽ thành.",
+          "timing": {
+            "full": [
+              16.788,
+              18.7
+            ],
+            "passage": [
+              6.55,
+              8.463
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Ác nhân đâu được vậy:",
+          "phonetic": "Ác nhân đâu được vậy:",
+          "timing": {
+            "full": [
+              19.538,
+              20.637
+            ],
+            "passage": [
+              0.0,
+              1.188
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "chúng khác nào vỏ trấu gió thổi bay.",
+          "phonetic": "chúng khác nào vỏ trấu gió thổi bay.",
+          "timing": {
+            "full": [
+              20.812,
+              22.637
+            ],
+            "passage": [
+              1.363,
+              3.2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Nên ngày xử án, bọn ác nhân làm sao đứng vững,",
+          "phonetic": "Nên ngày xử án, bọn ác nhân làm sao đứng vững,",
+          "timing": {
+            "full": [
+              23.475,
+              26.438
+            ],
+            "passage": [
+              0.0,
+              3.05
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "quân tội lỗi đâu được hợp đoàn với chính nhân!",
+          "phonetic": "quân tội lỗi đâu được hợp đoàn với chính nhân!",
+          "timing": {
+            "full": [
+              26.625,
+              28.762
+            ],
+            "passage": [
+              3.237,
+              5.375
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Vì CHÚA hằng che chở nẻo đường người công chính,",
+          "phonetic": "Vì CHÚA hằng che chở nẻo đường người công chính,",
+          "timing": {
+            "full": [
+              29.6,
+              31.887
+            ],
+            "passage": [
+              0.0,
+              2.375
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "còn đường lối ác nhân đưa tới chỗ diệt vong.",
+          "phonetic": "còn đường lối ác nhân đưa tới chỗ diệt vong.",
+          "timing": {
+            "full": [
+              32.075,
+              34.3
+            ],
+            "passage": [
+              2.562,
+              4.8
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

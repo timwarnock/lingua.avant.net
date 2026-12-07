@@ -1,0 +1,268 @@
+{
+  "id": "psalm-1",
+  "lang": "japanese",
+  "title": "詩編第1編",
+  "title_tooltip": "Shihen dai 1-hen = Psalm 1",
+  "tts": {
+    "voice": "ja-JP-KeitaNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "いかに幸いなことか　神に逆らう者の計らいに従って歩まず",
+          "phonetic": "Ika ni saiwai na koto ka Kami ni sakarau mono no hakarai ni shitagatte ayumazu",
+          "timing": {
+            "full": [
+              0.0,
+              4.195
+            ],
+            "passage": [
+              0.0,
+              4.195
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "罪ある者の道にとどまらず",
+          "phonetic": "tsumi aru mono no michi ni todomarazu",
+          "timing": {
+            "full": [
+              4.195,
+              6.037
+            ],
+            "passage": [
+              4.195,
+              6.011
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "傲慢な者と共に座らず",
+          "phonetic": "gōman na mono to tomo ni suwarazu",
+          "timing": {
+            "full": [
+              6.037,
+              7.761
+            ],
+            "passage": [
+              6.011,
+              7.918
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "主の教えを愛し",
+          "phonetic": "Shu no oshie o aishi",
+          "timing": {
+            "full": [
+              7.761,
+              8.839
+            ],
+            "passage": [
+              0.0,
+              1.221
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "その教えを昼も夜も口ずさむ人。",
+          "phonetic": "sono oshie o hiru mo yoru mo kuchizusamu hito.",
+          "timing": {
+            "full": [
+              8.839,
+              11.326
+            ],
+            "passage": [
+              1.221,
+              3.629
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "その人は流れのほとりに植えられた木。",
+          "phonetic": "Sono hito wa nagare no hotori ni uerareta ki.",
+          "timing": {
+            "full": [
+              12.145,
+              14.487
+            ],
+            "passage": [
+              0.0,
+              2.445
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "ときが巡り来れば実を結び",
+          "phonetic": "Toki ga meguri kureba mi o musubi",
+          "timing": {
+            "full": [
+              15.342,
+              17.162
+            ],
+            "passage": [
+              3.303,
+              5.123
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "葉もしおれることがない。",
+          "phonetic": "ha mo shioreru koto ga nai.",
+          "timing": {
+            "full": [
+              17.162,
+              18.539
+            ],
+            "passage": [
+              5.123,
+              6.5
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "その人のすることはすべて、繁栄をもたらす。",
+          "phonetic": "Sono hito no suru koto wa subete, han'ei o motarasu.",
+          "timing": {
+            "full": [
+              19.395,
+              22.789
+            ],
+            "passage": [
+              7.355,
+              10.75
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "神に逆らう者はそうではない。",
+          "phonetic": "Kami ni sakarau mono wa sō de wa nai.",
+          "timing": {
+            "full": [
+              23.605,
+              25.645
+            ],
+            "passage": [
+              0.0,
+              2.142
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "彼は風に吹き飛ばされるもみ殻。",
+          "phonetic": "Kare wa kaze ni fukitobasareru momigara.",
+          "timing": {
+            "full": [
+              26.487,
+              28.566
+            ],
+            "passage": [
+              2.987,
+              5.066
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "神に逆らう者は裁きに堪えず",
+          "phonetic": "Kami ni sakarau mono wa sabaki ni taezu",
+          "timing": {
+            "full": [
+              29.395,
+              31.592
+            ],
+            "passage": [
+              0.0,
+              2.3
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "罪ある者は神に従う人の集いに堪えない。",
+          "phonetic": "tsumi aru mono wa Kami ni shitagau hito no tsudoi ni taenai.",
+          "timing": {
+            "full": [
+              31.592,
+              34.645
+            ],
+            "passage": [
+              2.3,
+              5.353
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "神に従う人の道を主は知っていてくださる。",
+          "phonetic": "Kami ni shitagau hito no michi o Shu wa shitte ite kudasaru.",
+          "timing": {
+            "full": [
+              35.474,
+              38.382
+            ],
+            "passage": [
+              0.0,
+              3.01
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "神に逆らう者の道は滅びに至る。",
+          "phonetic": "Kami ni sakarau mono no michi wa horobi ni itaru.",
+          "timing": {
+            "full": [
+              39.211,
+              41.658
+            ],
+            "passage": [
+              3.842,
+              6.289
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

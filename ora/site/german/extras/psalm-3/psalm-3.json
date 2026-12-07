@@ -1,0 +1,407 @@
+{
+  "id": "psalm-3",
+  "lang": "german",
+  "title": "Psalm 3",
+  "title_tooltip": "Psalm 3",
+  "tts": {
+    "voice": "de-DE-KillianNeural",
+    "rate": "-10%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Ein Psalm Davids,",
+          "phonetic": "Ein Psalm Davids,",
+          "timing": {
+            "full": [
+              0.0,
+              1.328
+            ],
+            "passage": [
+              0.0,
+              1.328
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "als er vor seinem Sohn Abschalom floh.",
+          "phonetic": "als er vor seinem Sohn Abschalom floh.",
+          "timing": {
+            "full": [
+              1.522,
+              3.772
+            ],
+            "passage": [
+              1.522,
+              3.772
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Herr, wie zahlreich sind meine Bedränger;",
+          "phonetic": "Herr, wie zahlreich sind meine Bedränger;",
+          "timing": {
+            "full": [
+              4.736,
+              7.167
+            ],
+            "passage": [
+              0.0,
+              2.536
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "so viele stehen gegen mich auf.",
+          "phonetic": "so viele stehen gegen mich auf.",
+          "timing": {
+            "full": [
+              7.361,
+              9.167
+            ],
+            "passage": [
+              2.731,
+              4.536
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Viele gibt es, die von mir sagen:",
+          "phonetic": "Viele gibt es, die von mir sagen:",
+          "timing": {
+            "full": [
+              10.125,
+              12.306
+            ],
+            "passage": [
+              0.0,
+              2.286
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "«Er findet keine Hilfe bei Gott.»",
+          "phonetic": "«Er findet keine Hilfe bei Gott.»",
+          "timing": {
+            "full": [
+              12.542,
+              14.5
+            ],
+            "passage": [
+              2.522,
+              4.481
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "Sela.",
+          "phonetic": "Sela.",
+          "timing": {
+            "full": [
+              15.458,
+              16.042
+            ],
+            "passage": [
+              5.444,
+              6.028
+            ]
+          },
+          "tts": "Selaa."
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Du aber, Herr, bist ein Schild für mich,",
+          "phonetic": "Du aber, Herr, bist ein Schild für mich,",
+          "timing": {
+            "full": [
+              17.0,
+              19.653
+            ],
+            "passage": [
+              0.0,
+              2.758
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "du bist meine Ehre und richtest mich auf.",
+          "phonetic": "du bist meine Ehre und richtest mich auf.",
+          "timing": {
+            "full": [
+              19.819,
+              22.361
+            ],
+            "passage": [
+              2.925,
+              5.467
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Ich habe laut zum Herrn gerufen;",
+          "phonetic": "Ich habe laut zum Herrn gerufen;",
+          "timing": {
+            "full": [
+              23.319,
+              25.222
+            ],
+            "passage": [
+              0.0,
+              2.008
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "da erhörte er mich von seinem heiligen Berg.",
+          "phonetic": "da erhörte er mich von seinem heiligen Berg.",
+          "timing": {
+            "full": [
+              25.431,
+              28.069
+            ],
+            "passage": [
+              2.217,
+              4.856
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5c",
+          "text": "Sela.",
+          "phonetic": "Sela.",
+          "timing": {
+            "full": [
+              29.028,
+              29.611
+            ],
+            "passage": [
+              5.819,
+              6.403
+            ]
+          },
+          "tts": "Selaa."
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Ich lege mich nieder und schlafe ein,",
+          "phonetic": "Ich lege mich nieder und schlafe ein,",
+          "timing": {
+            "full": [
+              30.569,
+              32.639
+            ],
+            "passage": [
+              0.0,
+              2.175
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "ich wache wieder auf,",
+          "phonetic": "ich wache wieder auf,",
+          "timing": {
+            "full": [
+              32.833,
+              33.875
+            ],
+            "passage": [
+              2.369,
+              3.411
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "denn der Herr beschützt mich.",
+          "phonetic": "denn der Herr beschützt mich.",
+          "timing": {
+            "full": [
+              34.083,
+              35.569
+            ],
+            "passage": [
+              3.619,
+              5.106
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Viele Tausende von Kriegern fürchte ich nicht,",
+          "phonetic": "Viele Tausende von Kriegern fürchte ich nicht,",
+          "timing": {
+            "full": [
+              36.528,
+              39.222
+            ],
+            "passage": [
+              0.0,
+              2.8
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "wenn sie mich ringsum belagern.",
+          "phonetic": "wenn sie mich ringsum belagern.",
+          "timing": {
+            "full": [
+              39.417,
+              41.125
+            ],
+            "passage": [
+              2.994,
+              4.703
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Herr, erhebe dich, mein Gott, bring mir Hilfe!",
+          "phonetic": "Herr, erhebe dich, mein Gott, bring mir Hilfe!",
+          "timing": {
+            "full": [
+              42.097,
+              45.583
+            ],
+            "passage": [
+              0.0,
+              3.592
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "Denn all meinen Feinden hast du den Kiefer zerschmettert,",
+          "phonetic": "Denn all meinen Feinden hast du den Kiefer zerschmettert,",
+          "timing": {
+            "full": [
+              46.542,
+              49.417
+            ],
+            "passage": [
+              4.556,
+              7.431
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "hast den Frevlern die Zähne zerbrochen.",
+          "phonetic": "hast den Frevlern die Zähne zerbrochen.",
+          "tts": "hast den Frefflern die Zähne zerbrochen.",
+          "timing": {
+            "full": [
+              49.667,
+              52.014
+            ],
+            "passage": [
+              7.681,
+              10.028
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Beim Herrn findet man Hilfe.",
+          "phonetic": "Beim Herrn findet man Hilfe.",
+          "timing": {
+            "full": [
+              52.972,
+              54.667
+            ],
+            "passage": [
+              0.0,
+              1.8
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "Auf dein Volk komme dein Segen!",
+          "phonetic": "Auf dein Volk komme dein Segen!",
+          "timing": {
+            "full": [
+              55.639,
+              57.597
+            ],
+            "passage": [
+              2.778,
+              4.736
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9c",
+          "text": "Sela.",
+          "phonetic": "Sela.",
+          "timing": {
+            "full": [
+              58.569,
+              59.153
+            ],
+            "passage": [
+              5.708,
+              6.292
+            ]
+          },
+          "tts": "Selaa."
+        }
+      ]
+    }
+  ]
+}

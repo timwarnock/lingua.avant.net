@@ -1,0 +1,508 @@
+{
+  "id": "psalm-2",
+  "lang": "french",
+  "title": "Psaume 2",
+  "title_tooltip": "Psalm 2",
+  "tts": {
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Pourquoi ce tumulte des nations,",
+          "phonetic": "Pourquoi ce tumulte des nations,",
+          "timing": {
+            "full": [
+              0.0,
+              1.708
+            ],
+            "passage": [
+              0.0,
+              1.708
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "ce vain murmure des peuples?",
+          "phonetic": "ce vain murmure des peuples?",
+          "timing": {
+            "full": [
+              1.708,
+              3.182
+            ],
+            "passage": [
+              1.708,
+              3.182
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Les rois de la terre se dressent,",
+          "phonetic": "Les rois de la terre se dressent,",
+          "timing": {
+            "full": [
+              3.182,
+              5.566
+            ],
+            "passage": [
+              0.0,
+              1.655
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "les grands se liguent entre eux",
+          "phonetic": "les grands se liguent entre eux",
+          "timing": {
+            "full": [
+              5.566,
+              7.066
+            ],
+            "passage": [
+              1.655,
+              3.155
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "contre le Seigneur",
+          "phonetic": "contre le Seigneur",
+          "timing": {
+            "full": [
+              7.066,
+              7.947
+            ],
+            "passage": [
+              3.155,
+              4.063
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "et son messie:",
+          "phonetic": "et son messie:",
+          "timing": {
+            "full": [
+              7.947,
+              8.579
+            ],
+            "passage": [
+              4.063,
+              4.8
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "« Faisons sauter nos chaînes,",
+          "phonetic": "« Faisons sauter nos chaînes,",
+          "timing": {
+            "full": [
+              8.579,
+              10.026
+            ],
+            "passage": [
+              0.0,
+              1.326
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "rejetons ces entraves! »",
+          "phonetic": "rejetons ces entraves! »",
+          "timing": {
+            "full": [
+              10.026,
+              11.684
+            ],
+            "passage": [
+              1.326,
+              2.945
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Celui qui règne dans les cieux s'en amuse,",
+          "phonetic": "Celui qui règne dans les cieux s'en amuse,",
+          "timing": {
+            "full": [
+              11.684,
+              14.618
+            ],
+            "passage": [
+              0.0,
+              2.274
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "le Seigneur les tourne en dérision;",
+          "phonetic": "le Seigneur les tourne en dérision;",
+          "timing": {
+            "full": [
+              14.618,
+              16.526
+            ],
+            "passage": [
+              2.274,
+              4.129
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "puis il leur parle avec fureur",
+          "phonetic": "puis il leur parle avec fureur",
+          "timing": {
+            "full": [
+              16.526,
+              18.395
+            ],
+            "passage": [
+              0.0,
+              1.721
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "et sa colère les épouvante:",
+          "phonetic": "et sa colère les épouvante:",
+          "timing": {
+            "full": [
+              18.395,
+              19.776
+            ],
+            "passage": [
+              1.721,
+              3.129
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "« Moi, j'ai sacré mon roi sur Sion, ma sainte montagne. »",
+          "phonetic": "« Moi, j'ai sacré mon roi sur Sion, ma sainte montagne. »",
+          "timing": {
+            "full": [
+              19.776,
+              23.592
+            ],
+            "passage": [
+              0.0,
+              3.59
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Je proclame le décret du Seigneur!",
+          "phonetic": "Je proclame le décret du Seigneur!",
+          "timing": {
+            "full": [
+              23.592,
+              26.461
+            ],
+            "passage": [
+              0.0,
+              2.05
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "Il m'a dit: « Tu es mon fils;",
+          "phonetic": "Il m'a dit: « Tu es mon fils;",
+          "timing": {
+            "full": [
+              26.461,
+              29.145
+            ],
+            "passage": [
+              2.05,
+              4.737
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "moi, aujourd'hui, je t'ai engendré.",
+          "phonetic": "moi, aujourd'hui, je t'ai engendré.",
+          "timing": {
+            "full": [
+              29.145,
+              31.658
+            ],
+            "passage": [
+              4.737,
+              7.25
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Demande,",
+          "phonetic": "Demande,",
+          "timing": {
+            "full": [
+              31.658,
+              33.064
+            ],
+            "passage": [
+              0.0,
+              0.601
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "et je te donne en héritage les nations,",
+          "phonetic": "et je te donne en héritage les nations,",
+          "timing": {
+            "full": [
+              33.064,
+              35.222
+            ],
+            "passage": [
+              0.601,
+              2.759
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "pour domaine la terre tout entière.",
+          "phonetic": "pour domaine la terre tout entière.",
+          "timing": {
+            "full": [
+              35.222,
+              37.301
+            ],
+            "passage": [
+              2.759,
+              4.838
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Tu les détruiras de ton sceptre de fer,",
+          "phonetic": "Tu les détruiras de ton sceptre de fer,",
+          "timing": {
+            "full": [
+              37.301,
+              40.342
+            ],
+            "passage": [
+              0.0,
+              2.234
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "tu les briseras comme un vase de potier. »",
+          "phonetic": "tu les briseras comme un vase de potier. »",
+          "timing": {
+            "full": [
+              40.342,
+              42.658
+            ],
+            "passage": [
+              2.234,
+              4.55
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "Maintenant, rois, comprenez,",
+          "phonetic": "Maintenant, rois, comprenez,",
+          "timing": {
+            "full": [
+              42.658,
+              45.63
+            ],
+            "passage": [
+              0.0,
+              2.154
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "reprenez-vous, juges de la terre.",
+          "phonetic": "reprenez-vous, juges de la terre.",
+          "timing": {
+            "full": [
+              45.63,
+              47.867
+            ],
+            "passage": [
+              2.154,
+              4.391
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "Servez le Seigneur avec crainte,",
+          "phonetic": "Servez le Seigneur avec crainte,",
+          "timing": {
+            "full": [
+              47.867,
+              50.474
+            ],
+            "passage": [
+              0.0,
+              1.8
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "rendez-lui votre hommage en tremblant.",
+          "phonetic": "rendez-lui votre hommage en tremblant.",
+          "timing": {
+            "full": [
+              50.474,
+              52.408
+            ],
+            "passage": [
+              1.8,
+              3.734
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "Qu'il s'irrite",
+          "phonetic": "Qu'il s'irrite",
+          "timing": {
+            "full": [
+              52.408,
+              53.961
+            ],
+            "passage": [
+              0.0,
+              0.747
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "et vous êtes perdus:",
+          "phonetic": "et vous êtes perdus:",
+          "timing": {
+            "full": [
+              53.961,
+              54.842
+            ],
+            "passage": [
+              0.747,
+              1.629
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "soudain sa colère éclatera.",
+          "phonetic": "soudain sa colère éclatera.",
+          "timing": {
+            "full": [
+              54.842,
+              56.632
+            ],
+            "passage": [
+              1.629,
+              3.418
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "Heureux qui trouve en lui son refuge!",
+          "phonetic": "Heureux qui trouve en lui son refuge!",
+          "timing": {
+            "full": [
+              56.632,
+              59.197
+            ],
+            "passage": [
+              3.418,
+              5.987
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

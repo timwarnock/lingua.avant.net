@@ -1,0 +1,283 @@
+{
+  "id": "psalm-1",
+  "lang": "chinese",
+  "title": "聖詠第一篇",
+  "title_tooltip": "Shèng Yǒng Dì Yī Piān = Psalm 1",
+  "tts": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "凡不隨從惡人的計謀，",
+          "phonetic": "Fán bù suí cóng è rén de jì móu,",
+          "timing": {
+            "full": [
+              0.0,
+              1.866
+            ],
+            "passage": [
+              0.0,
+              1.853
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "不插足於罪人的道路，",
+          "phonetic": "bù chā zú yú zuì rén de dào lù,",
+          "timing": {
+            "full": [
+              2.103,
+              3.8
+            ],
+            "passage": [
+              2.103,
+              3.787
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "不參與譏諷者的席位，",
+          "phonetic": "bù cān yù jī fěng zhě de xí wèi,",
+          "timing": {
+            "full": [
+              4.103,
+              5.853
+            ],
+            "passage": [
+              4.076,
+              5.839
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "而專心愛好上主法律的，",
+          "phonetic": "ér zhuān xīn ài hào Shàng zhǔ fǎ lǜ de,",
+          "timing": {
+            "full": [
+              6.079,
+              8.105
+            ],
+            "passage": [
+              0.0,
+              2.129
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "和晝夜默思上主誡命的，",
+          "phonetic": "hé zhòu yè mò sī Shàng zhǔ jiè mìng de,",
+          "timing": {
+            "full": [
+              8.421,
+              10.579
+            ],
+            "passage": [
+              2.445,
+              4.603
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "像這樣的人才是有福的！",
+          "phonetic": "xiàng zhè yàng de rén cái shì yǒu fú de!",
+          "timing": {
+            "full": [
+              10.947,
+              12.789
+            ],
+            "passage": [
+              4.971,
+              6.813
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "他像植在溪畔的樹，",
+          "phonetic": "Tā xiàng zhí zài xī pàn de shù,",
+          "timing": {
+            "full": [
+              13.382,
+              14.934
+            ],
+            "passage": [
+              0.0,
+              1.655
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "準時結果，",
+          "phonetic": "zhǔn shí jiē guǒ,",
+          "timing": {
+            "full": [
+              15.118,
+              16.118
+            ],
+            "passage": [
+              1.839,
+              2.839
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "枝葉不枯，",
+          "phonetic": "zhī yè bù kū,",
+          "timing": {
+            "full": [
+              16.382,
+              17.224
+            ],
+            "passage": [
+              3.103,
+              3.945
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "所作所為，隨心所欲。",
+          "phonetic": "suǒ zuò suǒ wéi, suí xīn suǒ yù.",
+          "timing": {
+            "full": [
+              17.5,
+              19.697
+            ],
+            "passage": [
+              4.221,
+              6.418
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "惡人卻不如此，絕不如此！",
+          "phonetic": "È rén què bù rú cǐ, jué bù rú cǐ!",
+          "timing": {
+            "full": [
+              20.303,
+              22.566
+            ],
+            "passage": [
+              0.0,
+              2.366
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "他們像被風吹散的糠粃。",
+          "phonetic": "Tā men xiàng bèi fēng chuī sàn de kāng bǐ.",
+          "timing": {
+            "full": [
+              23.171,
+              25.211
+            ],
+            "passage": [
+              2.974,
+              5.013
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "在審判的時日，惡人站立不住；",
+          "phonetic": "Zài shěn pàn de shí rì, è rén zhàn lì bù zhù;",
+          "timing": {
+            "full": [
+              25.816,
+              28.513
+            ],
+            "passage": [
+              0.0,
+              2.787
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "在義人的會中，罪人不能立足：",
+          "phonetic": "Zài yì rén de huì zhōng, zuì rén bù néng lì zú:",
+          "timing": {
+            "full": [
+              28.961,
+              31.539
+            ],
+            "passage": [
+              3.234,
+              5.879
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "因上主賞識義人的行徑，",
+          "phonetic": "yīn Shàng zhǔ shǎng shí yì rén de xíng jìng,",
+          "timing": {
+            "full": [
+              31.855,
+              33.816
+            ],
+            "passage": [
+              0.0,
+              2.326
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "惡人的行徑必自趨沉淪。",
+          "phonetic": "è rén de xíng jìng bì zì qū chén lún.",
+          "timing": {
+            "full": [
+              34.053,
+              36.329
+            ],
+            "passage": [
+              2.682,
+              4.918
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

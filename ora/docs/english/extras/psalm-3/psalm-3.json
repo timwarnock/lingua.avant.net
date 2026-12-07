@@ -1,0 +1,410 @@
+{
+  "id": "psalm-3",
+  "lang": "english",
+  "title": "Psalm 3",
+  "title_tooltip": "Psalmus 3",
+  "tts": {
+    "voice": "en-GB-SoniaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "A Psalm of David,",
+          "phonetic": "A Psalm of David,",
+          "tts": "Ay Psalm of David,",
+          "timing": {
+            "full": [
+              0.0,
+              1.287
+            ],
+            "passage": [
+              0.0,
+              1.287
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "when he fled from Absalom his son.",
+          "phonetic": "when he fled from Absalom his son.",
+          "timing": {
+            "full": [
+              1.563,
+              3.629
+            ],
+            "passage": [
+              1.563,
+              3.629
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "LORD, how are they increased that trouble me!",
+          "phonetic": "LORD, how are they increased that trouble me!",
+          "tts": "Lord, how are they increased that trouble me!",
+          "timing": {
+            "full": [
+              4.039,
+              6.789
+            ],
+            "passage": [
+              0.0,
+              2.813
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "many are they that rise up against me.",
+          "phonetic": "many are they that rise up against me.",
+          "timing": {
+            "full": [
+              7.132,
+              9.421
+            ],
+            "passage": [
+              3.197,
+              5.447
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Many there be which say of my soul,",
+          "phonetic": "Many there be which say of my soul,",
+          "timing": {
+            "full": [
+              9.829,
+              11.987
+            ],
+            "passage": [
+              0.0,
+              2.287
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "There is no help for him in God.",
+          "phonetic": "There is no help for him in God.",
+          "timing": {
+            "full": [
+              12.276,
+              13.974
+            ],
+            "passage": [
+              2.589,
+              4.287
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "Selah.",
+          "phonetic": "Selah.",
+          "timing": {
+            "full": [
+              14.368,
+              15.066
+            ],
+            "passage": [
+              4.684,
+              5.395
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "But thou, O LORD, art a shield for me;",
+          "phonetic": "But thou, O LORD, art a shield for me;",
+          "tts": "But thou, O Lord, art a shield for me;",
+          "timing": {
+            "full": [
+              15.445,
+              18.13
+            ],
+            "passage": [
+              0.0,
+              2.772
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "my glory, and the lifter up of mine head.",
+          "phonetic": "my glory, and the lifter up of mine head.",
+          "timing": {
+            "full": [
+              18.485,
+              21.116
+            ],
+            "passage": [
+              3.14,
+              5.785
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "I cried unto the LORD with my voice,",
+          "phonetic": "I cried unto the LORD with my voice,",
+          "tts": "I cried unto the Lord with my voice,",
+          "timing": {
+            "full": [
+              21.539,
+              23.658
+            ],
+            "passage": [
+              0.0,
+              2.274
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "and he heard me out of his holy hill.",
+          "phonetic": "and he heard me out of his holy hill.",
+          "timing": {
+            "full": [
+              23.961,
+              26.0
+            ],
+            "passage": [
+              2.576,
+              4.603
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5c",
+          "text": "Selah.",
+          "phonetic": "Selah.",
+          "timing": {
+            "full": [
+              26.395,
+              27.092
+            ],
+            "passage": [
+              5.0,
+              5.711
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "I laid me down and slept;",
+          "phonetic": "I laid me down and slept;",
+          "timing": {
+            "full": [
+              27.513,
+              29.105
+            ],
+            "passage": [
+              0.0,
+              1.721
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "I awaked;",
+          "phonetic": "I awaked;",
+          "timing": {
+            "full": [
+              29.434,
+              30.118
+            ],
+            "passage": [
+              2.063,
+              2.747
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "for the LORD sustained me.",
+          "phonetic": "for the LORD sustained me.",
+          "tts": "for the Lord sustained me.",
+          "timing": {
+            "full": [
+              30.421,
+              31.868
+            ],
+            "passage": [
+              3.037,
+              4.484
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "I will not be afraid of ten thousands of people,",
+          "phonetic": "I will not be afraid of ten thousands of people,",
+          "timing": {
+            "full": [
+              32.289,
+              35.013
+            ],
+            "passage": [
+              0.0,
+              2.853
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "that have set themselves against me round about.",
+          "phonetic": "that have set themselves against me round about.",
+          "timing": {
+            "full": [
+              35.289,
+              37.816
+            ],
+            "passage": [
+              3.129,
+              5.629
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Arise, O LORD; save me, O my God:",
+          "phonetic": "Arise, O LORD; save me, O my God:",
+          "tts": "Arise, O Lord; save me, O my God:",
+          "timing": {
+            "full": [
+              38.237,
+              41.368
+            ],
+            "passage": [
+              0.0,
+              3.274
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "for thou hast smitten all mine enemies upon the cheek bone;",
+          "phonetic": "for thou hast smitten all mine enemies upon the cheek bone;",
+          "timing": {
+            "full": [
+              41.697,
+              44.658
+            ],
+            "passage": [
+              3.603,
+              6.576
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "thou hast broken the teeth of the ungodly.",
+          "phonetic": "thou hast broken the teeth of the ungodly.",
+          "timing": {
+            "full": [
+              44.987,
+              47.026
+            ],
+            "passage": [
+              6.918,
+              8.997
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Salvation belongeth unto the LORD:",
+          "phonetic": "Salvation belongeth unto the LORD:",
+          "tts": "Salvation belongeth unto the Lord:",
+          "timing": {
+            "full": [
+              47.434,
+              49.645
+            ],
+            "passage": [
+              0.0,
+              2.339
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "thy blessing is upon thy people.",
+          "phonetic": "thy blessing is upon thy people.",
+          "timing": {
+            "full": [
+              49.987,
+              52.013
+            ],
+            "passage": [
+              2.682,
+              4.708
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9c",
+          "text": "Selah.",
+          "phonetic": "Selah.",
+          "timing": {
+            "full": [
+              52.408,
+              53.118
+            ],
+            "passage": [
+              5.105,
+              5.842
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

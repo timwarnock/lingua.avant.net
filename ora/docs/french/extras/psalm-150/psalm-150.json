@@ -1,0 +1,239 @@
+{
+  "id": "psalm-150",
+  "lang": "french",
+  "title": "Psaume 150",
+  "title_tooltip": "Psalm 150",
+  "tts": {
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Alléluia!",
+          "phonetic": "Alléluia!",
+          "timing": {
+            "full": [
+              0.0,
+              0.891
+            ],
+            "passage": [
+              0.0,
+              0.891
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Louez Dieu dans son temple saint,",
+          "phonetic": "Louez Dieu dans son temple saint,",
+          "timing": {
+            "full": [
+              0.891,
+              3.763
+            ],
+            "passage": [
+              0.891,
+              3.75
+            ]
+          },
+          "tts": "Louez, Dieu dans son temple saint,"
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "louez-le au ciel de sa puissance;",
+          "phonetic": "louez-le au ciel de sa puissance;",
+          "timing": {
+            "full": [
+              3.763,
+              5.737
+            ],
+            "passage": [
+              3.75,
+              5.895
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "louez-le pour ses actions éclatantes,",
+          "phonetic": "louez-le pour ses actions éclatantes,",
+          "timing": {
+            "full": [
+              5.737,
+              7.711
+            ],
+            "passage": [
+              0.0,
+              1.853
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "louez-le selon sa grandeur!",
+          "phonetic": "louez-le selon sa grandeur!",
+          "timing": {
+            "full": [
+              7.711,
+              9.461
+            ],
+            "passage": [
+              1.853,
+              3.629
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Louez-le en sonnant du cor,",
+          "phonetic": "Louez-le en sonnant du cor,",
+          "timing": {
+            "full": [
+              9.461,
+              11.855
+            ],
+            "passage": [
+              0.0,
+              1.668
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "louez-le sur la harpe et la cithare;",
+          "phonetic": "louez-le sur la harpe et la cithare;",
+          "timing": {
+            "full": [
+              11.855,
+              13.961
+            ],
+            "passage": [
+              1.668,
+              3.787
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "louez-le par les cordes et les flûtes,",
+          "phonetic": "louez-le par les cordes et les flûtes,",
+          "timing": {
+            "full": [
+              13.961,
+              15.829
+            ],
+            "passage": [
+              0.0,
+              1.905
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "louez-le par la danse et le tambour!",
+          "phonetic": "louez-le par la danse et le tambour!",
+          "timing": {
+            "full": [
+              15.829,
+              18.0
+            ],
+            "passage": [
+              1.905,
+              4.129
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Louez-le par les cymbales sonores,",
+          "phonetic": "Louez-le par les cymbales sonores,",
+          "timing": {
+            "full": [
+              18.0,
+              20.711
+            ],
+            "passage": [
+              0.0,
+              1.905
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "louez-le par les cymbales triomphantes!",
+          "phonetic": "louez-le par les cymbales triomphantes!",
+          "timing": {
+            "full": [
+              20.711,
+              23.053
+            ],
+            "passage": [
+              1.905,
+              4.247
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Et que tout être vivant chante louange au Seigneur!",
+          "phonetic": "Et que tout être vivant chante louange au Seigneur!",
+          "timing": {
+            "full": [
+              23.053,
+              26.566
+            ],
+            "passage": [
+              0.0,
+              2.695
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "Alléluia!",
+          "phonetic": "Alléluia!",
+          "timing": {
+            "full": [
+              26.566,
+              28.262
+            ],
+            "passage": [
+              2.695,
+              4.393
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

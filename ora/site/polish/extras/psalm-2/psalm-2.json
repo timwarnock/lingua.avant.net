@@ -1,0 +1,494 @@
+{
+  "id": "psalm-2",
+  "lang": "polish",
+  "title": "Psalm 2",
+  "title_tooltip": "Psalm 2",
+  "tts": {
+    "voice": "pl-PL-ZofiaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Dlaczego narody się buntują,",
+          "phonetic": "Dlaczego narody się buntują,",
+          "timing": {
+            "full": [
+              0.0,
+              1.562
+            ],
+            "passage": [
+              0.0,
+              1.562
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "czemu ludy knują daremne zamysły?",
+          "phonetic": "czemu ludy knują daremne zamysły?",
+          "timing": {
+            "full": [
+              1.628,
+              3.602
+            ],
+            "passage": [
+              1.628,
+              3.602
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Królowie ziemi powstają",
+          "phonetic": "Królowie ziemi powstają",
+          "timing": {
+            "full": [
+              4.566,
+              5.803
+            ],
+            "passage": [
+              0.0,
+              1.326
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "i władcy spiskują wraz z nimi",
+          "phonetic": "i władcy spiskują wraz z nimi",
+          "timing": {
+            "full": [
+              5.816,
+              7.5
+            ],
+            "passage": [
+              1.339,
+              3.063
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "przeciw Panu",
+          "phonetic": "przeciw Panu",
+          "timing": {
+            "full": [
+              7.5,
+              8.211
+            ],
+            "passage": [
+              3.063,
+              3.813
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "i przeciw Jego Pamazańcowi:",
+          "phonetic": "i przeciw Jego Pamazańcowi:",
+          "timing": {
+            "full": [
+              8.211,
+              9.776
+            ],
+            "passage": [
+              3.826,
+              5.405
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "«Stargajmy Ich więzy",
+          "phonetic": "«Stargajmy Ich więzy",
+          "timing": {
+            "full": [
+              10.066,
+              11.276
+            ],
+            "passage": [
+              0.0,
+              1.273
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "i odrzućmy od siebie Ich pęta!»",
+          "phonetic": "i odrzućmy od siebie Ich pęta!»",
+          "timing": {
+            "full": [
+              11.289,
+              13.013
+            ],
+            "passage": [
+              1.273,
+              2.997
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Śmieje się Ten, który mieszka w niebie,",
+          "phonetic": "Śmieje się Ten, który mieszka w niebie,",
+          "timing": {
+            "full": [
+              14.039,
+              15.855
+            ],
+            "passage": [
+              0.0,
+              2.01
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "Pan się z nich naigrawa,",
+          "phonetic": "Pan się z nich naigrawa,",
+          "timing": {
+            "full": [
+              15.947,
+              17.144
+            ],
+            "passage": [
+              2.115,
+              3.312
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "a wtedy mówi do nich w swoim gniewie",
+          "phonetic": "a wtedy mówi do nich w swoim gniewie",
+          "timing": {
+            "full": [
+              17.315,
+              19.184
+            ],
+            "passage": [
+              0.0,
+              2.01
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "i w swej zapalczywości ich trwoży:",
+          "phonetic": "i w swej zapalczywości ich trwoży:",
+          "timing": {
+            "full": [
+              19.184,
+              21.105
+            ],
+            "passage": [
+              2.023,
+              4.036
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "«Przecież Ja ustanowiłem sobie króla na Syjonie, świętej górze mojej».",
+          "phonetic": "«Przecież Ja ustanowiłem sobie króla na Syjonie, świętej górze mojej».",
+          "timing": {
+            "full": [
+              21.552,
+              25.368
+            ],
+            "passage": [
+              0.0,
+              3.932
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Ogłoszę postanowienie Pana:",
+          "phonetic": "Ogłoszę postanowienie Pana:",
+          "timing": {
+            "full": [
+              26.328,
+              27.762
+            ],
+            "passage": [
+              0.0,
+              1.536
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "Powiedział do mnie: «Tyś Synem moim,",
+          "phonetic": "Powiedział do mnie: «Tyś Synem moim,",
+          "timing": {
+            "full": [
+              27.986,
+              30.21
+            ],
+            "passage": [
+              1.76,
+              3.984
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "Ja Ciebie dziś zrodziłem.",
+          "phonetic": "Ja Ciebie dziś zrodziłem.",
+          "timing": {
+            "full": [
+              30.368,
+              31.828
+            ],
+            "passage": [
+              4.141,
+              5.602
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Żądaj ode Mnie,",
+          "phonetic": "Żądaj ode Mnie,",
+          "timing": {
+            "full": [
+              32.736,
+              33.67
+            ],
+            "passage": [
+              0.0,
+              1.036
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "a dam Ci narody w dziedzictwo",
+          "phonetic": "a dam Ci narody w dziedzictwo",
+          "timing": {
+            "full": [
+              33.815,
+              35.328
+            ],
+            "passage": [
+              1.181,
+              2.694
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "i w posiadanie Twoje krańce ziemi.",
+          "phonetic": "i w posiadanie Twoje krańce ziemi.",
+          "timing": {
+            "full": [
+              35.328,
+              37.197
+            ],
+            "passage": [
+              2.694,
+              4.562
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Żelazną rózgą będziesz nimi rządzić",
+          "phonetic": "Żelazną rózgą będziesz nimi rządzić",
+          "timing": {
+            "full": [
+              38.249,
+              40.315
+            ],
+            "passage": [
+              0.0,
+              2.168
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "i jak naczynie garncarza ich pokruszysz».",
+          "phonetic": "i jak naczynie garncarza ich pokruszysz».",
+          "timing": {
+            "full": [
+              40.42,
+              42.46
+            ],
+            "passage": [
+              2.273,
+              4.312
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "A teraz, królowie, zrozumcie,",
+          "phonetic": "A teraz, królowie, zrozumcie,",
+          "timing": {
+            "full": [
+              43.42,
+              45.434
+            ],
+            "passage": [
+              0.0,
+              2.115
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "nauczcie się, sędziowie ziemi!",
+          "phonetic": "nauczcie się, sędziowie ziemi!",
+          "timing": {
+            "full": [
+              45.552,
+              47.276
+            ],
+            "passage": [
+              2.234,
+              3.957
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "Służcie Panu z bojaźnią",
+          "phonetic": "Służcie Panu z bojaźnią",
+          "timing": {
+            "full": [
+              48.315,
+              49.605
+            ],
+            "passage": [
+              0.0,
+              1.576
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "i Jego nogi ze drżeniem całujcie,",
+          "phonetic": "i Jego nogi ze drżeniem całujcie,",
+          "tts": "i Jego nogi ze, drżeniem całujcie,",
+          "timing": {
+            "full": [
+              49.657,
+              51.684
+            ],
+            "passage": [
+              0.0,
+              2.023
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "bo zapłonie gniewem i poginiecie w drodze,",
+          "phonetic": "bo zapłonie gniewem i poginiecie w drodze,",
+          "timing": {
+            "full": [
+              51.815,
+              54.144
+            ],
+            "passage": [
+              2.076,
+              4.365
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "gdyż gniew Jego prędko wybucha.",
+          "phonetic": "gdyż gniew Jego prędko wybucha.",
+          "timing": {
+            "full": [
+              54.249,
+              55.881
+            ],
+            "passage": [
+              4.484,
+              6.141
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "Szczęśliwi wszyscy, co w Nim szukają ucieczki.",
+          "phonetic": "Szczęśliwi wszyscy, co w Nim szukają ucieczki.",
+          "timing": {
+            "full": [
+              56.92,
+              59.618
+            ],
+            "passage": [
+              7.157,
+              9.855
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

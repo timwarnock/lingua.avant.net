@@ -1,0 +1,244 @@
+{
+  "id": "psalm-150",
+  "lang": "polish",
+  "title": "Psalm 150",
+  "title_tooltip": "Psalm 150",
+  "tts": {
+    "voice": "pl-PL-ZofiaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Alleluja.",
+          "phonetic": "Alleluja.",
+          "timing": {
+            "full": [
+              0.0,
+              0.72
+            ],
+            "passage": [
+              0.0,
+              0.72
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Chwalcie Boga w Jego świątyni,",
+          "phonetic": "Chwalcie Boga w Jego świątyni,",
+          "timing": {
+            "full": [
+              1.737,
+              3.421
+            ],
+            "passage": [
+              1.737,
+              3.421
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "chwalcie Go na wyniosłym Jego nieboskłonie!",
+          "phonetic": "chwalcie Go na wyniosłym Jego nieboskłonie!",
+          "tts": "Chwalcie Go. Na wyniosłym Jego nieboskłonie!",
+          "timing": {
+            "full": [
+              3.513,
+              6.881
+            ],
+            "passage": [
+              3.513,
+              6.881
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Chwalcie Go za potężne Jego czyny,",
+          "phonetic": "Chwalcie Go za potężne Jego czyny,",
+          "timing": {
+            "full": [
+              7.895,
+              9.724
+            ],
+            "passage": [
+              0.0,
+              1.932
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "chwalcie Go za wielką Jego potęgę!",
+          "phonetic": "chwalcie Go za wielką Jego potęgę!",
+          "timing": {
+            "full": [
+              9.803,
+              11.684
+            ],
+            "passage": [
+              2.011,
+              3.892
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Chwalcie Go dźwiękiem rogu,",
+          "phonetic": "Chwalcie Go dźwiękiem rogu,",
+          "timing": {
+            "full": [
+              12.684,
+              14.053
+            ],
+            "passage": [
+              0.0,
+              1.471
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "chwalcie Go na harfie i cytrze!",
+          "phonetic": "chwalcie Go na harfie i cytrze!",
+          "tts": "chwalcie Go na harfie, i cytrze!",
+          "timing": {
+            "full": [
+              14.158,
+              16.079
+            ],
+            "passage": [
+              1.576,
+              3.497
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Chwalcie Go bębnem i tańcem,",
+          "phonetic": "Chwalcie Go bębnem i tańcem,",
+          "timing": {
+            "full": [
+              17.092,
+              18.724
+            ],
+            "passage": [
+              0.0,
+              1.734
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "chwalcie Go na strunach i flecie!",
+          "phonetic": "chwalcie Go na strunach i flecie!",
+          "tts": "Chwalcie Go na strunach, i flecie!",
+          "timing": {
+            "full": [
+              18.816,
+              20.789
+            ],
+            "passage": [
+              1.826,
+              3.8
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Chwalcie Go na cymbałach dźwięcznych,",
+          "phonetic": "Chwalcie Go na cymbałach dźwięcznych,",
+          "tts": "Chwalcie Go na cym-bałach dźwięcznych,",
+          "timing": {
+            "full": [
+              21.789,
+              23.579
+            ],
+            "passage": [
+              0.0,
+              1.958
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "chwalcie Go na cymbałach brzęczących:",
+          "phonetic": "chwalcie Go na cymbałach brzęczących:",
+          "tts": "Chwalcie Go na cymbałach, brzęczących:",
+          "timing": {
+            "full": [
+              23.618,
+              25.776
+            ],
+            "passage": [
+              2.024,
+              4.234
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Wszystko, co żyje, niech chwali Pana!",
+          "phonetic": "Wszystko, co żyje, niech chwali Pana!",
+          "tts": "Wszystko, co żyje, niech, chwali Pana!",
+          "timing": {
+            "full": [
+              25.921,
+              28.579
+            ],
+            "passage": [
+              0.0,
+              2.537
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "Alleluja.",
+          "phonetic": "Alleluja.",
+          "timing": {
+            "full": [
+              29.565,
+              30.184
+            ],
+            "passage": [
+              3.552,
+              4.17
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

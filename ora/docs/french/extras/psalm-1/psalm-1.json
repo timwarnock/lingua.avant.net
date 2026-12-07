@@ -1,0 +1,268 @@
+{
+  "id": "psalm-1",
+  "lang": "french",
+  "title": "Psaume 1",
+  "title_tooltip": "Psalm 1",
+  "tts": {
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Heureux est l'homme qui n'entre pas au conseil des méchants,",
+          "phonetic": "Heureux est l'homme qui n'entre pas au conseil des méchants,",
+          "timing": {
+            "full": [
+              0.0,
+              2.392
+            ],
+            "passage": [
+              0.0,
+              2.366
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "qui ne suit pas le chemin des pécheurs,",
+          "phonetic": "qui ne suit pas le chemin des pécheurs,",
+          "timing": {
+            "full": [
+              2.392,
+              4.392
+            ],
+            "passage": [
+              2.366,
+              4.287
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "ne siège pas avec ceux qui ricanent,",
+          "phonetic": "ne siège pas avec ceux qui ricanent,",
+          "timing": {
+            "full": [
+              4.392,
+              6.51
+            ],
+            "passage": [
+              4.287,
+              6.392
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "mais se plaît dans la loi du Seigneur",
+          "phonetic": "mais se plaît dans la loi du Seigneur",
+          "timing": {
+            "full": [
+              6.51,
+              8.563
+            ],
+            "passage": [
+              0.0,
+              2.011
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "et murmure sa loi jour et nuit!",
+          "phonetic": "et murmure sa loi jour et nuit!",
+          "timing": {
+            "full": [
+              8.563,
+              10.063
+            ],
+            "passage": [
+              2.011,
+              3.576
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Il est comme un arbre planté près d'un ruisseau,",
+          "phonetic": "Il est comme un arbre planté près d'un ruisseau,",
+          "timing": {
+            "full": [
+              10.063,
+              13.276
+            ],
+            "passage": [
+              0.0,
+              2.392
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "qui donne du fruit en son temps,",
+          "phonetic": "qui donne du fruit en son temps,",
+          "timing": {
+            "full": [
+              13.276,
+              14.934
+            ],
+            "passage": [
+              2.392,
+              4.076
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "et jamais son feuillage ne meurt;",
+          "phonetic": "et jamais son feuillage ne meurt;",
+          "timing": {
+            "full": [
+              14.934,
+              16.737
+            ],
+            "passage": [
+              4.076,
+              5.866
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "tout ce qu'il entreprend réussira,",
+          "phonetic": "tout ce qu'il entreprend réussira,",
+          "timing": {
+            "full": [
+              16.737,
+              18.816
+            ],
+            "passage": [
+              5.866,
+              7.945
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "tel n'est pas le sort des méchants.",
+          "phonetic": "tel n'est pas le sort des méchants.",
+          "timing": {
+            "full": [
+              18.816,
+              20.5
+            ],
+            "passage": [
+              0.0,
+              1.55
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "Mais ils sont comme la paille balayée par le vent:",
+          "phonetic": "Mais ils sont comme la paille balayée par le vent:",
+          "timing": {
+            "full": [
+              20.5,
+              23.605
+            ],
+            "passage": [
+              1.55,
+              4.605
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "au jugement, les méchants ne se lèveront pas,",
+          "phonetic": "au jugement, les méchants ne se lèveront pas,",
+          "timing": {
+            "full": [
+              23.605,
+              26.053
+            ],
+            "passage": [
+              0.0,
+              2.432
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "ni les pécheurs au rassemblement des justes.",
+          "phonetic": "ni les pécheurs au rassemblement des justes.",
+          "timing": {
+            "full": [
+              26.053,
+              28.605
+            ],
+            "passage": [
+              2.432,
+              5.011
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Le Seigneur connaît le chemin des justes,",
+          "phonetic": "Le Seigneur connaît le chemin des justes,",
+          "timing": {
+            "full": [
+              28.605,
+              31.539
+            ],
+            "passage": [
+              0.0,
+              2.116
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "mais le chemin des méchants se perdra.",
+          "phonetic": "mais le chemin des méchants se perdra.",
+          "timing": {
+            "full": [
+              31.539,
+              33.724
+            ],
+            "passage": [
+              2.116,
+              4.3
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

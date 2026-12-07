@@ -1,0 +1,508 @@
+{
+  "id": "psalm-2",
+  "lang": "vietnamese",
+  "title": "Thánh Vịnh 2",
+  "title_tooltip": "Psalm 2",
+  "tts": {
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Sao chư dân lại ồn ào náo động?",
+          "phonetic": "Sao chư dân lại ồn ào náo động?",
+          "timing": {
+            "full": [
+              0.0,
+              2.038
+            ],
+            "passage": [
+              0.0,
+              2.038
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Sao vạn quốc dám bày kế viển vông?",
+          "phonetic": "Sao vạn quốc dám bày kế viển vông?",
+          "timing": {
+            "full": [
+              2.875,
+              4.9
+            ],
+            "passage": [
+              2.875,
+              4.925
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Vua chúa trần gian cùng nổi dậy,",
+          "phonetic": "Vua chúa trần gian cùng nổi dậy,",
+          "timing": {
+            "full": [
+              5.737,
+              7.5
+            ],
+            "passage": [
+              0.0,
+              1.875
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "vương hầu khanh tướng rập mưu đồ",
+          "phonetic": "vương hầu khanh tướng rập mưu đồ",
+          "timing": {
+            "full": [
+              7.662,
+              9.175
+            ],
+            "passage": [
+              2.05,
+              3.562
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "chống lại ĐỨC CHÚA,",
+          "phonetic": "chống lại ĐỨC CHÚA,",
+          "timing": {
+            "full": [
+              9.175,
+              10.15
+            ],
+            "passage": [
+              3.562,
+              4.537
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "chống lại Đấng Người đã xức dầu phong vương.",
+          "phonetic": "chống lại Đấng Người đã xức dầu phong vương.",
+          "timing": {
+            "full": [
+              10.325,
+              12.262
+            ],
+            "passage": [
+              4.713,
+              6.65
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Chúng bảo nhau: \"Xiềng xích họ, nào ta bẻ gãy,",
+          "phonetic": "Chúng bảo nhau: \"Xiềng xích họ, nào ta bẻ gãy,",
+          "timing": {
+            "full": [
+              13.1,
+              16.35
+            ],
+            "passage": [
+              0.0,
+              3.35
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "gông cùm họ, ta hãy quẳng đi!\"",
+          "phonetic": "gông cùm họ, ta hãy quẳng đi!\"",
+          "timing": {
+            "full": [
+              16.525,
+              18.45
+            ],
+            "passage": [
+              3.525,
+              5.45
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Chúa ngự trời cao thấy thế bật cười,",
+          "phonetic": "Chúa ngự trời cao thấy thế bật cười,",
+          "timing": {
+            "full": [
+              19.413,
+              21.35
+            ],
+            "passage": [
+              0.0,
+              1.988
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "Người chế nhạo bọn chúng.",
+          "phonetic": "Người chế nhạo bọn chúng.",
+          "timing": {
+            "full": [
+              21.538,
+              22.887
+            ],
+            "passage": [
+              2.175,
+              3.525
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Rồi nổi trận lôi đình, Người quát nạt,",
+          "phonetic": "Rồi nổi trận lôi đình, Người quát nạt,",
+          "timing": {
+            "full": [
+              23.725,
+              25.85
+            ],
+            "passage": [
+              0.0,
+              2.312
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "trút cơn thịnh nộ, khiến chúng kinh hoàng,",
+          "phonetic": "trút cơn thịnh nộ, khiến chúng kinh hoàng,",
+          "timing": {
+            "full": [
+              26.038,
+              28.15
+            ],
+            "passage": [
+              2.513,
+              4.7
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "rằng: \"Chính Ta đã đặt vị quân vương Ta tuyển chọn, lên trị vì Xi-on, núi thánh của Ta.\"",
+          "phonetic": "rằng: \"Chính Ta đã đặt vị quân vương Ta tuyển chọn, lên trị vì Xi-on, núi thánh của Ta.\"",
+          "timing": {
+            "full": [
+              28.337,
+              33.712
+            ],
+            "passage": [
+              0.0,
+              5.513
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Tân vương lên tiếng: Tôi xin đọc sắc phong của CHÚA,",
+          "phonetic": "Tân vương lên tiếng: Tôi xin đọc sắc phong của CHÚA,",
+          "timing": {
+            "full": [
+              34.675,
+              37.438
+            ],
+            "passage": [
+              0.0,
+              2.862
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "Người phán bảo tôi rằng: \"Con là con của Cha,",
+          "phonetic": "Người phán bảo tôi rằng: \"Con là con của Cha,",
+          "timing": {
+            "full": [
+              37.625,
+              40.275
+            ],
+            "passage": [
+              3.038,
+              5.688
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "ngày hôm nay Cha đã sinh ra con.",
+          "phonetic": "ngày hôm nay Cha đã sinh ra con.",
+          "timing": {
+            "full": [
+              40.45,
+              42.225
+            ],
+            "passage": [
+              5.862,
+              7.65
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Con cứ xin, rồi Cha ban tặng",
+          "phonetic": "Con cứ xin, rồi Cha ban tặng",
+          "timing": {
+            "full": [
+              43.062,
+              44.987
+            ],
+            "passage": [
+              0.0,
+              2.0
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "muôn dân nước làm sản nghiệp riêng,",
+          "phonetic": "muôn dân nước làm sản nghiệp riêng,",
+          "timing": {
+            "full": [
+              44.987,
+              46.638
+            ],
+            "passage": [
+              2.0,
+              3.65
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "toàn cõi đất làm phần lãnh địa.",
+          "phonetic": "toàn cõi đất làm phần lãnh địa.",
+          "timing": {
+            "full": [
+              46.825,
+              48.475
+            ],
+            "passage": [
+              3.837,
+              5.487
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Con sẽ dùng trượng sắt đập chúng tan tành,",
+          "phonetic": "Con sẽ dùng trượng sắt đập chúng tan tành,",
+          "timing": {
+            "full": [
+              49.312,
+              51.375
+            ],
+            "passage": [
+              0.0,
+              2.163
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "nghiền nát chúng như đồ sành đồ gốm.\"",
+          "phonetic": "nghiền nát chúng như đồ sành đồ gốm.\"",
+          "timing": {
+            "full": [
+              51.562,
+              53.362
+            ],
+            "passage": [
+              2.35,
+              4.15
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "Vậy giờ đây, hỡi các vua chúa, hãy biết điều,",
+          "phonetic": "Vậy giờ đây, hỡi các vua chúa, hãy biết điều,",
+          "timing": {
+            "full": [
+              54.325,
+              57.1
+            ],
+            "passage": [
+              0.0,
+              2.875
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "thủ lãnh trần gian, nào tỉnh ngộ!",
+          "phonetic": "thủ lãnh trần gian, nào tỉnh ngộ!",
+          "timing": {
+            "full": [
+              57.263,
+              59.263
+            ],
+            "passage": [
+              3.038,
+              5.037
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "Đem lòng kính sợ mà phụng thờ ĐỨC CHÚA,",
+          "phonetic": "Đem lòng kính sợ mà phụng thờ ĐỨC CHÚA,",
+          "timing": {
+            "full": [
+              60.1,
+              62.275
+            ],
+            "passage": [
+              0.0,
+              2.275
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "hãy khiếp run phủ phục dưới chân Người!",
+          "phonetic": "hãy khiếp run phủ phục dưới chân Người!",
+          "timing": {
+            "full": [
+              62.45,
+              64.287
+            ],
+            "passage": [
+              2.45,
+              4.275
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "Kẻo Chúa nổi lôi đình là các ngươi mạt lộ,",
+          "phonetic": "Kẻo Chúa nổi lôi đình là các ngươi mạt lộ,",
+          "timing": {
+            "full": [
+              65.125,
+              67.263
+            ],
+            "passage": [
+              0.0,
+              2.237
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "lửa giận của Người giây lát sẽ bừng lên!",
+          "phonetic": "lửa giận của Người giây lát sẽ bừng lên!",
+          "timing": {
+            "full": [
+              67.438,
+              69.412
+            ],
+            "passage": [
+              2.413,
+              4.388
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "Còn những ai ẩn náu bên Người,",
+          "phonetic": "Còn những ai ẩn náu bên Người,",
+          "timing": {
+            "full": [
+              70.25,
+              71.938
+            ],
+            "passage": [
+              5.225,
+              6.9
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "thật hạnh phúc dường bao!",
+          "phonetic": "thật hạnh phúc dường bao!",
+          "timing": {
+            "full": [
+              72.112,
+              73.338
+            ],
+            "passage": [
+              7.075,
+              8.3
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

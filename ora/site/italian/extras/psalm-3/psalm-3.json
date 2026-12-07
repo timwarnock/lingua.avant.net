@@ -1,0 +1,358 @@
+{
+  "id": "psalm-3",
+  "lang": "italian",
+  "title": "Salmo 3",
+  "title_tooltip": "Psalm 3",
+  "tts": {
+    "voice": "it-IT-ElsaNeural",
+    "rate": "-10%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Salmo. Di Davide.",
+          "phonetic": "Salmo. Di Davide.",
+          "timing": {
+            "full": [
+              0.0,
+              1.917
+            ],
+            "passage": [
+              0.0,
+              1.917
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Quando fuggiva davanti al figlio Assalonne.",
+          "phonetic": "Quando fuggiva davanti al figlio Assalonne.",
+          "timing": {
+            "full": [
+              2.208,
+              4.708
+            ],
+            "passage": [
+              2.208,
+              4.708
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Signore, quanti sono i miei avversari!",
+          "phonetic": "Signore, quanti sono i miei avversari!",
+          "timing": {
+            "full": [
+              5.0,
+              7.819
+            ],
+            "passage": [
+              0.0,
+              2.925
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "Molti contro di me insorgono.",
+          "phonetic": "Molti contro di me insorgono.",
+          "timing": {
+            "full": [
+              8.111,
+              10.069
+            ],
+            "passage": [
+              3.222,
+              5.181
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Molti dicono della mia vita:",
+          "phonetic": "Molti dicono della mia vita:",
+          "timing": {
+            "full": [
+              10.361,
+              12.139
+            ],
+            "passage": [
+              0.0,
+              1.883
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "\"Per lui non c'è salvezza in Dio!\".",
+          "phonetic": "\"Per lui non c'è salvezza in Dio!\".",
+          "timing": {
+            "full": [
+              12.417,
+              14.472
+            ],
+            "passage": [
+              2.161,
+              4.217
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Ma tu sei mio scudo, Signore,",
+          "phonetic": "Ma tu sei mio scudo, Signore,",
+          "timing": {
+            "full": [
+              14.764,
+              17.236
+            ],
+            "passage": [
+              0.0,
+              2.578
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "sei la mia gloria e tieni alta la mia testa.",
+          "phonetic": "sei la mia gloria e tieni alta la mia testa.",
+          "timing": {
+            "full": [
+              17.486,
+              20.347
+            ],
+            "passage": [
+              2.828,
+              5.689
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "A gran voce grido al Signore",
+          "phonetic": "A gran voce grido al Signore",
+          "timing": {
+            "full": [
+              20.639,
+              22.444
+            ],
+            "passage": [
+              0.0,
+              1.911
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "ed egli mi risponde dalla sua santa montagna.",
+          "phonetic": "ed egli mi risponde dalla sua santa montagna.",
+          "timing": {
+            "full": [
+              22.458,
+              25.264
+            ],
+            "passage": [
+              1.925,
+              4.731
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Io mi corico, mi addormento",
+          "phonetic": "Io mi corico, mi addormento",
+          "timing": {
+            "full": [
+              25.556,
+              27.639
+            ],
+            "passage": [
+              0.0,
+              2.189
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "e mi risveglio:",
+          "phonetic": "e mi risveglio:",
+          "timing": {
+            "full": [
+              27.653,
+              28.625
+            ],
+            "passage": [
+              2.203,
+              3.175
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "il Signore mi sostiene.",
+          "phonetic": "il Signore mi sostiene.",
+          "timing": {
+            "full": [
+              28.847,
+              30.458
+            ],
+            "passage": [
+              3.397,
+              5.008
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Non temo la folla numerosa",
+          "phonetic": "Non temo la folla numerosa",
+          "timing": {
+            "full": [
+              30.75,
+              32.528
+            ],
+            "passage": [
+              0.0,
+              1.883
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "che intorno a me si è accampata.",
+          "phonetic": "che intorno a me si è accampata.",
+          "timing": {
+            "full": [
+              32.542,
+              34.486
+            ],
+            "passage": [
+              1.897,
+              3.842
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Sorgi, Signore! Salvami, Dio mio!",
+          "phonetic": "Sorgi, Signore! Salvami, Dio mio!",
+          "timing": {
+            "full": [
+              34.774,
+              38.542
+            ],
+            "passage": [
+              0.0,
+              3.875
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "Tu hai colpito alla mascella tutti i miei nemici,",
+          "phonetic": "Tu hai colpito alla mascella tutti i miei nemici,",
+          "timing": {
+            "full": [
+              38.833,
+              41.833
+            ],
+            "passage": [
+              4.167,
+              7.167
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "hai spezzato i denti dei malvagi.",
+          "phonetic": "hai spezzato i denti dei malvagi.",
+          "timing": {
+            "full": [
+              42.125,
+              44.361
+            ],
+            "passage": [
+              7.458,
+              9.694
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "La salvezza viene dal Signore:",
+          "phonetic": "La salvezza viene dal Signore:",
+          "timing": {
+            "full": [
+              44.653,
+              46.694
+            ],
+            "passage": [
+              0.0,
+              2.147
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "sul tuo popolo la tua benedizione.",
+          "phonetic": "sul tuo popolo la tua benedizione.",
+          "timing": {
+            "full": [
+              47.0,
+              49.194
+            ],
+            "passage": [
+              2.453,
+              4.647
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

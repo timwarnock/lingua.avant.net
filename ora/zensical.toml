@@ -57,8 +57,12 @@ nav = [
       { "[ Extras ]" = [
           "english/extras/jesus-prayer.md",
           "english/extras/nicene.md",
+          "english/extras/psalm-1.md",
+          "english/extras/psalm-2.md",
+          "english/extras/psalm-3.md",
           "english/extras/psalm-23.md",
-          "english/extras/psalm-51.md"
+          "english/extras/psalm-51.md",
+          "english/extras/psalm-150.md"
         ] },
       { "[ Resources ]" = [
           "english/resources/pronunciation.md",
@@ -81,8 +85,12 @@ nav = [
       { "[ Zusätze ]" = [
           "german/extras/jesus-prayer.md",
           "german/extras/nicene.md",
+          "german/extras/psalm-1.md",
+          "german/extras/psalm-2.md",
+          "german/extras/psalm-3.md",
           "german/extras/psalm-23.md",
-          "german/extras/psalm-51.md"
+          "german/extras/psalm-51.md",
+          "german/extras/psalm-150.md"
         ] },
       { "[ Ressourcen ]" = [
           "german/resources/pronunciation.md"
@@ -100,8 +108,12 @@ nav = [
       { "[ Adicionales ]" = [
           "spanish/extras/jesus-prayer.md",
           "spanish/extras/nicene.md",
+          "spanish/extras/psalm-1.md",
+          "spanish/extras/psalm-2.md",
+          "spanish/extras/psalm-3.md",
           "spanish/extras/psalm-23.md",
-          "spanish/extras/psalm-51.md"
+          "spanish/extras/psalm-51.md",
+          "spanish/extras/psalm-150.md"
         ] },
       { "[ Recursos ]" = [
           "spanish/resources/pronunciation.md",
@@ -121,8 +133,12 @@ nav = [
       { "[ Suppléments ]" = [
           "french/extras/jesus-prayer.md",
           "french/extras/nicene.md",
+          "french/extras/psalm-1.md",
+          "french/extras/psalm-2.md",
+          "french/extras/psalm-3.md",
           "french/extras/psalm-23.md",
-          "french/extras/psalm-51.md"
+          "french/extras/psalm-51.md",
+          "french/extras/psalm-150.md"
         ] },
       { "[ Ressources ]" = [
           "french/resources/pronunciation.md"
@@ -140,8 +156,12 @@ nav = [
       { "[ Aggiunte ]" = [
           "italian/extras/jesus-prayer.md",
           "italian/extras/nicene.md",
+          "italian/extras/psalm-1.md",
+          "italian/extras/psalm-2.md",
+          "italian/extras/psalm-3.md",
           "italian/extras/psalm-23.md",
-          "italian/extras/psalm-51.md"
+          "italian/extras/psalm-51.md",
+          "italian/extras/psalm-150.md"
         ] },
       { "[ Risorse ]" = [
           "italian/resources/pronunciation.md"
@@ -159,8 +179,12 @@ nav = [
       { "[ Additamenta ]" = [
           "latin/extras/jesus-prayer.md",
           "latin/extras/nicene.md",
+          "latin/extras/psalm-1.md",
+          "latin/extras/psalm-2.md",
+          "latin/extras/psalm-3.md",
           "latin/extras/psalm-23.md",
-          "latin/extras/psalm-51.md"
+          "latin/extras/psalm-51.md",
+          "latin/extras/psalm-150.md"
         ] },
       { "[ Opes ]" = [
           "latin/resources/pronunciation.md"
@@ -178,8 +202,12 @@ nav = [
       { "[ Dodatki ]" = [
           "polish/extras/jesus-prayer.md",
           "polish/extras/nicene.md",
+          "polish/extras/psalm-1.md",
+          "polish/extras/psalm-2.md",
+          "polish/extras/psalm-3.md",
           "polish/extras/psalm-23.md",
-          "polish/extras/psalm-51.md"
+          "polish/extras/psalm-51.md",
+          "polish/extras/psalm-150.md"
         ] },
       { "[ Zasoby ]" = [
           "polish/resources/pronunciation.md"
@@ -197,8 +225,12 @@ nav = [
       { "[ Adicionais ]" = [
           "portuguese/extras/jesus-prayer.md",
           "portuguese/extras/nicene.md",
+          "portuguese/extras/psalm-1.md",
+          "portuguese/extras/psalm-2.md",
+          "portuguese/extras/psalm-3.md",
           "portuguese/extras/psalm-23.md",
-          "portuguese/extras/psalm-51.md"
+          "portuguese/extras/psalm-51.md",
+          "portuguese/extras/psalm-150.md"
         ] },
       { "[ Recursos ]" = [
           "portuguese/resources/pronunciation.md"
@@ -216,8 +248,12 @@ nav = [
       { "[ Bổ sung ]" = [
           "vietnamese/extras/jesus-prayer.md",
           "vietnamese/extras/nicene.md",
+          "vietnamese/extras/psalm-1.md",
+          "vietnamese/extras/psalm-2.md",
+          "vietnamese/extras/psalm-3.md",
           "vietnamese/extras/psalm-23.md",
-          "vietnamese/extras/psalm-51.md"
+          "vietnamese/extras/psalm-51.md",
+          "vietnamese/extras/psalm-150.md"
         ] },
       { "[ Tài nguyên ]" = [
           "vietnamese/resources/pronunciation.md",
@@ -236,8 +272,12 @@ nav = [
       { "[ Πρόσθετα ]" = [
           "greek/extras/jesus-prayer.md",
           "greek/extras/nicene.md",
+          "greek/extras/psalm-1.md",
+          "greek/extras/psalm-2.md",
+          "greek/extras/psalm-3.md",
           "greek/extras/psalm-23.md",
-          "greek/extras/psalm-51.md"
+          "greek/extras/psalm-51.md",
+          "greek/extras/psalm-150.md"
         ] },
       { "[ Πόροι ]" = [
           "greek/resources/pronunciation.md"
@@ -255,8 +295,12 @@ nav = [
       { "[ 額外 ]" = [
           "chinese/extras/jesus-prayer.md",
           "chinese/extras/nicene.md",
+          "chinese/extras/psalm-1.md",
+          "chinese/extras/psalm-2.md",
+          "chinese/extras/psalm-3.md",
           "chinese/extras/psalm-23.md",
-          "chinese/extras/psalm-51.md"
+          "chinese/extras/psalm-51.md",
+          "chinese/extras/psalm-150.md"
         ] },
       { "[ 資源 ]" = [
           "chinese/resources/pronunciation.md",
@@ -275,8 +319,12 @@ nav = [
       { "[ 追加 ]" = [
           "japanese/extras/jesus-prayer.md",
           "japanese/extras/nicene.md",
+          "japanese/extras/psalm-1.md",
+          "japanese/extras/psalm-2.md",
+          "japanese/extras/psalm-3.md",
           "japanese/extras/psalm-23.md",
-          "japanese/extras/psalm-51.md"
+          "japanese/extras/psalm-51.md",
+          "japanese/extras/psalm-150.md"
         ] },
       { "[ 資料 ]" = [
           "japanese/resources/pronunciation.md"

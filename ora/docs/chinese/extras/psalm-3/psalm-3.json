@@ -1,0 +1,403 @@
+{
+  "id": "psalm-3",
+  "lang": "chinese",
+  "title": "聖詠第三篇",
+  "title_tooltip": "Shèng Yǒng Dì Sān Piān = Psalm 3",
+  "tts": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "達味詩歌，",
+          "phonetic": "Dá wèi shī gē,",
+          "timing": {
+            "full": [
+              0.0,
+              0.997
+            ],
+            "passage": [
+              0.0,
+              0.997
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "作於逃避其子阿貝沙隆時。",
+          "phonetic": "zuò yú táo bì qí zǐ Ā bèi shā lóng shí.",
+          "timing": {
+            "full": [
+              1.287,
+              3.668
+            ],
+            "passage": [
+              1.287,
+              3.668
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "上主，迫害我的人，不可勝數！",
+          "phonetic": "Shàng zhǔ, pò hài wǒ de rén, bù kě shèng shǔ!",
+          "timing": {
+            "full": [
+              4.263,
+              7.132
+            ],
+            "passage": [
+              0.0,
+              2.971
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "攻擊我的人，成群結隊！",
+          "phonetic": "Gōng jī wǒ de rén, chéng qún jié duì!",
+          "timing": {
+            "full": [
+              7.737,
+              9.816
+            ],
+            "passage": [
+              3.579,
+              5.658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "很多人論及我說：",
+          "phonetic": "Hěn duō rén lùn jí wǒ shuō:",
+          "timing": {
+            "full": [
+              10.408,
+              11.816
+            ],
+            "passage": [
+              0.0,
+              1.511
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "「天主絕不拯救他！」",
+          "phonetic": "「Tiān zhǔ jué bù zhěng jiù tā!」",
+          "timing": {
+            "full": [
+              12.066,
+              13.513
+            ],
+            "passage": [
+              1.761,
+              3.208
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "（休止）",
+          "phonetic": "(Xiū zhǐ)",
+          "timing": {
+            "full": [
+              14.105,
+              14.724
+            ],
+            "passage": [
+              3.803,
+              4.526
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "但是你，上主，是維護我的盾牌，",
+          "phonetic": "Dàn shì nǐ, Shàng zhǔ, shì wéi hù wǒ de dùn pái,",
+          "timing": {
+            "full": [
+              14.816,
+              17.842
+            ],
+            "passage": [
+              0.0,
+              3.116
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "是我的榮耀，常使我首昂頭抬。",
+          "phonetic": "shì wǒ de róng yào, cháng shǐ wǒ shǒu áng tóu tái.",
+          "timing": {
+            "full": [
+              18.053,
+              20.71
+            ],
+            "passage": [
+              3.339,
+              5.971
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "我一向上主大聲呼號，",
+          "phonetic": "Wǒ yī xiàng Shàng zhǔ dà shēng hū háo,",
+          "timing": {
+            "full": [
+              21.303,
+              23.066
+            ],
+            "passage": [
+              0.0,
+              1.866
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "他便從聖山上俯聽我。",
+          "phonetic": "tā biàn cóng shèng shān shàng fǔ tīng wǒ.",
+          "timing": {
+            "full": [
+              23.342,
+              25.25
+            ],
+            "passage": [
+              2.142,
+              4.05
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5c",
+          "text": "（休止）",
+          "phonetic": "(Xiū zhǐ)",
+          "timing": {
+            "full": [
+              25.842,
+              26.474
+            ],
+            "passage": [
+              4.645,
+              5.368
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "我躺下安睡，",
+          "phonetic": "Wǒ tǎng xià ān shuì,",
+          "timing": {
+            "full": [
+              26.566,
+              27.632
+            ],
+            "passage": [
+              0.0,
+              1.168
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "我又醒了，",
+          "phonetic": "wǒ yòu xǐng le,",
+          "timing": {
+            "full": [
+              27.842,
+              28.618
+            ],
+            "passage": [
+              1.366,
+              2.155
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "因為上主常扶持着我。",
+          "phonetic": "yīn wèi Shàng zhǔ cháng fú chí zhe wǒ.",
+          "timing": {
+            "full": [
+              28.987,
+              30.671
+            ],
+            "passage": [
+              2.511,
+              4.274
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "雖有千萬人向我圍攻，",
+          "phonetic": "Suī yǒu qiān wàn rén xiàng wǒ wéi gōng,",
+          "timing": {
+            "full": [
+              31.263,
+              32.987
+            ],
+            "passage": [
+              0.0,
+              1.826
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "我一絲一毫也不驚恐。",
+          "phonetic": "wǒ yī sī yī háo yě bù jīng kǒng.",
+          "timing": {
+            "full": [
+              33.276,
+              34.908
+            ],
+            "passage": [
+              2.116,
+              3.747
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "上主，請你興起奮發；我的天主，求你救拔，",
+          "phonetic": "Shàng zhǔ, qǐng nǐ xīng qǐ fèn fā; Wǒ de Tiān zhǔ, qiú nǐ jiù bá,",
+          "timing": {
+            "full": [
+              35.5,
+              39.776
+            ],
+            "passage": [
+              0.0,
+              4.379
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "因為你擊破了我仇敵的腮頰，",
+          "phonetic": "yīn wèi nǐ jī pò le wǒ chóu dí de sāi jiá,",
+          "timing": {
+            "full": [
+              40.092,
+              42.197
+            ],
+            "passage": [
+              4.695,
+              6.8
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "你打碎了眾惡人的門牙。",
+          "phonetic": "nǐ dǎ suì le zhòng è rén de mén yá.",
+          "timing": {
+            "full": [
+              42.395,
+              44.224
+            ],
+            "passage": [
+              7.0,
+              8.829
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "救援之恩完全屬於上主；",
+          "phonetic": "Jiù yuán zhī ēn wán quán shǔ yú Shàng zhǔ;",
+          "timing": {
+            "full": [
+              44.829,
+              46.961
+            ],
+            "passage": [
+              0.0,
+              2.234
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "願你的百姓受你的祝福！",
+          "phonetic": "Yuàn nǐ de bǎi xìng shòu nǐ de zhù fú!",
+          "timing": {
+            "full": [
+              47.342,
+              49.447
+            ],
+            "passage": [
+              2.616,
+              4.721
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9c",
+          "text": "（休止）",
+          "phonetic": "(Xiū zhǐ)",
+          "timing": {
+            "full": [
+              50.053,
+              50.776
+            ],
+            "passage": [
+              5.329,
+              6.053
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

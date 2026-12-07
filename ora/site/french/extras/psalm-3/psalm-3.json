@@ -1,0 +1,359 @@
+{
+  "id": "psalm-3",
+  "lang": "french",
+  "title": "Psaume 3",
+  "title_tooltip": "Psalm 3",
+  "tts": {
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Psaume. De David.",
+          "phonetic": "Psaume. De David.",
+          "timing": {
+            "full": [
+              0.0,
+              1.195
+            ],
+            "passage": [
+              0.0,
+              1.195
+            ]
+          },
+          "tts": "Psaume de David."
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Quand il fuyait devant son fils Absalom.",
+          "phonetic": "Quand il fuyait devant son fils Absalom.",
+          "timing": {
+            "full": [
+              1.195,
+              4.46
+            ],
+            "passage": [
+              1.195,
+              4.46
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Seigneur, qu'ils sont nombreux mes adversaires,",
+          "phonetic": "Seigneur, qu'ils sont nombreux mes adversaires,",
+          "timing": {
+            "full": [
+              4.46,
+              7.803
+            ],
+            "passage": [
+              0.0,
+              2.563
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "nombreux à se lever contre moi,",
+          "phonetic": "nombreux à se lever contre moi,",
+          "timing": {
+            "full": [
+              7.803,
+              9.658
+            ],
+            "passage": [
+              2.563,
+              4.484
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "nombreux à déclarer à mon sujet:",
+          "phonetic": "nombreux à déclarer à mon sujet:",
+          "timing": {
+            "full": [
+              9.658,
+              11.618
+            ],
+            "passage": [
+              0.0,
+              1.892
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "« Pour lui, pas de salut auprès de Dieu! »",
+          "phonetic": "« Pour lui, pas de salut auprès de Dieu! »",
+          "timing": {
+            "full": [
+              11.618,
+              14.026
+            ],
+            "passage": [
+              1.892,
+              4.234
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Mais toi, Seigneur, mon bouclier,",
+          "phonetic": "Mais toi, Seigneur, mon bouclier,",
+          "timing": {
+            "full": [
+              14.026,
+              17.355
+            ],
+            "passage": [
+              0.0,
+              2.524
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "ma gloire, tu tiens haute ma tête.",
+          "phonetic": "ma gloire, tu tiens haute ma tête.",
+          "timing": {
+            "full": [
+              17.355,
+              19.816
+            ],
+            "passage": [
+              2.524,
+              4.984
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "À pleine voix je crie vers le Seigneur;",
+          "phonetic": "À pleine voix je crie vers le Seigneur;",
+          "timing": {
+            "full": [
+              19.816,
+              22.658
+            ],
+            "passage": [
+              0.0,
+              2.037
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "il me répond de sa montagne sainte.",
+          "phonetic": "il me répond de sa montagne sainte.",
+          "timing": {
+            "full": [
+              22.658,
+              24.934
+            ],
+            "passage": [
+              2.037,
+              4.313
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Et moi, je me couche et je dors;",
+          "phonetic": "Et moi, je me couche et je dors;",
+          "timing": {
+            "full": [
+              24.934,
+              27.829
+            ],
+            "passage": [
+              0.0,
+              2.09
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "je m'éveille:",
+          "phonetic": "je m'éveille:",
+          "timing": {
+            "full": [
+              27.829,
+              28.882
+            ],
+            "passage": [
+              2.09,
+              3.142
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "le Seigneur est mon soutien.",
+          "phonetic": "le Seigneur est mon soutien.",
+          "timing": {
+            "full": [
+              28.882,
+              30.46
+            ],
+            "passage": [
+              3.142,
+              4.721
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Je ne crains pas ce peuple nombreux",
+          "phonetic": "Je ne crains pas ce peuple nombreux",
+          "timing": {
+            "full": [
+              30.46,
+              32.907
+            ],
+            "passage": [
+              0.0,
+              1.641
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "qui me cerne et s'avance contre moi.",
+          "phonetic": "qui me cerne et s'avance contre moi.",
+          "timing": {
+            "full": [
+              32.907,
+              34.749
+            ],
+            "passage": [
+              1.641,
+              3.483
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Lève-toi, Seigneur! Sauve-moi, mon Dieu!",
+          "phonetic": "Lève-toi, Seigneur! Sauve-moi, mon Dieu!",
+          "timing": {
+            "full": [
+              34.749,
+              39.605
+            ],
+            "passage": [
+              0.0,
+              4.039
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "Tous mes ennemis, tu les frappes à la mâchoire;",
+          "phonetic": "Tous mes ennemis, tu les frappes à la mâchoire;",
+          "timing": {
+            "full": [
+              39.605,
+              43.066
+            ],
+            "passage": [
+              4.039,
+              7.5
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "les méchants, tu leur brises les dents.",
+          "phonetic": "les méchants, tu leur brises les dents.",
+          "timing": {
+            "full": [
+              43.066,
+              45.342
+            ],
+            "passage": [
+              7.5,
+              9.776
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Du Seigneur vient le salut;",
+          "phonetic": "Du Seigneur vient le salut;",
+          "timing": {
+            "full": [
+              45.342,
+              47.617
+            ],
+            "passage": [
+              0.0,
+              1.47
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "vienne ta bénédiction sur ton peuple!",
+          "phonetic": "vienne ta bénédiction sur ton peuple!",
+          "timing": {
+            "full": [
+              47.617,
+              49.801
+            ],
+            "passage": [
+              1.47,
+              3.654
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

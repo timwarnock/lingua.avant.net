@@ -1,0 +1,508 @@
+{
+  "id": "psalm-2",
+  "lang": "german",
+  "title": "Psalm 2",
+  "title_tooltip": "Psalm 2",
+  "tts": {
+    "voice": "de-DE-KillianNeural",
+    "rate": "-10%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Warum toben die Völker,",
+          "phonetic": "Warum toben die Völker,",
+          "timing": {
+            "full": [
+              0.0,
+              1.675
+            ],
+            "passage": [
+              0.0,
+              1.675
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "warum machen die Nationen vergebliche Pläne?",
+          "phonetic": "warum machen die Nationen vergebliche Pläne?",
+          "timing": {
+            "full": [
+              1.897,
+              4.8
+            ],
+            "passage": [
+              1.897,
+              4.8
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Die Könige der Erde stehen auf,",
+          "phonetic": "Die Könige der Erde stehen auf,",
+          "timing": {
+            "full": [
+              5.778,
+              7.597
+            ],
+            "passage": [
+              0.0,
+              1.925
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "die Großen haben sich verbündet,",
+          "phonetic": "die Großen haben sich verbündet,",
+          "timing": {
+            "full": [
+              7.792,
+              9.694
+            ],
+            "passage": [
+              2.119,
+              4.022
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "gegen den Herrn",
+          "phonetic": "gegen den Herrn",
+          "timing": {
+            "full": [
+              9.931,
+              10.773
+            ],
+            "passage": [
+              4.258,
+              5.101
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "und seinen Gesalbten.",
+          "phonetic": "und seinen Gesalbten.",
+          "timing": {
+            "full": [
+              10.773,
+              12.208
+            ],
+            "passage": [
+              5.101,
+              6.536
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "«Lasst uns ihre Fesseln zerreißen,",
+          "phonetic": "«Lasst uns ihre Fesseln zerreißen,",
+          "timing": {
+            "full": [
+              13.167,
+              15.236
+            ],
+            "passage": [
+              0.0,
+              2.175
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "und von uns werfen ihre Stricke!»",
+          "phonetic": "und von uns werfen ihre Stricke!»",
+          "timing": {
+            "full": [
+              15.444,
+              17.431
+            ],
+            "passage": [
+              2.383,
+              4.369
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Doch er, der im Himmel thront, lacht,",
+          "phonetic": "Doch er, der im Himmel thront, lacht,",
+          "timing": {
+            "full": [
+              18.389,
+              21.0
+            ],
+            "passage": [
+              0.0,
+              2.717
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "der Herr verspottet sie.",
+          "phonetic": "der Herr verspottet sie.",
+          "timing": {
+            "full": [
+              21.222,
+              22.722
+            ],
+            "passage": [
+              2.939,
+              4.439
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Dann aber spricht er zu ihnen im Zorn,",
+          "phonetic": "Dann aber spricht er zu ihnen im Zorn,",
+          "timing": {
+            "full": [
+              23.694,
+              25.903
+            ],
+            "passage": [
+              0.0,
+              2.272
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "in seinem Grimm wird er sie erschrecken:",
+          "phonetic": "in seinem Grimm wird er sie erschrecken:",
+          "timing": {
+            "full": [
+              26.042,
+              28.125
+            ],
+            "passage": [
+              2.425,
+              4.55
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "«Ich selber habe meinen König eingesetzt auf Zion, meinem heiligen Berg.»",
+          "phonetic": "«Ich selber habe meinen König eingesetzt auf Zion, meinem heiligen Berg.»",
+          "timing": {
+            "full": [
+              28.389,
+              32.958
+            ],
+            "passage": [
+              0.0,
+              4.633
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Den Beschluss des Herrn will ich kundtun.",
+          "phonetic": "Den Beschluss des Herrn will ich kundtun.",
+          "timing": {
+            "full": [
+              33.917,
+              36.222
+            ],
+            "passage": [
+              0.0,
+              2.411
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "Er sprach zu mir: «Mein Sohn bist du.",
+          "phonetic": "Er sprach zu mir: «Mein Sohn bist du.",
+          "timing": {
+            "full": [
+              37.181,
+              39.75
+            ],
+            "passage": [
+              3.375,
+              5.944
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "Heute habe ich dich gezeugt.",
+          "phonetic": "Heute habe ich dich gezeugt.",
+          "timing": {
+            "full": [
+              40.708,
+              42.556
+            ],
+            "passage": [
+              6.903,
+              8.75
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Fordre von mir,",
+          "phonetic": "Fordre von mir,",
+          "timing": {
+            "full": [
+              43.528,
+              44.625
+            ],
+            "passage": [
+              0.0,
+              1.203
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "und ich gebe dir die Völker zum Erbe,",
+          "phonetic": "und ich gebe dir die Völker zum Erbe,",
+          "timing": {
+            "full": [
+              44.847,
+              47.014
+            ],
+            "passage": [
+              1.425,
+              3.592
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "die Enden der Erde zum Eigentum.",
+          "phonetic": "die Enden der Erde zum Eigentum.",
+          "timing": {
+            "full": [
+              47.222,
+              49.431
+            ],
+            "passage": [
+              3.8,
+              6.008
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Du wirst sie zerschlagen mit eiserner Keule,",
+          "phonetic": "Du wirst sie zerschlagen mit eiserner Keule,",
+          "timing": {
+            "full": [
+              50.389,
+              52.681
+            ],
+            "passage": [
+              0.0,
+              2.397
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "wie Krüge aus Ton wirst du sie zertrümmern.»",
+          "phonetic": "wie Krüge aus Ton wirst du sie zertrümmern.»",
+          "timing": {
+            "full": [
+              52.944,
+              55.472
+            ],
+            "passage": [
+              2.661,
+              5.189
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "Nun denn, ihr Könige, kommt zur Einsicht,",
+          "phonetic": "Nun denn, ihr Könige, kommt zur Einsicht,",
+          "timing": {
+            "full": [
+              56.431,
+              59.278
+            ],
+            "passage": [
+              0.0,
+              2.953
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "lasst euch warnen, ihr Gebieter der Erde!",
+          "phonetic": "lasst euch warnen, ihr Gebieter der Erde!",
+          "timing": {
+            "full": [
+              59.486,
+              62.083
+            ],
+            "passage": [
+              3.161,
+              5.758
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "Dient dem Herrn in Furcht,",
+          "phonetic": "Dient dem Herrn in Furcht,",
+          "timing": {
+            "full": [
+              63.042,
+              64.597
+            ],
+            "passage": [
+              0.0,
+              1.633
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "und küsst ihm mit Beben die Füße,",
+          "phonetic": "und küsst ihm mit Beben die Füße,",
+          "timing": {
+            "full": [
+              64.806,
+              66.833
+            ],
+            "passage": [
+              1.842,
+              3.897
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "damit er nicht zürnt,",
+          "phonetic": "damit er nicht zürnt,",
+          "timing": {
+            "full": [
+              67.056,
+              68.236
+            ],
+            "passage": [
+              0.0,
+              1.328
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "und euer Weg nicht in den Abgrund führt.",
+          "phonetic": "und euer Weg nicht in den Abgrund führt.",
+          "timing": {
+            "full": [
+              68.486,
+              70.806
+            ],
+            "passage": [
+              1.55,
+              3.772
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "Denn wenig nur und sein Zorn ist entbrannt.",
+          "phonetic": "Denn wenig nur und sein Zorn ist entbrannt.",
+          "timing": {
+            "full": [
+              71.764,
+              74.194
+            ],
+            "passage": [
+              4.736,
+              7.167
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "Wohl allen, die ihm vertrauen!",
+          "phonetic": "Wohl allen, die ihm vertrauen!",
+          "timing": {
+            "full": [
+              75.153,
+              77.208
+            ],
+            "passage": [
+              8.125,
+              10.181
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

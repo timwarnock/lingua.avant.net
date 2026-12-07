@@ -1,0 +1,268 @@
+{
+  "id": "psalm-1",
+  "lang": "portuguese",
+  "title": "Salmo 1",
+  "title_tooltip": "Psalm 1",
+  "tts": {
+    "voice": "pt-BR-FranciscaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Feliz o homem que não segue o conselho dos malfeitores,",
+          "phonetic": "Feliz o homem que não segue o conselho dos malfeitores,",
+          "timing": {
+            "full": [
+              0.0,
+              3.339
+            ],
+            "passage": [
+              0.0,
+              3.339
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "que não se detém no caminho dos pecadores",
+          "phonetic": "que não se detém no caminho dos pecadores",
+          "timing": {
+            "full": [
+              3.524,
+              5.55
+            ],
+            "passage": [
+              3.524,
+              5.55
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "e não toma parte em reunião de maldizentes.",
+          "phonetic": "e não toma parte em reunião de maldizentes.",
+          "timing": {
+            "full": [
+              5.563,
+              8.353
+            ],
+            "passage": [
+              5.563,
+              8.353
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Pelo contrário, é na lei do Senhor que ele encontra satisfação;",
+          "phonetic": "Pelo contrário, é na lei do Senhor que ele encontra satisfação;",
+          "timing": {
+            "full": [
+              8.632,
+              12.211
+            ],
+            "passage": [
+              0.0,
+              3.682
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "é na sua lei que medita dia e noite.",
+          "phonetic": "é na sua lei que medita dia e noite.",
+          "timing": {
+            "full": [
+              12.461,
+              14.658
+            ],
+            "passage": [
+              3.932,
+              6.129
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "É como árvore plantada à beira das correntes de água:",
+          "phonetic": "É como árvore plantada à beira das correntes de água:",
+          "timing": {
+            "full": [
+              14.934,
+              17.921
+            ],
+            "passage": [
+              0.0,
+              3.089
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "dá o seu fruto em devido tempo",
+          "phonetic": "dá o seu fruto em devido tempo",
+          "timing": {
+            "full": [
+              18.211,
+              20.0
+            ],
+            "passage": [
+              3.379,
+              5.168
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "e a folhagem não murcha;",
+          "phonetic": "e a folhagem não murcha;",
+          "timing": {
+            "full": [
+              20.013,
+              21.382
+            ],
+            "passage": [
+              5.182,
+              6.55
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "e em tudo o que fizer será bem-sucedido.",
+          "phonetic": "e em tudo o que fizer será bem-sucedido.",
+          "timing": {
+            "full": [
+              21.618,
+              23.947
+            ],
+            "passage": [
+              6.787,
+              9.116
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Não é assim com os malfeitores.",
+          "phonetic": "Não é assim com os malfeitores.",
+          "timing": {
+            "full": [
+              24.224,
+              26.0
+            ],
+            "passage": [
+              0.0,
+              1.879
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "Pelo contrário, são como palha que o vento leva.",
+          "phonetic": "Pelo contrário, são como palha que o vento leva.",
+          "timing": {
+            "full": [
+              26.276,
+              29.039
+            ],
+            "passage": [
+              2.158,
+              4.921
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Por isso, os malfeitores não se levantarão no julgamento,",
+          "phonetic": "Por isso, os malfeitores não se levantarão no julgamento,",
+          "timing": {
+            "full": [
+              29.316,
+              32.487
+            ],
+            "passage": [
+              0.0,
+              3.274
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "nem os pecadores, na assembleia dos justos.",
+          "phonetic": "nem os pecadores, na assembleia dos justos.",
+          "timing": {
+            "full": [
+              32.513,
+              35.066
+            ],
+            "passage": [
+              3.3,
+              5.853
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Na verdade, o Senhor conhece o caminho dos justos,",
+          "phonetic": "Na verdade, o Senhor conhece o caminho dos justos,",
+          "timing": {
+            "full": [
+              35.342,
+              38.395
+            ],
+            "passage": [
+              0.0,
+              3.155
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "mas o caminho dos malfeitores conduz à perdição.",
+          "phonetic": "mas o caminho dos malfeitores conduz à perdição.",
+          "timing": {
+            "full": [
+              38.632,
+              41.342
+            ],
+            "passage": [
+              3.392,
+              6.103
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

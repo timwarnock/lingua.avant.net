@@ -1,0 +1,238 @@
+{
+  "id": "psalm-150",
+  "lang": "italian",
+  "title": "Salmo 150",
+  "title_tooltip": "Psalm 150",
+  "tts": {
+    "voice": "it-IT-ElsaNeural",
+    "rate": "-10%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Alleluia.",
+          "phonetic": "Alleluia.",
+          "timing": {
+            "full": [
+              0.0,
+              0.869
+            ],
+            "passage": [
+              0.0,
+              0.869
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Lodate Dio nel suo santuario,",
+          "phonetic": "Lodate Dio nel suo santuario,",
+          "timing": {
+            "full": [
+              1.167,
+              3.139
+            ],
+            "passage": [
+              1.167,
+              3.139
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "lodatelo nel suo maestoso firmamento.",
+          "phonetic": "lodatelo nel suo maestoso firmamento.",
+          "timing": {
+            "full": [
+              3.389,
+              5.931
+            ],
+            "passage": [
+              3.389,
+              5.931
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Lodatelo per le sue imprese,",
+          "phonetic": "Lodatelo per le sue imprese,",
+          "timing": {
+            "full": [
+              6.222,
+              8.069
+            ],
+            "passage": [
+              0.0,
+              1.953
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "lodatelo per la sua immensa grandezza.",
+          "phonetic": "lodatelo per la sua immensa grandezza.",
+          "timing": {
+            "full": [
+              8.319,
+              10.833
+            ],
+            "passage": [
+              2.203,
+              4.717
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Lodatelo con il suono del corno,",
+          "phonetic": "Lodatelo con il suono del corno,",
+          "timing": {
+            "full": [
+              11.125,
+              13.306
+            ],
+            "passage": [
+              0.0,
+              2.286
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "lodatelo con l'arpa e la cetra.",
+          "phonetic": "lodatelo con l'arpa e la cetra.",
+          "timing": {
+            "full": [
+              13.556,
+              15.681
+            ],
+            "passage": [
+              2.536,
+              4.661
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Lodatelo con tamburelli e danze,",
+          "phonetic": "Lodatelo con tamburelli e danze,",
+          "timing": {
+            "full": [
+              15.972,
+              18.306
+            ],
+            "passage": [
+              0.0,
+              2.439
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "lodatelo sulle corde e con i flauti.",
+          "phonetic": "lodatelo sulle corde e con i flauti.",
+          "timing": {
+            "full": [
+              18.556,
+              21.125
+            ],
+            "passage": [
+              2.689,
+              5.258
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Lodatelo con cimbali sonori,",
+          "phonetic": "Lodatelo con cimbali sonori,",
+          "timing": {
+            "full": [
+              21.417,
+              23.486
+            ],
+            "passage": [
+              0.0,
+              2.175
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "lodatelo con cimbali squillanti.",
+          "phonetic": "lodatelo con cimbali squillanti.",
+          "timing": {
+            "full": [
+              23.708,
+              26.056
+            ],
+            "passage": [
+              2.397,
+              4.744
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Ogni vivente dia lode al Signore.",
+          "phonetic": "Ogni vivente dia lode al Signore.",
+          "timing": {
+            "full": [
+              26.346,
+              28.415
+            ],
+            "passage": [
+              0.0,
+              2.174
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "Alleluia.",
+          "phonetic": "Alleluia.",
+          "timing": {
+            "full": [
+              28.708,
+              29.472
+            ],
+            "passage": [
+              2.472,
+              3.236
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

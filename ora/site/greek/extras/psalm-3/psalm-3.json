@@ -1,0 +1,388 @@
+{
+  "id": "psalm-3",
+  "lang": "greek",
+  "title": "Ψαλμός 3",
+  "title_tooltip": "Psalmos 3 = Psalm 3",
+  "tts": {
+    "voice": "el-GR-NestorasNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Ψαλμός τω Δαυίδ,",
+          "phonetic": "Psal-mós to Tha-víth,",
+          "timing": {
+            "full": [
+              0.0,
+              1.271
+            ],
+            "passage": [
+              0.0,
+              1.271
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "οπότε απεδίδρασκεν από προσώπου Αβεσσαλώμ του υιού αυτού.",
+          "phonetic": "o-pó-te a-pe-thí-thra-sken a-pó pro-só-pu A-ve-sa-lóm tu i-ú af-tú.",
+          "timing": {
+            "full": [
+              1.468,
+              4.324
+            ],
+            "passage": [
+              1.468,
+              4.324
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Κύριε, τί επληθύνθησαν οι θλίβοντές με?",
+          "phonetic": "Kí-ri-e, tí e-pli-thín-thi-san i thlí-von-dés me?",
+          "timing": {
+            "full": [
+              5.208,
+              7.918
+            ],
+            "passage": [
+              0.0,
+              2.797
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "πολλοί επανίστανται επί εμέ.",
+          "phonetic": "po-lí e-pa-ní-stan-de e-pí e-mé.",
+          "timing": {
+            "full": [
+              8.8,
+              10.418
+            ],
+            "passage": [
+              3.682,
+              5.313
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Πολλοί λέγουσι τη ψυχή μου,",
+          "phonetic": "Po-lí lé-gu-si ti psi-chí mu,",
+          "timing": {
+            "full": [
+              11.3,
+              12.721
+            ],
+            "passage": [
+              0.0,
+              1.521
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "ουκ έστι σωτηρία αυτώ εν τω Θεώ αυτού.",
+          "phonetic": "uk é-sti so-ti-rí-a af-tó en to The-ó af-tú.",
+          "timing": {
+            "full": [
+              12.866,
+              14.839
+            ],
+            "passage": [
+              1.666,
+              3.639
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "διάψαλμα.",
+          "phonetic": "thi-á-psal-ma.",
+          "timing": {
+            "full": [
+              15.721,
+              16.734
+            ],
+            "passage": [
+              4.524,
+              5.537
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Συ δε, Κύριε, αντιλήπτωρ μου ει,",
+          "phonetic": "Si the, Kí-ri-e, an-di-lí-ptor mu i,",
+          "timing": {
+            "full": [
+              17.616,
+              20.405
+            ],
+            "passage": [
+              0.0,
+              2.889
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "δόξα μου και υψών την κεφαλήν μου.",
+          "phonetic": "thó-xa mu ke i-psón tin ke-fa-lín mu.",
+          "timing": {
+            "full": [
+              20.576,
+              22.234
+            ],
+            "passage": [
+              3.061,
+              4.718
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Φωνή μου προς Κύριον εκέκραξα,",
+          "phonetic": "Fo-ní mu pros Kí-ri-on e-ké-kra-xa,",
+          "timing": {
+            "full": [
+              23.116,
+              24.958
+            ],
+            "passage": [
+              0.0,
+              1.942
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "και επήκουσέ μου εξ όρους αγίου αυτού.",
+          "phonetic": "ke e-pí-ku-sé mu ex ó-rus a-yí-u af-tú.",
+          "timing": {
+            "full": [
+              25.103,
+              26.918
+            ],
+            "passage": [
+              2.087,
+              3.929
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5c",
+          "text": "διάψαλμα.",
+          "phonetic": "thi-á-psal-ma.",
+          "timing": {
+            "full": [
+              27.8,
+              28.813
+            ],
+            "passage": [
+              4.813,
+              5.826
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Εγώ εκοιμήθην και ύπνωσα,",
+          "phonetic": "E-yó e-ki-mí-thin ke í-pno-sa,",
+          "timing": {
+            "full": [
+              29.695,
+              31.313
+            ],
+            "passage": [
+              0.0,
+              1.718
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "εξηγέρθην,",
+          "phonetic": "e-xi-yér-thin,",
+          "timing": {
+            "full": [
+              31.471,
+              32.366
+            ],
+            "passage": [
+              1.889,
+              2.797
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "ότι Κύριος αντιλήψεταί μου.",
+          "phonetic": "ó-ti Kí-ri-os an-di-lí-pse-té mu.",
+          "timing": {
+            "full": [
+              32.524,
+              34.037
+            ],
+            "passage": [
+              2.955,
+              4.468
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Ου φοβηθήσομαι από μυριάδων λαού,",
+          "phonetic": "U fo-vi-thí-so-me a-pó mi-ri-á-thon la-ú,",
+          "timing": {
+            "full": [
+              34.918,
+              36.839
+            ],
+            "passage": [
+              0.0,
+              2.034
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "των κύκλω συνεπιτιθεμένων μοι.",
+          "phonetic": "ton kí-klo si-ne-pi-ti-the-mé-non mi.",
+          "timing": {
+            "full": [
+              37.024,
+              38.629
+            ],
+            "passage": [
+              2.232,
+              3.824
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Ανάστα, Κύριε, σώσόν με, ο Θεός μου,",
+          "phonetic": "A-ná-sta, Kí-ri-e, só-són me, o The-ós mu,",
+          "timing": {
+            "full": [
+              39.511,
+              43.063
+            ],
+            "passage": [
+              0.0,
+              3.653
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "ότι συ επάταξας πάντας τους εχθραίνοντάς μοι ματαίως,",
+          "phonetic": "ó-ti si e-pá-ta-xas pán-das tus ech-thré-non-dás mi ma-té-os,",
+          "timing": {
+            "full": [
+              43.234,
+              45.8
+            ],
+            "passage": [
+              3.824,
+              6.403
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "οδόντας αμαρτωλών συνέτριψας.",
+          "phonetic": "o-thón-das a-mar-to-lón si-né-tri-psas.",
+          "timing": {
+            "full": [
+              45.984,
+              47.708
+            ],
+            "passage": [
+              6.587,
+              8.311
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Του Κυρίου η σωτηρία,",
+          "phonetic": "Tu Ki-rí-u i so-ti-rí-a,",
+          "timing": {
+            "full": [
+              48.589,
+              49.866
+            ],
+            "passage": [
+              0.0,
+              1.376
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "και επί τον λαόν σου η ευλογία σου.",
+          "phonetic": "ke e-pí ton la-ón su i ev-lo-yí-a su.",
+          "timing": {
+            "full": [
+              50.011,
+              51.655
+            ],
+            "passage": [
+              1.521,
+              3.166
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "id": "psalm-2",
+  "lang": "greek",
+  "title": "Ψαλμός 2",
+  "title_tooltip": "Psalmos 2 = Psalm 2",
+  "tts": {
+    "voice": "el-GR-NestorasNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Ίνα τί εφρύαξαν έθνη,",
+          "phonetic": "Í-na tí e-frí-a-xan éth-ni,",
+          "timing": {
+            "full": [
+              0.0,
+              1.784
+            ],
+            "passage": [
+              0.0,
+              1.784
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "και λαοί εμελέτησαν κενά?",
+          "phonetic": "ke la-í e-me-lé-ti-san ke-ná?",
+          "timing": {
+            "full": [
+              1.863,
+              3.311
+            ],
+            "passage": [
+              1.863,
+              3.311
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Παρέστησαν οι βασιλείς της γής,",
+          "phonetic": "Pa-ré-sti-san i va-si-lís tis yís,",
+          "timing": {
+            "full": [
+              4.195,
+              5.8
+            ],
+            "passage": [
+              0.0,
+              1.732
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "και οι άρχοντες συνήχθησαν επί το αυτό,",
+          "phonetic": "ke i ár-chon-des si-ních-thi-san e-pí to af-tó,",
+          "timing": {
+            "full": [
+              5.971,
+              7.774
+            ],
+            "passage": [
+              1.903,
+              3.705
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "κατά του Κυρίου,",
+          "phonetic": "ka-tá tu Ki-rí-u,",
+          "timing": {
+            "full": [
+              7.932,
+              8.813
+            ],
+            "passage": [
+              3.863,
+              4.705
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "και κατά του χριστού αυτού.",
+          "phonetic": "ke ka-tá tu chri-stú af-tú.",
+          "timing": {
+            "full": [
+              8.971,
+              10.208
+            ],
+            "passage": [
+              4.863,
+              6.113
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2e",
+          "text": "διάψαλμα.",
+          "phonetic": "thi-á-psal-ma.",
+          "timing": {
+            "full": [
+              11.089,
+              12.103
+            ],
+            "passage": [
+              6.997,
+              8.011
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Διαρρήξωμεν τους δεσμούς αυτών,",
+          "phonetic": "Thi-a-rí-xo-men tus the-smús af-tón,",
+          "timing": {
+            "full": [
+              12.984,
+              14.695
+            ],
+            "passage": [
+              0.0,
+              1.811
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "και απορρίψωμεν από ημών τον ζυγόν αυτών.",
+          "phonetic": "ke a-po-rí-pso-men a-pó i-món ton zi-gón af-tón.",
+          "timing": {
+            "full": [
+              14.853,
+              16.971
+            ],
+            "passage": [
+              1.968,
+              4.087
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Ο κατοικών εν ουρανοίς εκγελάσεται αυτούς,",
+          "phonetic": "O ka-ti-kón en u-ra-nís ek-ye-lá-se-te af-tús,",
+          "timing": {
+            "full": [
+              17.853,
+              20.063
+            ],
+            "passage": [
+              0.0,
+              2.311
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "και ο Κύριος εκμυκτηριεί αυτούς.",
+          "phonetic": "ke o Kí-ri-os ek-mi-kti-ri-í af-tús.",
+          "timing": {
+            "full": [
+              20.247,
+              22.011
+            ],
+            "passage": [
+              2.495,
+              4.245
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Τότε λαλήσει προς αυτούς εν οργή αυτού,",
+          "phonetic": "Tó-te la-lí-si pros af-tús en or-yí af-tú,",
+          "timing": {
+            "full": [
+              22.892,
+              24.826
+            ],
+            "passage": [
+              0.0,
+              2.034
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "και εν τω θυμώ αυτού ταράξει αυτούς.",
+          "phonetic": "ke en to thi-mó af-tú ta-rá-xi af-tús.",
+          "timing": {
+            "full": [
+              24.971,
+              26.695
+            ],
+            "passage": [
+              2.179,
+              3.903
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Εγώ δε κατεστάθην βασιλεύς υπό αυτού επί Σιών όρος το άγιον αυτού,",
+          "phonetic": "E-yó the ka-te-stá-thin va-si-léfs i-pó af-tú e-pí Si-ón ó-ros to á-yi-on af-tú,",
+          "timing": {
+            "full": [
+              27.576,
+              30.932
+            ],
+            "passage": [
+              0.0,
+              3.534
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "διαγγέλλων το πρόσταγμα Κυρίου.",
+          "phonetic": "thi-an-gé-lon to pró-stag-ma Ki-rí-u.",
+          "timing": {
+            "full": [
+              31.129,
+              32.839
+            ],
+            "passage": [
+              0.0,
+              2.047
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "Κύριος είπε προς με, υιός μου ει συ,",
+          "phonetic": "Kí-ri-os í-pe pros me, i-ós mu i si,",
+          "timing": {
+            "full": [
+              33.721,
+              35.958
+            ],
+            "passage": [
+              2.932,
+              5.168
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "εγώ σήμερον γεγέννηκά σε.",
+          "phonetic": "e-yó sí-me-ron ye-yén-ni-ká se.",
+          "timing": {
+            "full": [
+              36.168,
+              37.853
+            ],
+            "passage": [
+              5.366,
+              7.037
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Αίτησαι παρά εμού,",
+          "phonetic": "É-ti-se pa-rá e-mú,",
+          "timing": {
+            "full": [
+              38.734,
+              39.932
+            ],
+            "passage": [
+              0.0,
+              1.297
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "και δώσω σοι έθνη την κληρονομίαν σου,",
+          "phonetic": "ke thó-so si éth-ni tin kli-ro-no-mí-an su,",
+          "timing": {
+            "full": [
+              40.089,
+              41.932
+            ],
+            "passage": [
+              1.455,
+              3.297
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "και την κατάσχεσίν σου τα πέρατα της γής.",
+          "phonetic": "ke tin ka-tá-sche-sín su ta pé-ra-ta tis yís.",
+          "timing": {
+            "full": [
+              42.076,
+              43.997
+            ],
+            "passage": [
+              3.442,
+              5.363
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Ποιμανείς αυτούς εν ράβδω σιδηρά,",
+          "phonetic": "Pi-ma-nís af-tús en ráv-tho si-thi-rá,",
+          "timing": {
+            "full": [
+              44.879,
+              46.695
+            ],
+            "passage": [
+              0.0,
+              1.916
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "ως σκεύη κεραμέως συντρίψεις αυτούς.",
+          "phonetic": "os skév-i ke-ra-mé-os sin-drí-psis af-tús.",
+          "timing": {
+            "full": [
+              46.892,
+              48.932
+            ],
+            "passage": [
+              2.113,
+              4.153
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "Και νύν, βασιλείς, σύνετε,",
+          "phonetic": "Ke nín, va-si-lís, sí-ne-te,",
+          "timing": {
+            "full": [
+              49.813,
+              52.432
+            ],
+            "passage": [
+              0.0,
+              2.718
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "παιδευθήτε, πάντες οι κρίνοντες την γήν.",
+          "phonetic": "pe-thef-thí-te, pán-des i krí-non-des tin yín.",
+          "timing": {
+            "full": [
+              52.603,
+              54.971
+            ],
+            "passage": [
+              2.889,
+              5.245
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "Δουλεύσατε τω Κυρίω εν φόβω,",
+          "phonetic": "Thu-léf-sa-te to Ki-rí-o en fó-vo,",
+          "timing": {
+            "full": [
+              55.853,
+              57.563
+            ],
+            "passage": [
+              0.0,
+              1.811
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "και αγαλλιάσθε αυτώ εν τρόμω.",
+          "phonetic": "ke a-ga-li-á-sthe af-tó en tró-mo.",
+          "timing": {
+            "full": [
+              57.708,
+              59.155
+            ],
+            "passage": [
+              1.955,
+              3.389
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "Δράξασθε παιδείας, μήποτε οργισθή Κύριος,",
+          "phonetic": "Thrá-xa-sthe pe-thí-as, mí-po-te or-yi-sthí Kí-ri-os,",
+          "timing": {
+            "full": [
+              60.037,
+              62.879
+            ],
+            "passage": [
+              0.0,
+              2.942
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "και απολείσθε εξ οδού δικαίας.",
+          "phonetic": "ke a-po-lí-sthe ex o-thú thi-ké-as.",
+          "timing": {
+            "full": [
+              63.037,
+              64.497
+            ],
+            "passage": [
+              3.1,
+              4.561
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "Όταν εκκαυθή εν τάχει ο θυμός αυτού,",
+          "phonetic": "Ó-tan ek-kaf-thí en tá-chi o thi-mós af-tú,",
+          "timing": {
+            "full": [
+              65.379,
+              67.247
+            ],
+            "passage": [
+              5.445,
+              7.313
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "μακάριοι πάντες οι πεποιθότες επί αυτώ.",
+          "phonetic": "ma-ká-ri-i pán-des i pe-pi-thó-tes e-pí af-tó.",
+          "timing": {
+            "full": [
+              67.405,
+              69.55
+            ],
+            "passage": [
+              7.471,
+              9.616
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

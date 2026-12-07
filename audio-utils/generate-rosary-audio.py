@@ -202,7 +202,7 @@ async def main():
         else:
             tokens = []
             for w in txt.split():
-                w = w.strip(".,;:!?\"'()[]—–-，。、；：！？“”‘’")
+                w = w.strip(".,;:!?\"'()[]—–-，。、；：！？“”‘’«»‹›")
                 if w:
                     tokens.append(w)
             return len(tokens)
@@ -216,6 +216,9 @@ async def main():
         Ranges are the real spoken start/end only -- do not stretch into long TTS pauses
         after periods (those desync karaoke, especially Greek). First segment starts at 0.0
         so the highlight is ready when playback begins.
+
+        French keeps the older behavior: the next line's highlight starts when the
+        previous line finishes speaking, so the pause already belongs to the upcoming line.
         """
         if not word_events or not segs:
             return {}
@@ -229,13 +232,31 @@ async def main():
             if lang in ("chinese", "japanese"):
                 # CJK: one "word" per non-space run or per WordBoundary-sized chunk
                 return [w for w in re.findall(r'\S+', txt) if w]
-            # Strip punctuation for counting; WordBoundary text is usually bare words
+            # Strip punctuation for counting; WordBoundary text is usually bare words.
+            # French guillemets are their own tokens here and are not spoken events.
             out = []
             for w in txt.split():
-                w = w.strip(".,;:!?\"'()[]—–-，。、；：！？“”‘’··")
+                w = w.strip(".,;:!?\"'()[]—–-，。、；：！？“”‘’«»‹›··")
                 if w:
                     out.append(w)
             return out
+
+        def lead_french(timings):
+            if lang != "french" or not timings:
+                return timings
+            ordered = [sid for sid, _ in segs]
+            if not ordered or ordered[0] not in timings:
+                return timings
+            timings[ordered[0]][0] = 0.0
+            for i in range(len(ordered) - 1):
+                prev_id = ordered[i]
+                next_id = ordered[i + 1]
+                if prev_id not in timings or next_id not in timings:
+                    continue
+                prev_end = timings[prev_id][1]
+                if prev_end < timings[next_id][0]:
+                    timings[next_id][0] = prev_end
+            return timings
 
         # --- Primary: consume WordBoundary events in order by segment word count ---
         total_words = sum(len(words_in(txt)) for _, txt in segs)
@@ -254,7 +275,7 @@ async def main():
             if timings:
                 first = next(iter(timings))
                 timings[first][0] = 0.0
-            return timings
+            return lead_french(timings)
 
         # --- Fallback: unit-proportional mapping onto boundary events ---
         total_units = sum(count_units(txt, lang) for _, txt in segs)
@@ -309,7 +330,7 @@ async def main():
         ordered = [sid for sid, _ in segs]
         if ordered:
             timings[ordered[0]][0] = 0.0
-        return timings
+        return lead_french(timings)
 
     # 1. Generate every segment (plain, no intra-segment timing needed)
     if not timings_only:

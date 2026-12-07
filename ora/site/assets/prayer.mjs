@@ -20,8 +20,12 @@ const PRAYERS = [
   { separator: true },
   { id: 'jesus-prayer', label: 'Jesus Prayer', subdir: 'extras' },
   { id: 'nicene', label: 'Nicene Creed', subdir: 'extras' },
+  { id: 'psalm-1', label: 'Psalm 1', subdir: 'extras' },
+  { id: 'psalm-2', label: 'Psalm 2', subdir: 'extras' },
+  { id: 'psalm-3', label: 'Psalm 3', subdir: 'extras' },
   { id: 'psalm-23', label: 'Psalm 23', subdir: 'extras' },
-  { id: 'psalm-51', label: 'Psalm 51', subdir: 'extras' }
+  { id: 'psalm-51', label: 'Psalm 51', subdir: 'extras' },
+  { id: 'psalm-150', label: 'Psalm 150', subdir: 'extras' }
 ];
 
 const LANGS = [

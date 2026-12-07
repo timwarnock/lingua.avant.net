@@ -1,0 +1,238 @@
+{
+  "id": "psalm-150",
+  "lang": "german",
+  "title": "Psalm 150",
+  "title_tooltip": "Psalm 150",
+  "tts": {
+    "voice": "de-DE-KillianNeural",
+    "rate": "-10%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Halleluja!",
+          "phonetic": "Halleluja!",
+          "timing": {
+            "full": [
+              0.0,
+              1.036
+            ],
+            "passage": [
+              0.0,
+              1.036
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Lobt Gott in seinem Heiligtum,",
+          "phonetic": "Lobt Gott in seinem Heiligtum,",
+          "timing": {
+            "full": [
+              2.0,
+              3.917
+            ],
+            "passage": [
+              2.0,
+              3.917
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "lobt ihn in seiner mächtigen Feste!",
+          "phonetic": "lobt ihn in seiner mächtigen Feste!",
+          "timing": {
+            "full": [
+              4.139,
+              6.319
+            ],
+            "passage": [
+              4.139,
+              6.319
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Lobt ihn für seine großen Taten,",
+          "phonetic": "Lobt ihn für seine großen Taten,",
+          "timing": {
+            "full": [
+              7.278,
+              9.306
+            ],
+            "passage": [
+              0.0,
+              2.133
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "lobt ihn in seiner gewaltigen Größe!",
+          "phonetic": "lobt ihn in seiner gewaltigen Größe!",
+          "timing": {
+            "full": [
+              9.444,
+              11.736
+            ],
+            "passage": [
+              2.272,
+              4.564
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Lobt ihn mit dem Schall der Hörner,",
+          "phonetic": "Lobt ihn mit dem Schall der Hörner,",
+          "timing": {
+            "full": [
+              12.694,
+              14.597
+            ],
+            "passage": [
+              0.0,
+              2.008
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "lobt ihn mit Harfe und Zither!",
+          "phonetic": "lobt ihn mit Harfe und Zither!",
+          "timing": {
+            "full": [
+              14.806,
+              16.75
+            ],
+            "passage": [
+              2.217,
+              4.161
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Lobt ihn mit Pauken und Tanz,",
+          "phonetic": "Lobt ihn mit Pauken und Tanz,",
+          "timing": {
+            "full": [
+              17.708,
+              19.5
+            ],
+            "passage": [
+              0.0,
+              1.897
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "lobt ihn mit Flöten und Saitenspiel!",
+          "phonetic": "lobt ihn mit Flöten und Saitenspiel!",
+          "timing": {
+            "full": [
+              19.708,
+              21.972
+            ],
+            "passage": [
+              2.106,
+              4.369
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Lobt ihn mit hellen Zimbeln,",
+          "phonetic": "Lobt ihn mit hellen Zimbeln,",
+          "timing": {
+            "full": [
+              22.944,
+              24.639
+            ],
+            "passage": [
+              0.0,
+              1.8
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "lobt ihn mit klingenden Zimbeln!",
+          "phonetic": "lobt ihn mit klingenden Zimbeln!",
+          "timing": {
+            "full": [
+              24.819,
+              26.806
+            ],
+            "passage": [
+              1.981,
+              3.967
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Alles, was atmet, lobe den Herrn!",
+          "phonetic": "Alles, was atmet, lobe den Herrn!",
+          "timing": {
+            "full": [
+              27.764,
+              30.375
+            ],
+            "passage": [
+              0.0,
+              2.717
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "Halleluja!",
+          "phonetic": "Halleluja!",
+          "timing": {
+            "full": [
+              31.333,
+              32.264
+            ],
+            "passage": [
+              3.681,
+              4.611
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

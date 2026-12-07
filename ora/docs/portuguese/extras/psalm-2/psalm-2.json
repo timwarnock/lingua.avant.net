@@ -1,0 +1,508 @@
+{
+  "id": "psalm-2",
+  "lang": "portuguese",
+  "title": "Salmo 2",
+  "title_tooltip": "Psalm 2",
+  "tts": {
+    "voice": "pt-BR-FranciscaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Porque se amotinam os povos",
+          "phonetic": "Porque se amotinam os povos",
+          "timing": {
+            "full": [
+              0.0,
+              1.629
+            ],
+            "passage": [
+              0.0,
+              1.629
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "e as nações congeminam vãos projetos?",
+          "phonetic": "e as nações congeminam vãos projetos?",
+          "timing": {
+            "full": [
+              1.642,
+              4.037
+            ],
+            "passage": [
+              1.642,
+              4.037
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Revoltam-se os reis da terra",
+          "phonetic": "Revoltam-se os reis da terra",
+          "timing": {
+            "full": [
+              4.316,
+              6.066
+            ],
+            "passage": [
+              0.0,
+              1.918
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "e os príncipes fazem aliança",
+          "phonetic": "e os príncipes fazem aliança",
+          "timing": {
+            "full": [
+              6.079,
+              7.75
+            ],
+            "passage": [
+              1.932,
+              3.668
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "contra o Senhor",
+          "phonetic": "contra o Senhor",
+          "timing": {
+            "full": [
+              7.763,
+              8.605
+            ],
+            "passage": [
+              3.682,
+              4.55
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "e contra o seu ungido:",
+          "phonetic": "e contra o seu ungido:",
+          "timing": {
+            "full": [
+              8.632,
+              9.855
+            ],
+            "passage": [
+              4.576,
+              5.826
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "«Quebremos as suas algemas",
+          "phonetic": "«Quebremos as suas algemas",
+          "timing": {
+            "full": [
+              10.066,
+              11.54
+            ],
+            "passage": [
+              0.0,
+              1.55
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "e afastemos de nós o seu jugo!».",
+          "phonetic": "e afastemos de nós o seu jugo!».",
+          "timing": {
+            "full": [
+              11.553,
+              13.513
+            ],
+            "passage": [
+              1.563,
+              3.458
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Aquele que habita nos céus sorri,",
+          "phonetic": "Aquele que habita nos céus sorri,",
+          "timing": {
+            "full": [
+              13.789,
+              15.447
+            ],
+            "passage": [
+              0.0,
+              1.761
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "o Senhor escarnece deles.",
+          "phonetic": "o Senhor escarnece deles.",
+          "timing": {
+            "full": [
+              15.539,
+              17.132
+            ],
+            "passage": [
+              1.853,
+              3.445
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Então, ameaça-os com a sua ira",
+          "phonetic": "Então, ameaça-os com a sua ira",
+          "timing": {
+            "full": [
+              17.408,
+              19.368
+            ],
+            "passage": [
+              0.0,
+              2.076
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "e atemoriza-os com a sua cólera:",
+          "phonetic": "e atemoriza-os com a sua cólera:",
+          "timing": {
+            "full": [
+              19.382,
+              21.197
+            ],
+            "passage": [
+              2.089,
+              3.971
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "«Fui Eu que consagrei o meu rei, sobre a minha montanha santa de Sião».",
+          "phonetic": "«Fui Eu que consagrei o meu rei, sobre a minha montanha santa de Sião».",
+          "timing": {
+            "full": [
+              21.5,
+              25.132
+            ],
+            "passage": [
+              0.0,
+              3.853
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "Vou proclamar o decreto do Senhor,",
+          "phonetic": "Vou proclamar o decreto do Senhor,",
+          "timing": {
+            "full": [
+              25.408,
+              27.355
+            ],
+            "passage": [
+              0.0,
+              2.05
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "pois Ele me declarou: «Tu és meu filho,",
+          "phonetic": "pois Ele me declarou: «Tu és meu filho,",
+          "timing": {
+            "full": [
+              27.461,
+              29.737
+            ],
+            "passage": [
+              2.155,
+              4.432
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "Eu hoje te fiz nascer.",
+          "phonetic": "Eu hoje te fiz nascer.",
+          "timing": {
+            "full": [
+              29.829,
+              31.145
+            ],
+            "passage": [
+              4.524,
+              5.839
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Pede-me",
+          "phonetic": "Pede-me",
+          "timing": {
+            "full": [
+              31.421,
+              31.842
+            ],
+            "passage": [
+              0.0,
+              0.524
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "e eu to concederei; os povos serão a tua herança,",
+          "phonetic": "e eu to concederei; os povos serão a tua herança,",
+          "timing": {
+            "full": [
+              31.855,
+              34.789
+            ],
+            "passage": [
+              0.537,
+              3.471
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "e os confins da terra o teu domínio.",
+          "phonetic": "e os confins da terra o teu domínio.",
+          "timing": {
+            "full": [
+              35.026,
+              37.0
+            ],
+            "passage": [
+              3.708,
+              5.682
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Hás de guardá-los com um cajado de ferro",
+          "phonetic": "Hás de guardá-los com um cajado de ferro",
+          "timing": {
+            "full": [
+              37.276,
+              39.579
+            ],
+            "passage": [
+              0.0,
+              2.405
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "e destruí-los como um vaso de oleiro».",
+          "phonetic": "e destruí-los como um vaso de oleiro».",
+          "timing": {
+            "full": [
+              39.592,
+              41.697
+            ],
+            "passage": [
+              2.418,
+              4.524
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "E agora, ó reis, tomai bem sentido,",
+          "phonetic": "E agora, ó reis, tomai bem sentido,",
+          "timing": {
+            "full": [
+              41.974,
+              44.605
+            ],
+            "passage": [
+              0.0,
+              2.734
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "aprendei, vós que governais a terra.",
+          "phonetic": "aprendei, vós que governais a terra.",
+          "timing": {
+            "full": [
+              44.697,
+              47.0
+            ],
+            "passage": [
+              2.826,
+              5.129
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "Servi o Senhor com temor",
+          "phonetic": "Servi o Senhor com temor",
+          "timing": {
+            "full": [
+              47.276,
+              48.882
+            ],
+            "passage": [
+              0.0,
+              1.708
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "e com tremor rendei-lhe homenagem.",
+          "phonetic": "e com tremor rendei-lhe homenagem.",
+          "timing": {
+            "full": [
+              48.895,
+              50.829
+            ],
+            "passage": [
+              1.721,
+              3.655
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "Que Ele não se irrite",
+          "phonetic": "Que Ele não se irrite",
+          "timing": {
+            "full": [
+              51.105,
+              52.118
+            ],
+            "passage": [
+              0.0,
+              1.116
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "e pereçais no caminho.",
+          "phonetic": "e pereçais no caminho.",
+          "timing": {
+            "full": [
+              52.132,
+              53.342
+            ],
+            "passage": [
+              1.129,
+              2.339
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "Pois num momento se inflama a sua ira.",
+          "phonetic": "Pois num momento se inflama a sua ira.",
+          "timing": {
+            "full": [
+              53.618,
+              55.724
+            ],
+            "passage": [
+              2.618,
+              4.724
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "Felizes todos os que nele confiam!",
+          "phonetic": "Felizes todos os que nele confiam!",
+          "timing": {
+            "full": [
+              56.0,
+              58.211
+            ],
+            "passage": [
+              5.0,
+              7.211
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

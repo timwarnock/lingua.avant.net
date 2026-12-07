@@ -1,0 +1,238 @@
+{
+  "id": "psalm-150",
+  "lang": "latin",
+  "title": "Psalmus 150",
+  "title_tooltip": "Psalm 150",
+  "tts": {
+    "voice": "it-IT-DiegoNeural",
+    "rate": "-15%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Alleluja.",
+          "phonetic": "Alleluia.",
+          "timing": {
+            "full": [
+              0.0,
+              1.153
+            ],
+            "passage": [
+              0.0,
+              1.153
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Laudate Dominum in sanctis ejus;",
+          "phonetic": "Laudate Dominum in sanctis eius;",
+          "timing": {
+            "full": [
+              2.191,
+              4.691
+            ],
+            "passage": [
+              2.191,
+              4.691
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "laudate eum in firmamento virtutis ejus.",
+          "phonetic": "laudate eum in firmamento virtutis eius.",
+          "timing": {
+            "full": [
+              4.985,
+              8.118
+            ],
+            "passage": [
+              4.985,
+              8.118
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Laudate eum in virtutibus ejus;",
+          "phonetic": "Laudate eum in virtutibus eius;",
+          "timing": {
+            "full": [
+              9.147,
+              11.632
+            ],
+            "passage": [
+              0.0,
+              2.594
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "laudate eum secundum multitudinem magnitudinis ejus.",
+          "phonetic": "laudate eum secundum multitudinem magnitudinis eius.",
+          "timing": {
+            "full": [
+              11.926,
+              15.985
+            ],
+            "passage": [
+              2.888,
+              6.947
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Laudate eum in sono tubae;",
+          "phonetic": "Laudate eum in sono tubae;",
+          "timing": {
+            "full": [
+              17.029,
+              19.015
+            ],
+            "passage": [
+              0.0,
+              2.094
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "laudate eum in psalterio et cithara.",
+          "phonetic": "laudate eum in psalterio et cithara.",
+          "timing": {
+            "full": [
+              19.294,
+              21.868
+            ],
+            "passage": [
+              2.374,
+              4.947
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Laudate eum in tympano et choro;",
+          "phonetic": "Laudate eum in tympano et choro;",
+          "timing": {
+            "full": [
+              22.912,
+              25.118
+            ],
+            "passage": [
+              0.0,
+              2.315
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "laudate eum in chordis et organo.",
+          "phonetic": "laudate eum in chordis et organo.",
+          "timing": {
+            "full": [
+              25.382,
+              27.912
+            ],
+            "passage": [
+              2.579,
+              5.109
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Laudate eum in cymbalis benesonantibus;",
+          "phonetic": "Laudate eum in cymbalis benesonantibus;",
+          "timing": {
+            "full": [
+              28.956,
+              31.912
+            ],
+            "passage": [
+              0.0,
+              3.065
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "laudate eum in cymbalis jubilationis.",
+          "phonetic": "laudate eum in cymbalis iubilationis.",
+          "timing": {
+            "full": [
+              32.206,
+              35.191
+            ],
+            "passage": [
+              3.359,
+              6.344
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Omnis spiritus laudet Dominum!",
+          "phonetic": "Omnis spiritus laudet Dominum!",
+          "timing": {
+            "full": [
+              36.221,
+              38.662
+            ],
+            "passage": [
+              0.0,
+              2.55
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "Alleluja.",
+          "phonetic": "Alleluia.",
+          "timing": {
+            "full": [
+              39.706,
+              40.75
+            ],
+            "passage": [
+              3.603,
+              4.647
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

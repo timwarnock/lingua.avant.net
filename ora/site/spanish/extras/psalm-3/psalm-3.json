@@ -1,0 +1,403 @@
+{
+  "id": "psalm-3",
+  "lang": "spanish",
+  "title": "Salmo 3",
+  "title_tooltip": "Psalm 3",
+  "tts": {
+    "voice": "es-ES-AlvaroNeural",
+    "rate": "-6%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Salmo de David",
+          "phonetic": "Salmo de David",
+          "timing": {
+            "full": [
+              0.0,
+              1.044
+            ],
+            "passage": [
+              0.0,
+              1.044
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "cuando huía de su hijo Absalón.",
+          "phonetic": "cuando huía de su hijo Absalón.",
+          "timing": {
+            "full": [
+              1.057,
+              2.932
+            ],
+            "passage": [
+              1.057,
+              2.932
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "Señor, cuántos son mis enemigos,",
+          "phonetic": "Señor, cuántos son mis enemigos,",
+          "timing": {
+            "full": [
+              3.855,
+              6.022
+            ],
+            "passage": [
+              0.0,
+              2.294
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "cuántos se levantan contra mí;",
+          "phonetic": "cuántos se levantan contra mí;",
+          "timing": {
+            "full": [
+              6.235,
+              7.764
+            ],
+            "passage": [
+              2.507,
+              4.116
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "cuántos dicen de mí:",
+          "phonetic": "cuántos dicen de mí:",
+          "timing": {
+            "full": [
+              8.03,
+              9.014
+            ],
+            "passage": [
+              0.0,
+              1.152
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "«Ya no lo protege Dios».",
+          "phonetic": "«Ya no lo protege Dios».",
+          "timing": {
+            "full": [
+              9.347,
+              10.65
+            ],
+            "passage": [
+              1.538,
+              2.894
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "(Pausa)",
+          "phonetic": "(Pausa)",
+          "timing": {
+            "full": [
+              11.566,
+              12.124
+            ],
+            "passage": [
+              3.815,
+              4.466
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Pero tú, Señor, eres mi escudo y mi gloria,",
+          "phonetic": "Pero tú, Señor, eres mi escudo y mi gloria,",
+          "timing": {
+            "full": [
+              12.377,
+              15.236
+            ],
+            "passage": [
+              0.0,
+              3.052
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "tú mantienes alta mi cabeza.",
+          "phonetic": "tú mantienes alta mi cabeza.",
+          "timing": {
+            "full": [
+              15.529,
+              17.218
+            ],
+            "passage": [
+              3.331,
+              5.033
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Si grito invocando al Señor,",
+          "phonetic": "Si grito invocando al Señor,",
+          "timing": {
+            "full": [
+              18.137,
+              19.759
+            ],
+            "passage": [
+              0.0,
+              1.724
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "él me escucha desde su monte santo.",
+          "phonetic": "él me escucha desde su monte santo.",
+          "timing": {
+            "full": [
+              20.052,
+              22.046
+            ],
+            "passage": [
+              2.017,
+              4.011
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5c",
+          "text": "(Pausa)",
+          "phonetic": "(Pausa)",
+          "timing": {
+            "full": [
+              22.962,
+              23.507
+            ],
+            "passage": [
+              4.932,
+              5.583
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Puedo acostarme y dormir",
+          "phonetic": "Puedo acostarme y dormir",
+          "timing": {
+            "full": [
+              23.8,
+              25.05
+            ],
+            "passage": [
+              0.0,
+              1.456
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "y despertar:",
+          "phonetic": "y despertar:",
+          "timing": {
+            "full": [
+              25.063,
+              25.728
+            ],
+            "passage": [
+              1.47,
+              2.135
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6c",
+          "text": "el Señor me sostiene.",
+          "phonetic": "el Señor me sostiene.",
+          "timing": {
+            "full": [
+              25.981,
+              27.244
+            ],
+            "passage": [
+              2.387,
+              3.637
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "No temeré al pueblo innumerable",
+          "phonetic": "No temeré al pueblo innumerable",
+          "timing": {
+            "full": [
+              28.163,
+              29.812
+            ],
+            "passage": [
+              0.0,
+              1.751
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "que acampa a mi alrededor.",
+          "phonetic": "que acampa a mi alrededor.",
+          "timing": {
+            "full": [
+              29.826,
+              31.222
+            ],
+            "passage": [
+              1.764,
+              3.16
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Levántate, Señor; sálvame, Dios mío:",
+          "phonetic": "Levántate, Señor; sálvame, Dios mío:",
+          "timing": {
+            "full": [
+              32.138,
+              35.103
+            ],
+            "passage": [
+              0.0,
+              3.065
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "tú golpeaste a mis enemigos en la mejilla,",
+          "phonetic": "tú golpeaste a mis enemigos en la mejilla,",
+          "timing": {
+            "full": [
+              35.369,
+              37.55
+            ],
+            "passage": [
+              3.331,
+              5.512
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "rompiste los dientes de los malvados.",
+          "phonetic": "rompiste los dientes de los malvados.",
+          "timing": {
+            "full": [
+              37.829,
+              40.05
+            ],
+            "passage": [
+              5.795,
+              8.015
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "De ti, Señor, viene la salvación",
+          "phonetic": "De ti, Señor, viene la salvación",
+          "timing": {
+            "full": [
+              40.969,
+              43.469
+            ],
+            "passage": [
+              0.0,
+              2.602
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "y la bendición sobre tu pueblo.",
+          "phonetic": "y la bendición sobre tu pueblo.",
+          "timing": {
+            "full": [
+              43.482,
+              45.012
+            ],
+            "passage": [
+              2.615,
+              4.144
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9c",
+          "text": "(Pausa)",
+          "phonetic": "(Pausa)",
+          "timing": {
+            "full": [
+              45.929,
+              46.581
+            ],
+            "passage": [
+              5.065,
+              5.716
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "id": "psalm-2",
+  "lang": "chinese",
+  "title": "聖詠第二篇",
+  "title_tooltip": "Shèng Yǒng Dì Èr Piān = Psalm 2",
+  "tts": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-5%",
+    "input": "text"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "萬邦為什麼囂張，",
+          "phonetic": "Wàn bāng wèi shén me xiāo zhāng,",
+          "timing": {
+            "full": [
+              0.0,
+              1.603
+            ],
+            "passage": [
+              0.0,
+              1.603
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "眾民為什麼妄想？",
+          "phonetic": "zhòng mín wèi shén me wàng xiǎng?",
+          "timing": {
+            "full": [
+              1.879,
+              3.432
+            ],
+            "passage": [
+              1.879,
+              3.432
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "世上列王群集一堂，",
+          "phonetic": "Shì shàng liè wáng qún jí yī táng,",
+          "timing": {
+            "full": [
+              4.039,
+              5.737
+            ],
+            "passage": [
+              0.0,
+              1.813
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "諸侯畢至聚首相商，",
+          "phonetic": "zhū hóu bì zhì jù shǒu xiāng shāng,",
+          "timing": {
+            "full": [
+              6.0,
+              7.776
+            ],
+            "passage": [
+              2.089,
+              3.879
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "反抗上主，",
+          "phonetic": "fǎn kàng Shàng zhǔ,",
+          "timing": {
+            "full": [
+              8.066,
+              9.026
+            ],
+            "passage": [
+              4.155,
+              5.103
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "反抗他的受傅者：",
+          "phonetic": "fǎn kàng tā de shòu fù zhě:",
+          "timing": {
+            "full": [
+              9.329,
+              10.658
+            ],
+            "passage": [
+              5.405,
+              6.76
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "「來！我們掙斷他們的綑綁，",
+          "phonetic": "「Lái! Wǒ men zhēng duàn tā men de kǔn bǎng,",
+          "timing": {
+            "full": [
+              10.921,
+              13.329
+            ],
+            "passage": [
+              0.0,
+              2.671
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "我們擺脫他們的繩韁！」",
+          "phonetic": "wǒ men bǎi tuō tā men de shéng jiāng!」",
+          "timing": {
+            "full": [
+              13.592,
+              15.171
+            ],
+            "passage": [
+              2.934,
+              4.539
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "坐於天上者在冷笑，",
+          "phonetic": "Zuò yú tiān shàng zhě zài lěng xiào,",
+          "timing": {
+            "full": [
+              15.408,
+              17.21
+            ],
+            "passage": [
+              0.0,
+              2.05
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "我主對他們在熱嘲。",
+          "phonetic": "wǒ zhǔ duì tā men zài rè cháo.",
+          "timing": {
+            "full": [
+              17.5,
+              19.105
+            ],
+            "passage": [
+              2.326,
+              3.892
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "在震怒中對他們發言，",
+          "phonetic": "Zài zhèn nù zhōng duì tā men fā yán,",
+          "timing": {
+            "full": [
+              19.697,
+              21.737
+            ],
+            "passage": [
+              0.0,
+              2.155
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "在氣焰中對他們喝道：",
+          "phonetic": "zài qì yàn zhōng duì tā men hè dào:",
+          "timing": {
+            "full": [
+              22.079,
+              24.053
+            ],
+            "passage": [
+              2.484,
+              4.471
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "「我已祝聖我的君王，在熙雍我的聖山上。」",
+          "phonetic": "「Wǒ yǐ zhù shèng wǒ de jūn wáng, zài Xī yōng wǒ de shèng shān shàng.」",
+          "timing": {
+            "full": [
+              24.408,
+              27.724
+            ],
+            "passage": [
+              0.0,
+              3.418
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "我要傳報上主的聖旨：",
+          "phonetic": "Wǒ yào chuán bào Shàng zhǔ de shèng zhǐ:",
+          "timing": {
+            "full": [
+              28.316,
+              29.96
+            ],
+            "passage": [
+              0.0,
+              1.734
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "上主對我說：「你是我的兒子，",
+          "phonetic": "Shàng zhǔ duì wǒ shuō: 「Nǐ shì wǒ de ér zi,",
+          "timing": {
+            "full": [
+              30.289,
+              32.671
+            ],
+            "passage": [
+              2.076,
+              4.471
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "我今日生了你。」",
+          "phonetic": "wǒ jīn rì shēng le nǐ.」",
+          "timing": {
+            "full": [
+              32.921,
+              34.105
+            ],
+            "passage": [
+              4.682,
+              5.826
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "你向我請求，",
+          "phonetic": "Nǐ xiàng wǒ qǐng qiú,",
+          "timing": {
+            "full": [
+              34.289,
+              35.342
+            ],
+            "passage": [
+              0.0,
+              1.142
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "我必將萬民賜你作產業，",
+          "phonetic": "wǒ bì jiāng wàn mín cì nǐ zuò chǎn yè,",
+          "timing": {
+            "full": [
+              35.566,
+              37.671
+            ],
+            "passage": [
+              1.392,
+              3.392
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "我必將八極賜你作領地。",
+          "phonetic": "wǒ bì jiāng bā jí cì nǐ zuò lǐng dì.",
+          "timing": {
+            "full": [
+              38.0,
+              39.987
+            ],
+            "passage": [
+              3.721,
+              5.603
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "你必以鐵杖將他們粉碎，",
+          "phonetic": "Nǐ bì yǐ tiě zhàng jiāng tā men fěn suì,",
+          "timing": {
+            "full": [
+              40.579,
+              42.632
+            ],
+            "passage": [
+              0.0,
+              2.155
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "就如同打破陶匠的瓦器。",
+          "phonetic": "jiù rú tóng dǎ pò táo jiàng de wǎ qì.",
+          "timing": {
+            "full": [
+              42.895,
+              44.974
+            ],
+            "passage": [
+              2.418,
+              4.497
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "眾王！你們現在應當自覺，",
+          "phonetic": "Zhòng wáng! Nǐ men xiàn zài yīng dāng zì jué,",
+          "timing": {
+            "full": [
+              45.579,
+              48.355
+            ],
+            "passage": [
+              0.0,
+              2.882
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "大地掌權者！你們應受教：",
+          "phonetic": "dà dì zhǎng quán zhě! Nǐ men yīng shòu jiào:",
+          "timing": {
+            "full": [
+              48.579,
+              51.276
+            ],
+            "passage": [
+              3.105,
+              5.842
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "應以敬畏之情事奉上主，",
+          "phonetic": "yīng yǐ jìng wèi zhī qíng shì fèng Shàng zhǔ,",
+          "timing": {
+            "full": [
+              51.618,
+              53.776
+            ],
+            "passage": [
+              0.0,
+              2.313
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "戰戰兢兢向他跪拜叩首；",
+          "phonetic": "zhàn zhàn jīng jīng xiàng tā guì bài kòu shǒu;",
+          "timing": {
+            "full": [
+              54.079,
+              56.342
+            ],
+            "passage": [
+              2.616,
+              5.063
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "以免他發怒將你們滅於中途，",
+          "phonetic": "Yǐ miǎn tā fā nù jiāng nǐ men miè yú zhōng tú,",
+          "timing": {
+            "full": [
+              56.553,
+              59.158
+            ],
+            "passage": [
+              0.0,
+              2.708
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "因為他的怒火發作非常快速。",
+          "phonetic": "yīn wèi tā de nù huǒ fā zuò fēi cháng kuài sù.",
+          "timing": {
+            "full": [
+              59.513,
+              61.921
+            ],
+            "passage": [
+              3.063,
+              5.471
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "凡一切投奔他的人真是有福。",
+          "phonetic": "Fán yī qiè tóu bèn tā de rén zhēn shì yǒu fú.",
+          "timing": {
+            "full": [
+              62.526,
+              65.145
+            ],
+            "passage": [
+              6.079,
+              8.697
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

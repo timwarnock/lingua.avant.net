@@ -1,0 +1,511 @@
+{
+  "id": "psalm-2",
+  "lang": "english",
+  "title": "Psalm 2",
+  "title_tooltip": "Psalmus 2",
+  "tts": {
+    "voice": "en-GB-SoniaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Why do the heathen rage,",
+          "phonetic": "Why do the heathen rage,",
+          "timing": {
+            "full": [
+              0.0,
+              1.668
+            ],
+            "passage": [
+              0.0,
+              1.642
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "and the people imagine a vain thing?",
+          "phonetic": "and the people imagine a vain thing?",
+          "timing": {
+            "full": [
+              1.945,
+              3.866
+            ],
+            "passage": [
+              1.918,
+              3.813
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "The kings of the earth set themselves,",
+          "phonetic": "The kings of the earth set themselves,",
+          "timing": {
+            "full": [
+              4.289,
+              6.21
+            ],
+            "passage": [
+              0.0,
+              2.168
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "and the rulers take counsel together,",
+          "phonetic": "and the rulers take counsel together,",
+          "timing": {
+            "full": [
+              6.447,
+              8.368
+            ],
+            "passage": [
+              2.445,
+              4.418
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2c",
+          "text": "against the LORD,",
+          "phonetic": "against the LORD,",
+          "tts": "against the Lord,",
+          "timing": {
+            "full": [
+              8.579,
+              9.434
+            ],
+            "passage": [
+              4.668,
+              5.55
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2d",
+          "text": "and against his anointed, saying,",
+          "phonetic": "and against his anointed, saying,",
+          "timing": {
+            "full": [
+              9.684,
+              11.697
+            ],
+            "passage": [
+              5.813,
+              7.945
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Let us break their bands asunder,",
+          "phonetic": "Let us break their bands asunder,",
+          "timing": {
+            "full": [
+              11.934,
+              13.724
+            ],
+            "passage": [
+              0.0,
+              2.063
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "and cast away their cords from us.",
+          "phonetic": "and cast away their cords from us.",
+          "timing": {
+            "full": [
+              13.947,
+              15.882
+            ],
+            "passage": [
+              2.313,
+              4.3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "He that sitteth in the heavens shall laugh:",
+          "phonetic": "He that sitteth in the heavens shall laugh:",
+          "timing": {
+            "full": [
+              16.303,
+              18.553
+            ],
+            "passage": [
+              0.0,
+              2.418
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "the Lord shall have them in derision.",
+          "phonetic": "the Lord shall have them in derision.",
+          "timing": {
+            "full": [
+              18.882,
+              20.763
+            ],
+            "passage": [
+              2.761,
+              4.629
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Then shall he speak unto them in his wrath,",
+          "phonetic": "Then shall he speak unto them in his wrath,",
+          "timing": {
+            "full": [
+              21.184,
+              23.474
+            ],
+            "passage": [
+              0.0,
+              2.458
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "and vex them in his sore displeasure.",
+          "phonetic": "and vex them in his sore displeasure.",
+          "timing": {
+            "full": [
+              23.763,
+              25.842
+            ],
+            "passage": [
+              2.747,
+              4.826
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Yet have I set my king upon my holy hill of Zion.",
+          "phonetic": "Yet have I set my king upon my holy hill of Zion.",
+          "timing": {
+            "full": [
+              26.263,
+              29.618
+            ],
+            "passage": [
+              0.0,
+              3.471
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 7,
+      "segments": [
+        {
+          "passage_segment_id": "7a",
+          "text": "I will declare the decree:",
+          "phonetic": "I will declare the decree:",
+          "timing": {
+            "full": [
+              30.039,
+              31.447
+            ],
+            "passage": [
+              0.0,
+              1.55
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7b",
+          "text": "the LORD hath said unto me, Thou art my Son;",
+          "phonetic": "the LORD hath said unto me, Thou art my Son;",
+          "tts": "the Lord hath said unto me, Thou art my Son;",
+          "timing": {
+            "full": [
+              31.763,
+              34.434
+            ],
+            "passage": [
+              1.866,
+              4.537
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "7c",
+          "text": "this day have I begotten thee.",
+          "phonetic": "this day have I begotten thee.",
+          "timing": {
+            "full": [
+              34.763,
+              36.395
+            ],
+            "passage": [
+              4.866,
+              6.484
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 8,
+      "segments": [
+        {
+          "passage_segment_id": "8a",
+          "text": "Ask of me,",
+          "phonetic": "Ask of me,",
+          "timing": {
+            "full": [
+              36.789,
+              37.579
+            ],
+            "passage": [
+              0.0,
+              0.905
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8b",
+          "text": "and I shall give thee the heathen for thine inheritance,",
+          "phonetic": "and I shall give thee the heathen for thine inheritance,",
+          "timing": {
+            "full": [
+              37.842,
+              40.539
+            ],
+            "passage": [
+              1.168,
+              3.866
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "8c",
+          "text": "and the uttermost parts of the earth for thy possession.",
+          "phonetic": "and the uttermost parts of the earth for thy possession.",
+          "timing": {
+            "full": [
+              40.842,
+              43.579
+            ],
+            "passage": [
+              4.168,
+              6.905
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 9,
+      "segments": [
+        {
+          "passage_segment_id": "9a",
+          "text": "Thou shalt break them with a rod of iron;",
+          "phonetic": "Thou shalt break them with a rod of iron;",
+          "timing": {
+            "full": [
+              44.0,
+              46.092
+            ],
+            "passage": [
+              0.0,
+              2.234
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "9b",
+          "text": "thou shalt dash them in pieces like a potter's vessel.",
+          "phonetic": "thou shalt dash them in pieces like a potter's vessel.",
+          "timing": {
+            "full": [
+              46.421,
+              49.329
+            ],
+            "passage": [
+              2.563,
+              5.471
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 10,
+      "segments": [
+        {
+          "passage_segment_id": "10a",
+          "text": "Be wise now therefore, O ye kings:",
+          "phonetic": "Be wise now therefore, O ye kings:",
+          "timing": {
+            "full": [
+              49.724,
+              52.224
+            ],
+            "passage": [
+              0.0,
+              2.603
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "10b",
+          "text": "be instructed, ye judges of the earth.",
+          "phonetic": "be instructed, ye judges of the earth.",
+          "timing": {
+            "full": [
+              52.553,
+              55.079
+            ],
+            "passage": [
+              2.932,
+              5.471
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 11,
+      "segments": [
+        {
+          "passage_segment_id": "11a",
+          "text": "Serve the LORD with fear,",
+          "phonetic": "Serve the LORD with fear,",
+          "tts": "Serve the Lord with fear,",
+          "timing": {
+            "full": [
+              55.487,
+              57.066
+            ],
+            "passage": [
+              0.0,
+              1.708
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "11b",
+          "text": "and rejoice with trembling.",
+          "phonetic": "and rejoice with trembling.",
+          "timing": {
+            "full": [
+              57.342,
+              58.908
+            ],
+            "passage": [
+              1.984,
+              3.524
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 12,
+      "segments": [
+        {
+          "passage_segment_id": "12a",
+          "text": "Kiss the Son, lest he be angry,",
+          "phonetic": "Kiss the Son, lest he be angry,",
+          "timing": {
+            "full": [
+              59.288,
+              61.603
+            ],
+            "passage": [
+              0.0,
+              2.403
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12b",
+          "text": "and ye perish from the way,",
+          "phonetic": "and ye perish from the way,",
+          "timing": {
+            "full": [
+              61.84,
+              63.274
+            ],
+            "passage": [
+              2.64,
+              4.061
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12c",
+          "text": "when his wrath is kindled but a little.",
+          "phonetic": "when his wrath is kindled but a little.",
+          "timing": {
+            "full": [
+              63.564,
+              65.656
+            ],
+            "passage": [
+              4.351,
+              6.443
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "12d",
+          "text": "Blessed are all they that put their trust in him.",
+          "phonetic": "Blessed are all they that put their trust in him.",
+          "timing": {
+            "full": [
+              66.079,
+              68.658
+            ],
+            "passage": [
+              6.868,
+              9.461
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

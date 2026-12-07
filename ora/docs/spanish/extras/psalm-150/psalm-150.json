@@ -1,0 +1,238 @@
+{
+  "id": "psalm-150",
+  "lang": "spanish",
+  "title": "Salmo 150",
+  "title_tooltip": "Psalm 150",
+  "tts": {
+    "voice": "es-ES-AlvaroNeural",
+    "rate": "-6%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Aleluya.",
+          "phonetic": "Aleluya.",
+          "timing": {
+            "full": [
+              0.0,
+              0.805
+            ],
+            "passage": [
+              0.0,
+              0.805
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "Alabad al Señor en su templo,",
+          "phonetic": "Alabad al Señor en su templo,",
+          "timing": {
+            "full": [
+              1.726,
+              3.335
+            ],
+            "passage": [
+              1.726,
+              3.308
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "alabadlo en su fuerte firmamento;",
+          "phonetic": "alabadlo en su fuerte firmamento;",
+          "timing": {
+            "full": [
+              3.601,
+              5.356
+            ],
+            "passage": [
+              3.547,
+              5.369
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "alabadlo por sus obras magníficas,",
+          "phonetic": "alabadlo por sus obras magníficas,",
+          "timing": {
+            "full": [
+              5.595,
+              7.47
+            ],
+            "passage": [
+              0.0,
+              2.083
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "alabadlo por su inmensa grandeza.",
+          "phonetic": "alabadlo por su inmensa grandeza.",
+          "timing": {
+            "full": [
+              7.763,
+              9.824
+            ],
+            "passage": [
+              2.282,
+              4.171
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Alabadlo tocando trompetas,",
+          "phonetic": "Alabadlo tocando trompetas,",
+          "timing": {
+            "full": [
+              10.742,
+              12.39
+            ],
+            "passage": [
+              0.0,
+              1.736
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "alabadlo con arpas y cítaras;",
+          "phonetic": "alabadlo con arpas y cítaras;",
+          "timing": {
+            "full": [
+              12.683,
+              14.252
+            ],
+            "passage": [
+              2.015,
+              3.744
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "alabadlo con tambores y danzas,",
+          "phonetic": "alabadlo con tambores y danzas,",
+          "timing": {
+            "full": [
+              14.505,
+              16.233
+            ],
+            "passage": [
+              0.0,
+              1.922
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "alabadlo con trompas y flautas;",
+          "phonetic": "alabadlo con trompas y flautas;",
+          "timing": {
+            "full": [
+              16.526,
+              18.388
+            ],
+            "passage": [
+              2.174,
+              4.049
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "alabadlo con platillos sonoros,",
+          "phonetic": "alabadlo con platillos sonoros,",
+          "timing": {
+            "full": [
+              18.654,
+              20.236
+            ],
+            "passage": [
+              0.0,
+              1.815
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "alabadlo con platillos vibrantes.",
+          "phonetic": "alabadlo con platillos vibrantes.",
+          "timing": {
+            "full": [
+              20.489,
+              22.39
+            ],
+            "passage": [
+              2.042,
+              3.956
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Todo ser que alienta alabe al Señor.",
+          "phonetic": "Todo ser que alienta alabe al Señor.",
+          "timing": {
+            "full": [
+              23.308,
+              25.343
+            ],
+            "passage": [
+              0.0,
+              2.135
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "¡Aleluya!",
+          "phonetic": "¡Aleluya!",
+          "timing": {
+            "full": [
+              26.26,
+              27.031
+            ],
+            "passage": [
+              3.055,
+              3.827
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

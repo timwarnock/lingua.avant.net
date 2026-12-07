@@ -1,0 +1,272 @@
+{
+  "id": "psalm-1",
+  "lang": "german",
+  "title": "Psalm 1",
+  "title_tooltip": "Psalm 1",
+  "tts": {
+    "voice": "de-DE-KillianNeural",
+    "rate": "-10%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Wohl dem Mann, der nicht dem Rat der Frevler folgt,",
+          "phonetic": "Wohl dem Mann, der nicht dem Rat der Frevler folgt,",
+          "tts": "Wohl dem Mann, der nicht dem Rat der Freffler folgt,",
+          "timing": {
+            "full": [
+              0.0,
+              3.092
+            ],
+            "passage": [
+              0.0,
+              3.119
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "nicht auf dem Weg der Sünder geht,",
+          "phonetic": "nicht auf dem Weg der Sünder geht,",
+          "timing": {
+            "full": [
+              3.272,
+              5.022
+            ],
+            "passage": [
+              3.314,
+              5.147
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "nicht im Kreis der Spötter sitzt,",
+          "phonetic": "nicht im Kreis der Spötter sitzt,",
+          "timing": {
+            "full": [
+              5.217,
+              7.078
+            ],
+            "passage": [
+              5.356,
+              7.328
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "sondern Freude hat an der Weisung des Herrn,",
+          "phonetic": "sondern Freude hat an der Weisung des Herrn,",
+          "timing": {
+            "full": [
+              7.272,
+              9.856
+            ],
+            "passage": [
+              0.0,
+              2.619
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "über seine Weisung nachsinnt bei Tag und bei Nacht.",
+          "phonetic": "über seine Weisung nachsinnt bei Tag und bei Nacht.",
+          "timing": {
+            "full": [
+              10.106,
+              13.022
+            ],
+            "passage": [
+              2.744,
+              5.689
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "Er ist wie ein Baum, der an Wasserbächen gepflanzt ist,",
+          "phonetic": "Er ist wie ein Baum, der an Wasserbächen gepflanzt ist,",
+          "timing": {
+            "full": [
+              13.986,
+              17.417
+            ],
+            "passage": [
+              0.0,
+              3.536
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "der zur rechten Zeit seine Frucht bringt,",
+          "phonetic": "der zur rechten Zeit seine Frucht bringt,",
+          "timing": {
+            "full": [
+              17.653,
+              19.861
+            ],
+            "passage": [
+              3.772,
+              5.981
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "und dessen Blätter nicht welken.",
+          "phonetic": "und dessen Blätter nicht welken.",
+          "timing": {
+            "full": [
+              20.069,
+              21.875
+            ],
+            "passage": [
+              6.189,
+              7.994
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "Alles, was er tut, wird ihm gut gelingen.",
+          "phonetic": "Alles, was er tut, wird ihm gut gelingen.",
+          "timing": {
+            "full": [
+              22.833,
+              25.625
+            ],
+            "passage": [
+              8.958,
+              11.75
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "Nicht so die Frevler:",
+          "phonetic": "Nicht so die Frevler:",
+          "tts": "Nicht so die Freffler:",
+          "timing": {
+            "full": [
+              26.583,
+              27.764
+            ],
+            "passage": [
+              0.0,
+              1.286
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "Sie sind wie Spreu, die der Wind verweht.",
+          "phonetic": "Sie sind wie Spreu, die der Wind verweht.",
+          "timing": {
+            "full": [
+              28.014,
+              30.375
+            ],
+            "passage": [
+              1.536,
+              3.897
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Darum werden die Frevler im Gericht nicht bestehen,",
+          "phonetic": "Darum werden die Frevler im Gericht nicht bestehen,",
+          "tts": "Darum werden die Freffler im Gericht nicht bestehen,",
+          "timing": {
+            "full": [
+              31.333,
+              34.167
+            ],
+            "passage": [
+              0.0,
+              2.939
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "noch die Sünder in der Gemeinde der Gerechten.",
+          "phonetic": "noch die Sünder in der Gemeinde der Gerechten.",
+          "timing": {
+            "full": [
+              34.333,
+              36.931
+            ],
+            "passage": [
+              3.106,
+              5.703
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "Denn der Herr kennt den Weg der Gerechten,",
+          "phonetic": "Denn der Herr kennt den Weg der Gerechten,",
+          "timing": {
+            "full": [
+              37.889,
+              40.083
+            ],
+            "passage": [
+              0.0,
+              2.3
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "der Weg der Frevler aber führt in den Abgrund.",
+          "phonetic": "der Weg der Frevler aber führt in den Abgrund.",
+          "tts": "der Weg der Freffler aber führt in den Abgrund.",
+          "timing": {
+            "full": [
+              40.292,
+              43.111
+            ],
+            "passage": [
+              2.508,
+              5.328
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

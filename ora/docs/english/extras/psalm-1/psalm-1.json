@@ -1,0 +1,270 @@
+{
+  "id": "psalm-1",
+  "lang": "english",
+  "title": "Psalm 1",
+  "title_tooltip": "Psalmus 1",
+  "tts": {
+    "voice": "en-GB-SoniaNeural",
+    "rate": "-5%",
+    "input": "phonetic"
+  },
+  "passages": [
+    {
+      "passage_id": 1,
+      "segments": [
+        {
+          "passage_segment_id": "1a",
+          "text": "Blessed is the man that walketh not in the counsel of the ungodly,",
+          "phonetic": "Blessed is the man that walketh not in the counsel of the ungodly,",
+          "timing": {
+            "full": [
+              0.0,
+              3.64
+            ],
+            "passage": [
+              0.0,
+              3.64
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1b",
+          "text": "nor standeth in the way of sinners,",
+          "phonetic": "nor standeth in the way of sinners,",
+          "timing": {
+            "full": [
+              3.956,
+              5.719
+            ],
+            "passage": [
+              3.956,
+              5.732
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "1c",
+          "text": "nor sitteth in the seat of the scornful.",
+          "phonetic": "nor sitteth in the seat of the scornful.",
+          "timing": {
+            "full": [
+              6.009,
+              8.14
+            ],
+            "passage": [
+              6.022,
+              8.153
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 2,
+      "segments": [
+        {
+          "passage_segment_id": "2a",
+          "text": "But his delight is in the law of the LORD;",
+          "phonetic": "But his delight is in the law of the LORD;",
+          "tts": "But his delight is in the law of the Lord;",
+          "timing": {
+            "full": [
+              8.524,
+              10.774
+            ],
+            "passage": [
+              0.0,
+              2.351
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "2b",
+          "text": "and in his law doth he meditate day and night.",
+          "phonetic": "and in his law doth he meditate day and night.",
+          "timing": {
+            "full": [
+              11.13,
+              13.972
+            ],
+            "passage": [
+              2.706,
+              5.522
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 3,
+      "segments": [
+        {
+          "passage_segment_id": "3a",
+          "text": "And he shall be like a tree planted by the rivers of water,",
+          "phonetic": "And he shall be like a tree planted by the rivers of water,",
+          "timing": {
+            "full": [
+              14.395,
+              17.382
+            ],
+            "passage": [
+              0.0,
+              3.129
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3b",
+          "text": "that bringeth forth his fruit in his season;",
+          "phonetic": "that bringeth forth his fruit in his season;",
+          "timing": {
+            "full": [
+              17.645,
+              19.816
+            ],
+            "passage": [
+              3.392,
+              5.563
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3c",
+          "text": "his leaf also shall not wither;",
+          "phonetic": "his leaf also shall not wither;",
+          "timing": {
+            "full": [
+              20.158,
+              21.882
+            ],
+            "passage": [
+              5.918,
+              7.642
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "3d",
+          "text": "and whatsoever he doeth shall prosper.",
+          "phonetic": "and whatsoever he doeth shall prosper.",
+          "timing": {
+            "full": [
+              22.158,
+              24.316
+            ],
+            "passage": [
+              7.918,
+              10.076
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 4,
+      "segments": [
+        {
+          "passage_segment_id": "4a",
+          "text": "The ungodly are not so:",
+          "phonetic": "The ungodly are not so:",
+          "timing": {
+            "full": [
+              24.737,
+              26.276
+            ],
+            "passage": [
+              0.0,
+              1.655
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "4b",
+          "text": "but are like the chaff which the wind driveth away.",
+          "phonetic": "but are like the chaff which the wind driveth away.",
+          "timing": {
+            "full": [
+              26.605,
+              29.303
+            ],
+            "passage": [
+              1.984,
+              4.682
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 5,
+      "segments": [
+        {
+          "passage_segment_id": "5a",
+          "text": "Therefore the ungodly shall not stand in the judgment,",
+          "phonetic": "Therefore the ungodly shall not stand in the judgment,",
+          "timing": {
+            "full": [
+              29.724,
+              32.882
+            ],
+            "passage": [
+              0.0,
+              3.287
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "5b",
+          "text": "nor sinners in the congregation of the righteous.",
+          "phonetic": "nor sinners in the congregation of the righteous.",
+          "timing": {
+            "full": [
+              33.184,
+              35.868
+            ],
+            "passage": [
+              3.589,
+              6.287
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "passage_id": 6,
+      "segments": [
+        {
+          "passage_segment_id": "6a",
+          "text": "For the LORD knoweth the way of the righteous:",
+          "phonetic": "For the LORD knoweth the way of the righteous:",
+          "tts": "For the Lord knoweth the way of the righteous:",
+          "timing": {
+            "full": [
+              36.276,
+              38.684
+            ],
+            "passage": [
+              0.0,
+              2.537
+            ]
+          }
+        },
+        {
+          "passage_segment_id": "6b",
+          "text": "but the way of the ungodly shall perish.",
+          "phonetic": "but the way of the ungodly shall perish.",
+          "timing": {
+            "full": [
+              39.0,
+              41.355
+            ],
+            "passage": [
+              2.853,
+              5.208
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
